@@ -1,0 +1,200 @@
+{
+  "id": 41,
+  "slug": "como-construir-cajon-peruano-flamenco-planos-medidas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-electroacusticos-viaje",
+  "title": "Cómo Construir un Cajón Casero: Planos, Medidas y Maderas",
+  "metaDescription": "Guía práctica sobre como hacer un cajon flamenco casero planos medidas: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "como hacer un cajon flamenco casero planos medidas",
+  "secondaryKeywords": [
+    "como hacer un",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como hacer un cajon flamenco casero planos medidas",
+  "amazonBrandsModels": [
+    "Meinl MYO-CAJ Kit"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón flamenco o peruano artesanal (DIY)",
+    "woodOrMaterial": "Cuerpo en contrachapado de abedul de 12–15 mm y tapa golpeadora de 3–3,5 mm",
+    "snareSystem": "2 o 4 cuerdas de guitarra acústica en V o bordonera de caja recortada",
+    "dimensions": "48 cm alto × 30 cm ancho × 30 cm profundidad (boca trasera de 12 cm)",
+    "tuningTip": "Deja las esquinas superiores de la tapa fijadas con tornillos y sin cola para regular el chasquido."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para construir un cajón flamenco o peruano casero con medidas estándar, corta el cuerpo en contrachapado de abedul de 12 mm (48 × 30 × 30 cm) y utiliza una tapa frontal fina de 3 a 3,5 mm. Abre una boca trasera circular de 12 cm de diámetro en el tercio superior, encola el casco con prensas de carpintero y atornilla las esquinas superiores de la tapa sin pegamento para modular el rebote y las cuerdas.",
+  "products": [
+    {
+      "name": "Meinl MYO-CAJ Kit",
+      "badge": "Kit DIY listo para montar",
+      "bestFor": "Quienes quieren construir su propio cajón sin disponer de sierra circular ni fresadora en casa",
+      "category": "Kit de construcción de cajón",
+      "woodOrMaterial": "Paneles precortados de abedul báltico (Baltic Birch)",
+      "snareSystem": "Bordonera interna incluida con soporte de montaje",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Piezas de abedul báltico cortadas con precisión CNC para encaje exacto",
+        "Incluye bordonera, tornillería, patas de goma y guía de montaje paso a paso",
+        "Superficie sin barnizar lista para personalizar con tintes, cera o pintura",
+        "Medidas finales estándar de unos 46 × 30 × 30 cm"
+      ],
+      "pros": [
+        "Ahorra el corte de tableros y garantiza escuadras perfectas de 90 grados",
+        "Incluye la bordonera y los herrajes específicos sin tener que buscarlos aparte",
+        "Excelente proyecto educativo para entender la acústica del cajón antes de barnizar"
+      ],
+      "cons": [
+        "Necesitarás cola blanca de carpintero y un par de sargentos o cinta de carrocero para el prensado",
+        "El sistema de bordonera fija ofrece menos ajuste fino que unas cuerdas con clavijero"
+      ],
+      "analysis": "Si te atrae la idea de fabricar tu propio cajón pero no tienes taller de carpintería, el Meinl MYO-CAJ Kit resuelve la parte más delicada: los cortes a escuadra y el calado limpio de la boca trasera. Al venir en abedul báltico auténtico, el resultado final no suena a juguete, sino a un cajón de estudio con buena respuesta de graves. Además, al llegar en madera cruda, puedes lijar los cantos a tu gusto, ajustar cuánto atornillas las esquinas superiores de la tapa y darle un acabado con aceite de tung, cera o laca acrílica.",
+      "queryES": "Meinl MYO-CAJ kit construir cajon",
+      "queryUS": "Meinl Make Your Own Cajon Kit MYO-CAJ"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eleccion-de-maderas-grosores",
+      "heading": "Qué maderas y grosores elegir para el cuerpo y la tapa",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al construir un cajón casero es usar tablero aglomerado o MDF de bricolaje para todo el instrumento. El MDF es muy pesado, absorbe las vibraciones y termina sonando apagado; además, sus cantos se deshacen con los tornillos. La madera reina en luthería de cajones es el contrachapado fenólico de abedul báltico o abedul finlandés, porque combina rigidez estructural, capas sin huecos internos y un peso razonable.",
+        "Para las cuatro paredes del casco (laterales, base y asiento) y el panel trasero, busca un grosor de 12 mm a 15 mm (el panel trasero puede bajar a 9–10 mm para aligerar y vibrar un poco más). En cambio, la tapa golpeadora frontal debe ser mucho más delgada: entre 3 mm y 3,5 mm de abedul o una chapa noble como nogal, cedro o ukola sobre alma de abedul."
+      ],
+      "bullets": [
+        "Cuerpo (laterales, techo y suelo): contrachapado de abedul de 12 mm.",
+        "Tapa trasera (con la boca): contrachapado de abedul de 9 mm o 12 mm.",
+        "Tapa delantera (golpeadora): contrachapado de 3 mm (3 capas) o 3,5 mm para máxima sensibilidad en dedos."
+      ]
+    },
+    {
+      "id": "planos-y-despiece-medidas",
+      "heading": "Planos y despiece exacto con medidas estándar (48 × 30 × 30 cm)",
+      "level": 2,
+      "paragraphs": [
+        "Estas medidas corresponden a un cajón ergonómico adulto de 48 cm de altura, 30 cm de ancho y 30 cm de fondo total (contando los grosores exteriores). Si mides menos de 1,65 m, puedes reducir la altura a 45 o 46 cm para que tus pies apoyen planos en el suelo mientras tocas."
+      ],
+      "table": {
+        "caption": "Lista de corte completa para cajón estándar de 48 × 30 × 30 cm (cuerpo de 12 mm)",
+        "headers": [
+          "Pieza",
+          "Cantidad",
+          "Medidas (Largo × Ancho)",
+          "Grosor recomendado",
+          "Notas de corte"
+        ],
+        "rows": [
+          [
+            "Laterales izquierdo y derecho",
+            "2",
+            "45,6 cm × 28,5 cm",
+            "12 mm",
+            "Encajan entre la tapa superior y la base"
+          ],
+          [
+            "Base y asiento superior",
+            "2",
+            "30,0 cm × 28,5 cm",
+            "12 mm",
+            "Cubren los cantos de los laterales para mayor resistencia al peso"
+          ],
+          [
+            "Panel trasero (con boca)",
+            "1",
+            "48,0 cm × 30,0 cm",
+            "9 mm o 12 mm",
+            "Orificio circular de 12 cm centrado en ancho y a 15 cm del borde superior"
+          ],
+          [
+            "Tapa golpeadora frontal",
+            "1",
+            "48,0 cm × 30,0 cm",
+            "3 mm – 3,5 mm",
+            "Se monta al final; se dejan las esquinas superiores solo atornilladas"
+          ],
+          [
+            "Listones de refuerzo interno",
+            "4",
+            "45,6 cm × 2 cm × 2 cm",
+            "Pino o haya maciza",
+            "Opcional en las esquinas internas para aumentar superficie de encolado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "montaje-paso-a-paso",
+      "heading": "Paso a paso del ensamblaje, encolado y lijado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cola blanca (tipo D3 para madera), haz un montaje en seco para comprobar que todas las piezas escuadran a 90 grados perfectos. Encola primero los dos laterales entre la base y el asiento superior, asegurando con sargentos largos y comprobando las diagonales con un metro: si ambas diagonales miden exactamente lo mismo, el cajón está a escuadra.",
+        "Cuando el marco esté firme, encola y clava o atornilla el panel trasero —donde ya habrás calado la boca de 12 cm con sierra de calar o corona— y lija muy bien el borde interno del agujero para que el aire fluya sin turbulencias ni astillas. Deja secar el conjunto 24 horas antes de pasar a la tapa frontal."
+      ],
+      "callout": {
+        "label": "Detalle clave de luthier",
+        "text": "Redondea los cantos superiores de la tapa golpeadora y del asiento con lija de grano 120 y luego 240 hasta lograr un radio suave. Tus manos y antebrazos agradecerán ese biselado después de media hora tocando."
+      }
+    },
+    {
+      "id": "sistema-cuerdas-o-peruano",
+      "heading": "Opción peruana tradicional vs sistema flamenco con cuerdas",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas construir un cajón peruano tradicional, el interior queda completamente limpio de metales: solo necesitas encolar los dos tercios inferiores de la tapa delantera y atornillar el tercio superior para conseguir ese chasquido seco de madera contra madera al golpear cerca de las esquinas.",
+        "Si prefieres un cajón flamenco, instala antes de cerrar la tapa un par de cuerdas de guitarra (por ejemplo, dos bordones entorchados de 4.ª y 5.ª cuerda) en forma de V o II apoyadas contra la cara interna de la tapa. Sujétalas abajo en un puente de madera y arriba en dos clavijas de guitarra o cáncamos roscados para poder tensarlas a tu gusto."
+      ],
+      "bullets": [
+        "Usa tornillos avellanados finos de 3 × 16 mm cada 6–8 cm en el perímetro de la tapa.",
+        "No pongas cola en los 12–15 cm superiores de la tapa frontal: al poder aflojar ligeramente esos tornillos superiores ajustarás la apertura del 'slap'.",
+        "Coloca cuatro patas de goma antideslizantes de al menos 15 mm de alto en la base para aislar el cajón del suelo y evitar que pierda grave."
+      ]
+    },
+    {
+      "id": "acabado-y-barniz",
+      "heading": "Acabado protector sin ahogar la vibración de la madera",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual en proyectos caseros es aplicar capas gruesas de barniz sintético brillante sobre la tapa delantera. Un recubrimiento plástico demasiado grueso añade peso a la lámina de 3 mm y apaga los armónicos agudos de los dedos.",
+        "Aplica una o dos manos muy finas de tapaporos al agua y barniz mate o satinado, o bien protege la madera con aceite de tung o cera de abejas. En el asiento superior puedes añadir un parche antideslizante fino o lija fina negra si buscas sujeción extra al inclinarte hacia atrás."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar madera de pino macizo en lugar de contrachapado de abedul?",
+      "answer": "El pino macizo alistonado puede servir para el cuerpo, aunque tiende a combarse más con los cambios de humedad. Sin embargo, nunca uses pino macizo de 3 mm para la tapa delantera: se rajaría siguiendo la veta tras los primeros golpes. La tapa debe ser siempre contrachapado."
+    },
+    {
+      "question": "¿Dónde debe ir exactamente el agujero trasero del cajón?",
+      "answer": "La posición clásica se sitúa centrada horizontalmente y a unos 12–15 cm desde el borde superior hasta el centro del círculo, con un diámetro de entre 11 y 12,5 cm. Esta ubicación equilibra la salida del grave y evita que las cuerdas internas pierdan presión."
+    },
+    {
+      "question": "¿Cuánto dinero cuesta fabricar un cajón casero desde cero?",
+      "answer": "Comprando tableros cortados a medida de abedul de 12 mm y tapa de 3 mm, cola, tornillos, patas de goma y un juego de cuerdas con clavijas, el material suele rondar entre 45 € y 75 € dependiendo del proveedor de maderas de tu ciudad."
+    },
+    {
+      "question": "¿Cómo se consigue que las esquinas superiores hagan chasquido en un cajón peruano sin cuerdas?",
+      "answer": "Dejando los últimos 10 cm superiores de los laterales sin cola y fijando las esquinas de la tapa únicamente con tornillos ligeramente flojos (un cuarto o media vuelta atrás). Al golpear la esquina, la tapa golpea contra el canto del casco generando el característico 'slap' seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-electroacusticos-amplificados",
+    "mejores-cajones-viaje-compactos",
+    "roland-ec-10-el-cajon",
+    "roland-ec-10m-mic-processor",
+    "mejores-bongos-calidad-precio"
+  ]
+}

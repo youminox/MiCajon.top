@@ -1,0 +1,298 @@
+{
+  "id": 137,
+  "slug": "akg-d112-mkii-cajon",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-sonorizacion",
+  "title": "AKG D112 MkII para Cajón: Análisis del Clásico Grave",
+  "metaDescription": "Análisis técnico real de AKG D112 MkII: maderas, sonido en graves y agudos, pros, contras y comparativa frente a Audix D6 en Amazon.",
+  "primaryKeyword": "akg d112 mkii opiniones analisis",
+  "secondaryKeywords": [
+    "akg d112 mkii",
+    "akg d112 mkii precio amazon",
+    "audix d6",
+    "especificaciones tecnicas"
+  ],
+  "searchIntentSummary": "Análisis profundo de producto individual en Amazon: AKG D112 MkII",
+  "amazonBrandsModels": [
+    "AKG D112 MkII",
+    "Audix D6",
+    "Shure Beta 91A",
+    "Behringer BA 19A"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófono dinámico de diafragma grande para graves (bombo, bajo y cajón)",
+    "woodOrMaterial": "Cuerpo metálico fundido con rejilla de malla de acero endurecido y pinza integrada",
+    "snareSystem": "Patrón polar cardioide · Respuesta 20 Hz – 17 kHz · Máximo SPL > 160 dB",
+    "dimensions": "11,5 x 12,6 x 7 cm · Peso 300 g (conexión XLR 3 pines)",
+    "tuningTip": "Colócalo entre 5 y 10 cm detrás de la boca trasera del cajón apuntando ligeramente en ángulo (30°) hacia la pared interior para evitar soplido excesivo de aire."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AKG D112 MkII sigue siendo uno de los micrófonos dinámicos más fiables y versátiles para capturar el grave trasero de un cajón flamenco o peruano, tanto en estudio como en directo. Esta revisión MkII añade una pinza articulada integrada que facilita enormemente posicionarlo frente a la boca de resonancia, entregando un grave redondo en torno a 100 Hz y una presencia natural de medios-agudos sin el recorte extremo de otros micros de bombo modernos.",
+  "comparisonTable": {
+    "caption": "Comparativa de micrófonos para graves y cajón en Amazon: AKG D112 MkII y rivales",
+    "headers": [
+      "Modelo",
+      "Tipo de cápsula / Patrón",
+      "Carácter sonoro en cajón",
+      "Montaje en cajón",
+      "SPL máximo",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "AKG D112 MkII",
+        "Dinámico diafragma grande · Cardioide",
+        "Grave cálido y redondo (100 Hz) + ataque natural en 4 kHz",
+        "Pie corto jirafa detrás de la boca trasera (pinza integrada)",
+        "> 160 dB",
+        "Directo y estudio versátil para flamenco, acústico y latín"
+      ],
+      [
+        "Audix D6",
+        "Dinámico · Cardioide (VLM)",
+        "Curva en V muy marcada: subgrave profundo (50 Hz) y clic agudo",
+        "Pie corto jirafa en boca trasera",
+        "> 144 dB",
+        "Cajón en pop/rock moderno que busca pegada tipo batería"
+      ],
+      [
+        "Shure Beta 91A",
+        "Condensador de superficie (Boundary) · Semicardioide",
+        "Capta grave interno + chasquido de bordones en un solo micro",
+        "Se apoya dentro del cajón sobre goma antideslizante (sin pie)",
+        "155 dB",
+        "Escenarios pequeños o giras donde se busca cero pies de micro"
+      ],
+      [
+        "Behringer BA 19A",
+        "Condensador de superficie · Semicardioide",
+        "Equilibrado y económico, con selector de filtro para ataque",
+        "Interior del cajón sin soporte externo",
+        "130 dB",
+        "Presupuestos ajustados y ensayos o bolos pequeños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AKG D112 MkII",
+      "badge": "Estándar Versátil",
+      "bestFor": "Cajoneros y técnicos de sonido que buscan un grave natural, cálido y fácil de mezclar tanto en estudio como en salas de directo",
+      "woodOrMaterial": "Chasis metálico robusto con soporte basculante integrado",
+      "snareSystem": "Cápsula dinámica de diafragma grande con bobina compensadora de zumbido",
+      "priceRange": "145 € – 175 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 20 Hz a 17 kHz con realce suave en 100 Hz y 4 kHz",
+        "Soporta presiones sonoras superiores a 160 dB sin distorsionar",
+        "Pinza articulada integrada en el cuerpo (mejora clave de la versión MkII)",
+        "Patrón polar cardioide con buen rechazo trasero frente a monitores",
+        "Impedancia nominal de 210 ohmios y conector XLR balanceado"
+      ],
+      "pros": [
+        "Suena orgánico y fiel a la madera del cajón sin artificialidad ni exceso de subgrave incontrolable",
+        "La nueva pinza integrada ahorra comprar accesorios externos y permite apuntar al milímetro en pies cortos",
+        "Construcción indestructible que soporta golpes de baqueta, viajes en rack y cambios de temperatura"
+      ],
+      "cons": [
+        "Necesita un segundo micro delantero (como un SM57 o condensador) si quieres recoger todo el detalle fino de los bordones",
+        "Su estética voluminosa requiere un pie de jirafa estable para que no cabecee"
+      ],
+      "analysis": "El AKG D112 lleva décadas en escenarios de todo el mundo por una razón sencilla: no impone una ecualización extrema que te ate las manos en la mezcla. Al probar el AKG D112 MkII detrás de un cajón de abedul de 12 mm, entrega un cuerpo firme y musical alrededor de los 90-110 Hz sin esa pelota de subgraves en 50 Hz que hace retumbar las tarimas huecas. Además, su ligero empuje en los 3-4 kHz recoge parte del golpe seco del centro de la tapa incluso desde la boca trasera. Frente al modelo original de los años noventa, la versión MkII corrige su mayor punto débil: la pinza de plástico independiente que solía partirse, sustituyéndola por un montaje integrado articulado muy firme. Es la pareja ideal para trabajar en configuración de doble micro junto a un Shure SM57 delante de la tapa.",
+      "queryES": "AKG D112 MkII",
+      "queryUS": "AKG D112 MkII"
+    },
+    {
+      "name": "Audix D6",
+      "badge": "Pegada Moderna",
+      "bestFor": "Sonorizaciones de pop, rock acústico o grupos con bajo eléctrico donde el cajón debe competir como un bombo de batería",
+      "woodOrMaterial": "Cuerpo de aluminio mecanizado anodizado en negro",
+      "snareSystem": "Cápsula dinámica VLM tipo B con curva pre-ecualizada en V",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 30 Hz a 15 kHz con fuerte recorte en medios",
+        "Realce pronunciado en subgraves (50-60 Hz) y agudos (4-6 kHz)",
+        "Cuerpo compacto de aluminio ligero (254 g)",
+        "Incluye pinza DCLIP resistente y funda acolchada"
+      ],
+      "pros": [
+        "Sonido 'listo para mezcla' nada más subir el fader, con grave profundo y pegada",
+        "Tamaño más reducido y ligero que el AKG D112 MkII",
+        "Excelente aislamiento frente a otros instrumentos cercanos"
+      ],
+      "cons": [
+        "Menos natural en flamenco tradicional o música acústica íntima por su curva pre-ecualizada",
+        "Precio superior al D112 MkII"
+      ],
+      "analysis": "Comparar el AKG D112 MkII con el Audix D6 es elegir entre fidelidad orgánica y pegada moderna procesada. El Audix D6 viene ecualizado de fábrica con una curva en V muy agresiva: atenúa los medios-bajos (entre 250 y 600 Hz, donde suele estar el sonido acartonado de caja de madera) y empuja los subgraves y el clic agudo. En un cajón tocado dentro de una banda eléctrica con bajo y guitarras distorsionadas, el D6 corta la mezcla sin esfuerzo. Sin embargo, si tocas flamenco, rumba o folk acústico donde la madera y el aire del cajón deben sonar naturales, el AKG D112 MkII respeta mucho mejor el timbre real del instrumento.",
+      "queryES": "Audix D6",
+      "queryUS": "Audix D6"
+    },
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Todo en Uno Interior",
+      "bestFor": "Cajoneros de gira que prefieren meter un micro dentro del cajón y olvidarse de pies y cables alrededor",
+      "woodOrMaterial": "Carcasa de perfil bajo de acero con base de goma antideslizante",
+      "snareSystem": "Condensador electret semicardioide de superficie (requiere Phantom 48V)",
+      "priceRange": "265 € – 310 €",
+      "keySpecs": [
+        "Diseño boundary de superficie para colocar directamente en la base interior del cajón",
+        "Interruptor interno de contorno de medios-bajos (-7 dB en 400 Hz)",
+        "Requiere alimentación Phantom +48V",
+        "Conector mini-XLR a cable XLR estándar incluido"
+      ],
+      "pros": [
+        "Cero pies de micro en el escenario y cero riesgo de que el cajonero lo golpee con el pie",
+        "Capta tanto el grave como el chasquido de los bordones internos con un único canal",
+        "Muy bajo riesgo de acople al trabajar encerrado dentro de la caja"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el AKG D112 MkII",
+        "El sonido interno puede sonar algo más metálico o encerrado que la toma externa"
+      ],
+      "analysis": "El Shure Beta 91A resuelve un problema distinto al del AKG D112 MkII: la comodidad logística. Si tocas en escenarios diminutos o compartes tarima con músicos que se mueven mucho, no tener un pie de micro detrás del cajón es una bendición. Además, su cápsula de condensador recoge los armónicos agudos de las cuerdas o bordones interiores con mucha más claridad que un dinámico trasero. No obstante, en estudio o en conciertos donde buscas el grave más cálido y respirado posible, la combinación de un AKG D112 MkII detrás del cajón con un micro dinámico o condensador delante sigue teniendo una profundidad y tridimensionalidad difíciles de igualar por un micro de superficie.",
+      "queryES": "Shure Beta 91A",
+      "queryUS": "Shure Beta 91A"
+    },
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Opción Económica",
+      "bestFor": "Locales de ensayo y cajoneros con presupuesto ajustado que buscan sonorizar de forma sencilla",
+      "woodOrMaterial": "Cuerpo metálico compacto de superficie",
+      "snareSystem": "Condensador semicardioide con filtro conmutable",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Micrófono de superficie pensado para colocar en el suelo interior del cajón",
+        "Selector de respuesta para realzar ataque en medios-agudos",
+        "Requiere alimentación Phantom +48V",
+        "Cable XLR estándar directo sin adaptadores especiales"
+      ],
+      "pros": [
+        "Precio muy accesible frente a modelos profesionales de Shure o AKG",
+        "Solución rápida de un solo canal sin necesidad de pie de micro"
+      ],
+      "cons": [
+        "Menor techo dinámico (130 dB SPL) y construcción menos refinada",
+        "El grave es menos profundo y definido que el del AKG D112 MkII"
+      ],
+      "analysis": "El Behringer BA 19A es la puerta de entrada económica al microfoneo interior de cajón. Cumple con dignidad en bares pequeños, charangas o ensayos donde no quieres arriesgar un micro de 150-300 euros. Frente al AKG D112 MkII la diferencia se nota enseguida en la limpieza de los subgraves y en la resistencia ante golpes muy fuertes cerca de la cápsula, pero como opción de batalla cumple su cometido.",
+      "queryES": "Behringer BA 19A",
+      "queryUS": "Behringer BA 19A"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el AKG D112 MkII funciona tan bien en la boca trasera del cajón",
+      "paragraphs": [
+        "Un cajón flamenco o peruano genera sus frecuencias graves más profundas a través de la columna de aire que sale por el orificio trasero (boca de resonancia). Sin embargo, colocar cualquier micrófono convencional justo en esa salida provoca dos problemas inmediatos: distorsión por presión sonora y ruido de viento cada vez que golpeas el centro de la tapa.",
+        "El AKG D112 MkII está diseñado precisamente para soportar presiones brutales superiores a 160 dB gracias a su diafragma grande de baja frecuencia resonante. Su curva de respuesta mantiene la zona de 60 a 120 Hz firme sin saturar, entregando un grave con cuerpo y madera que empasta de maravilla con guitarras españolas, voces y bajos acústicos."
+      ],
+      "bullets": [
+        "Bobina de compensación de zumbido que reduce interferencias electromagnéticas de focos y cables de corriente.",
+        "No requiere alimentación Phantom +48V, por lo que funciona en cualquier mesa analógica antigua o interfaz básica.",
+        "La pinza integrada permite regular el ángulo sin que el peso del cuerpo venza la rosca."
+      ]
+    },
+    {
+      "heading": "Colocación exacta: distancia, ángulo y combinación con micro delantero",
+      "paragraphs": [
+        "Nunca metas el AKG D112 MkII completamente dentro del agujero trasero como si fuera un bombo de rock con el parche agujereado, a menos que busques un efecto extremo y artificial. En un cajón, la posición ideal es situar la rejilla a unos 5 o 10 centímetros por detrás del plano trasero, ligeramente desplazada hacia un lateral de la boca y apuntando en un ángulo de unos 30 grados hacia el interior.",
+        "Ese pequeño ángulo evita que el chorro directo de aire impacte de frente contra el diafragma, eliminando el soplido grave (el clásico 'puf' molesto) mientras conserva toda la redondez del resonador. Si tocas flamenco o estilos donde el chasquido de los bordones es protagonista, combina el D112 MkII trasero con un Shure SM57 o un condensador de diafragma pequeño apuntando a la esquina superior de la tapa frontal."
+      ],
+      "callout": {
+        "label": "Regla de oro de fase",
+        "text": "Si usas dos micrófonos en el cajón (AKG D112 MkII detrás y SM57 delante), las cápsulas miran en direcciones opuestas. Pulsa siempre el botón de inversión de polaridad (Ø) en uno de los dos canales de la mesa; notarás al instante cómo los graves se multiplican y dejan de cancelarse."
+      }
+    },
+    {
+      "heading": "Ecualización recomendada en mesa para el AKG D112 MkII en cajón",
+      "paragraphs": [
+        "Una de las grandes ventajas de este micrófono es que exige poca intervención en la consola. Aun así, cada sala tiene sus resonancias y el cajón suele acumular energía incómoda en la zona de medios-bajos (entre 250 y 400 Hz), conocida como sonido de 'caja de cartón'.",
+        "Aplicar un filtro paso alto suave en torno a 40–45 Hz limpia energía subsónica que solo gasta vatios del equipo sin aportar musicalidad. A partir de ahí, un pequeño recorte de 3 o 4 dB en 300 Hz abre espacio al resto del grupo y deja que el realce natural del D112 en 100 Hz brille con limpieza."
+      ],
+      "table": {
+        "caption": "Guía rápida de ecualización para AKG D112 MkII en cajón",
+        "headers": [
+          "Banda de frecuencia",
+          "Ajuste sugerido",
+          "Objetivo acústico en mezcla"
+        ],
+        "rows": [
+          [
+            "40 – 45 Hz (HPF)",
+            "Filtro paso alto activo",
+            "Eliminar retumbes de tarima y aire sin musicalidad"
+          ],
+          [
+            "80 – 100 Hz",
+            "+1 a +2 dB (opcional)",
+            "Reforzar la pegada fundamental del grave del cajón"
+          ],
+          [
+            "280 – 380 Hz",
+            "-3 a -5 dB (Q medio)",
+            "Quitar el sonido hueco de madera acartonada"
+          ],
+          [
+            "3,5 – 4,5 kHz",
+            "0 a +2 dB",
+            "Definir el golpe de palma si solo usas un micrófono"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Control de acoples y uso en escenarios pequeños con monitores",
+      "paragraphs": [
+        "En escenarios reducidos de bares o salas acústicas, el principal enemigo de un micrófono de graves en la boca trasera del cajón es el acople por baja frecuencia con los monitores de suelo o los subwoofers de la PA. Como el AKG D112 MkII tiene un patrón polar cardioide bien definido, el punto de mayor rechazo se encuentra exactamente a 180 grados detrás de la rejilla.",
+        "Para aprovechar ese rechazo natural, orienta la parte trasera del cajón y del propio micrófono de modo que no apunten directamente hacia ningún monitor de cuña. Si tocas sobre tarimas huecas de madera que resuenan como un tambor gigante, coloca una alfombra gruesa o un aislante de goma bajo el cajón y bajo el pie de micro corto; evitarás que las vibraciones mecánicas suban por la jirafa hasta la cápsula."
+      ],
+      "bullets": [
+        "Activa siempre el filtro paso alto (HPF) a 40 Hz en la mesa para evitar realimentaciones subsónicas.",
+        "Utiliza un pie de jirafa corta con base de fundición pesada para evitar cabeceos y vibraciones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre AKG D112 MkII y otras opciones de microfonía",
+    "paragraphs": [
+      "Decidir si el AKG D112 MkII es tu micrófono ideal depende de dos factores: el estilo musical y el número de canales disponibles en tu mesa. Si sueles trabajar con técnico de sonido o dispones de dos canales libres para el cajón, la pareja D112 MkII detrás más dinámico o condensador delante ofrece una calidad de estudio insuperable por debajo de los 300 euros totales.",
+      "Por el contrario, si tocas en bares autogestionados con una mesa pequeña de cuatro entradas y buscas cero bultos en el suelo, valora un micrófono de superficie interno como el Shure Beta 91A. Y recuerda incluir en tu pedido de Amazon un pie de micro de sobremesa o de jirafa corta con base pesada: el D112 MkII pesa 300 gramos más el cable XLR, y un pie endeble acabará cayéndose hacia atrás en mitad del primer tema."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el AKG D112 MkII como único micrófono para sonorizar un cajón?",
+      "answer": "Sí, especialmente en formatos acústicos o estilos con mucho peso de grave. Si lo colocas ligeramente inclinado a unos 10 cm de la boca trasera recogerá un grave excelente y algo de ataque de la madera, aunque el chasquido fino de los bordones se oirá más apagado que con un micro delantero."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el antiguo AKG D112 y el actual MkII?",
+      "answer": "La cápsula y la respuesta sonora son prácticamente idénticas. La gran mejora del MkII es la pinza basculante integrada directamente en la base del cuerpo, mucho más resistente y cómoda de ajustar que la antigua pinza externa desmontable."
+    },
+    {
+      "question": "¿Necesita alimentación Phantom +48V?",
+      "answer": "No. Al ser un micrófono dinámico, funciona de forma pasiva conectándolo directamente a cualquier previo de micrófono o interfaz de audio sin activar los 48V."
+    },
+    {
+      "question": "¿Se puede usar también para bombos de batería, amplis de bajo o djembes?",
+      "answer": "Sí. Es uno de los micrófonos todoterreno más agradecidos del mercado: rinde de maravilla en la base grave de un djembe, frente a la pantalla de un amplificador de bajo y, por supuesto, en cualquier bombo acústico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 204,
+  "slug": "como-sonorizar-cajon-tocar-en-la-calle-busking",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Sonorizar un Cajón para Tocar en la Calle con Batería",
+  "metaDescription": "Guía práctica sobre amplificar cajon para tocar en la calle: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "amplificar cajon para tocar en la calle",
+  "secondaryKeywords": [
+    "amplificar cajon para",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre amplificar cajon para tocar en la calle",
+  "amazonBrandsModels": [
+    "Roland EC-10 El Cajón"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Sistema portátil a batería para cajón en calle (busking)",
+    "woodOrMaterial": "Amplificador portátil FRFR / PA a batería + micro dinámico o piezo",
+    "snareSystem": "Autonomía recomendada de 6 a 12 horas sin toma de corriente",
+    "dimensions": "Equipos compactos de 4 a 8 kg fáciles de mover en carrito o mochila",
+    "tuningTip": "Eleva el altavoz del suelo unos centímetros para que el grave no se disipe en el asfalto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sonorizar un cajón tocando en la calle sin enchufes necesitas un sistema de baja latencia y alto rendimiento en graves con batería: la opción más directa es un cajón electroacústico autónomo como el Roland EC-10 (que incluye altavoz integrado y pilas AA), o bien combinar un micrófono dinámico resistente al viento con un altavoz portátil a batería (como Roland Street Cube EX o Bose S1 Pro+).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Roland EC-10 El Cajón",
+      "badge": "Solución Todo-en-Uno a Pilas",
+      "bestFor": "Buskers que buscan amplificación y capas electrónicas sin cargar altavoces extra",
+      "woodOrMaterial": "Cajón de madera con tapa de sapelli + módulo electrónico y altavoz coaxial",
+      "snareSystem": "Cuerdas internas acústicas + 30 kits electrónicos integrados (batería 6x AA)",
+      "priceRange": "360€ – 420€",
+      "keySpecs": [
+        "Altavoz integrado de 3 W en la base que refuerza el sonido acústico en calle",
+        "Funciona hasta 12 horas con 6 pilas alcalinas AA o recargables Ni-MH",
+        "30 kits de capas (pandereta, shaker, bombo 808, palmas, djembe)",
+        "Salida electrónica jack para conectar a un PA portátil si tocas con banda grande"
+      ],
+      "pros": [
+        "Cero cables y cero pies de micro: llegas a la plaza, enciendes y tocas",
+        "Las capas electrónicas añaden cuerpo de subgrave y brillo que el aire libre suele tragarse",
+        "Sirve como cajón acústico normal aunque se agoten las pilas"
+      ],
+      "cons": [
+        "Su altavoz interno de 3 W está pensado para refuerzo cercano, no para competir con un saxofón o ampli grande",
+        "Pesa alrededor de 6 kg, algo más que un cajón acústico puro"
+      ],
+      "analysis": "El Roland EC-10 resuelve de un plumazo el mayor enemigo del cajonero callejero: la pérdida de graves y matices agudos al aire libre. Cuando tocas un cajón puramente acústico en una plaza abierta, las bajas frecuencias se dispersan al instante porque no hay paredes que las reboten. El EC-10 suma al sonido natural de su tapa de madera una capa electrónica disparada por sensores independientes de centro y borde, proyectada por un altavoz integrado alimentado con seis pilas AA. Para solos, dúos acústicos o acompañamiento ligero, ofrece una presencia sorprendente sin cargar amplificadores.",
+      "queryES": "Roland EC-10 El Cajon",
+      "queryUS": "Roland EC-10 Electronic Layered Cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Por qué el cajón pierde fuerza en la calle aunque suene fuerte en casa",
+      "paragraphs": [
+        "En una habitación o un bar pequeño, las paredes y el suelo actúan como una caja de resonancia adicional que devuelve las ondas graves del cajón hacia el oyente. Al salir a una calle peatonal o a una plaza abierta, esa reflexión desaparece por completo: el aire libre absorbe el cuerpo por debajo de 120 Hz y el ruido de tráfico o conversaciones tapa el chasquido sutil de los bordones.",
+        "Forzar la mano golpeando más fuerte no soluciona el problema acústico y termina provocando fatiga o lesiones en las muñecas en menos de media hora. Por eso, amplificar el cajón con un refuerzo discreto a batería permite tocar relajado, conservar la dinámica y proyectar un sonido cálido a diez o quince metros de distancia."
+      ]
+    },
+    {
+      "heading": "2. Dos configuraciones ganadoras para busking sin corriente eléctrica",
+      "paragraphs": [
+        "La primera alternativa es la más minimalista: un cajón híbrido autónomo como el Roland EC-10 o un pastillero piezoeléctrico conectado a un amplificador portátil pequeño con entrada de instrumento. No requiere soportes, ocupa el mismo espacio que un cajón tradicional y se monta en treinta segundos.",
+        "La segunda opción está pensada para bandas callejeras con guitarra amplificada, bajo o voz. Consiste en llevar un altavoz PA portátil con batería de litio (de 6 a 12 horas de autonomía) y conectar un micrófono dinámico resistente al viento colocado en la boca trasera, o una pastilla de contacto pegada en la tapa. Evita los micrófonos de condensador muy sensibles al aire si tocas en paseos marítimos o calles ventosas."
+      ],
+      "bullets": [
+        "Para tocar solo o en dúo acústico: cajón híbrido a pilas o piezo + ampli compacto tipo Roland Street Cube EX.",
+        "Para banda completa en plaza: altavoz a batería con woofer de 6.5\" u 8\" (Bose S1 Pro+, JBL EON One Compact) + micro dinámico.",
+        "Lleva siempre un paravientos de espuma sobre el micrófono si lo colocas por fuera o cerca de la boca trasera."
+      ]
+    },
+    {
+      "heading": "3. Comparativa técnica de opciones de amplificación portátil",
+      "paragraphs": [
+        "Elegir el equipo adecuado depende del peso que estés dispuesto a cargar desde el transporte público o el coche hasta tu punto habitual de actuación, así como del volumen del resto de instrumentos que te acompañen."
+      ],
+      "table": {
+        "caption": "Opciones prácticas para sonorizar cajón en la calle con batería",
+        "headers": [
+          "Configuración",
+          "Autonomía real",
+          "Peso total extra",
+          "Alcance efectivo",
+          "Mejor escenario"
+        ],
+        "rows": [
+          [
+            "Roland EC-10 (todo en uno)",
+            "10 – 12 h (6x AA)",
+            "+1.5 kg sobre cajón",
+            "5 – 10 metros",
+            "Solista, dúo voz/guitarra en calles tranquilas"
+          ],
+          [
+            "Piezo + Ampli callejero 2x6.5\"",
+            "8 – 12 h (pilas/batería)",
+            "7 – 8 kg",
+            "12 – 18 metros",
+            "Tríos o cuartetos acústicos con voz"
+          ],
+          [
+            "Micro dinámico + PA batería 8\"",
+            "6 – 10 h (litio)",
+            "8 – 10 kg",
+            "15 – 25 metros",
+            "Bandas completas en plazas abiertas"
+          ],
+          [
+            "Powerbank USB-C + Mini PA",
+            "4 – 8 h",
+            "3 – 4 kg",
+            "6 – 12 metros",
+            "Ensayos urbanos y desplazamientos en bici/metro"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Microfonía en exteriores: cómo evitar el viento y los acoples",
+      "paragraphs": [
+        "En la calle el enemigo número uno de cualquier micrófono es la ráfaga de viento chocando contra la cápsula, que genera golpes graves incontrolables en el altavoz. Colocar un micrófono dinámico (como un Shure SM57 o Sennheiser e 604) ligeramente dentro de la boca trasera protege la cápsula del aire directo y aprovecha la propia madera del cajón como cortavientos natural.",
+        "Si utilizas una pastilla piezoeléctrica de contacto adherida por dentro de la tapa, el viento no te afectará en absoluto, aunque deberás bajar ligeramente las frecuencias medias-agudas entre 2 y 3 kHz en el amplificador para suavizar el ataque metálico típico de los piezos económicos."
+      ],
+      "callout": {
+        "label": "Regla de oro en calle",
+        "text": "Coloca el altavoz portátil ligeramente por delante o al costado de tu cajón apuntando hacia el público, nunca justo detrás apuntando hacia la boca trasera, o provocarás acoples constantes al subir el volumen."
+      }
+    },
+    {
+      "heading": "5. Gestión de energía y logística para jornadas largas",
+      "paragraphs": [
+        "Nunca confíes en la carga residual de una batería tras varios días parada. Si tu equipo usa pilas AA, lleva un juego de pilas recargables Ni-MH de alta capacidad (2450 mAh o superior) y un paquete cerrado de alcalinas de emergencia en el bolsillo de la funda.",
+        "Si tocas con un altavoz de batería de litio y un pequeño mezclador o pedalera, un carrito plegable ligero de aluminio con pulpos elásticos te ahorrará lesiones de espalda y te permitirá transportar el cajón, el amplificador y los cables en un solo viaje."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Necesita alimentación Phantom +48V un micrófono para tocar en la calle?",
+      "answer": "Si eliges un micrófono dinámico (como Shure SM57 o Beta 52A) o una pastilla piezoeléctrica pasiva, no necesitas alimentación Phantom, lo que ahorra mucha batería en amplificadores portátiles. Muchos altavoces de calle ni siquiera incluyen +48V."
+    },
+    {
+      "question": "¿Puedo conectar el cajón y la guitarra al mismo amplificador portátil?",
+      "answer": "Sí, siempre que el amplificador tenga al menos dos canales con controles de ganancia y ecualización independientes, como el Roland Street Cube EX o el Bose S1 Pro+. Así evitas que el grave del cajón sature el sonido de la guitarra."
+    },
+    {
+      "question": "¿Por qué suena demasiado duro o plástico un piezo pegado al cajón?",
+      "answer": "Los sensores piezoeléctricos exageran los medios-agudos del golpe de los dedos. Para hacerlo sonar natural, pégalo en el tercio superior interior del costado o cerca de la parte media de la tapa y recorta ligeramente alrededor de 2.5 kHz en el ampli."
+    },
+    {
+      "question": "¿Se puede usar un cajón Roland EC-10 conectado a un altavoz más grande?",
+      "answer": "Sí. El Roland EC-10 incorpora una salida de línea jack de 1/4 de pulgada en la parte trasera para enviar sus capas electrónicas a cualquier PA portátil o mesa de mezclas cuando necesites mucho más volumen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

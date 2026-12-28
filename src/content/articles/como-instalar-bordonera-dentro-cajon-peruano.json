@@ -1,0 +1,171 @@
+{
+  "id": 42,
+  "slug": "como-instalar-bordonera-dentro-cajon-peruano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-electroacusticos-viaje",
+  "title": "Cómo Instalar una Bordonera Dentro de un Cajón Peruano",
+  "metaDescription": "Guía práctica sobre como poner bordonera a un cajon peruano: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "como poner bordonera a un cajon peruano",
+  "secondaryKeywords": [
+    "como poner bordonera",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como poner bordonera a un cajon peruano",
+  "amazonBrandsModels": [
+    "Sela Quick Assembly Kit SE 001"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Instalación de bordonera / sistema 2 en 1 en cajón acústico",
+    "woodOrMaterial": "Bordonera de acero de 20 hilos (media) apoyada sobre listón de madera",
+    "snareSystem": "Bordonera de caja estándar cortada por la mitad en ángulo de 45°",
+    "dimensions": "Ancho de apoyo de 25 a 28 cm tras la tapa golpeadora",
+    "tuningTip": "Coloca un trozo de fieltro o cinta de carrocero en el punto justo donde la bordonera toca la tapa si quieres eliminar el zumbido residual."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar una bordonera dentro de un cajón peruano sin dañar el instrumento, corta por la mitad una bordonera de caja de 20 hilos y fíjala sobre un listón de madera interno inclinado unos 45 grados contra la cara interior de la tapa frontal. Si prefieres no desmontar la tapa, utiliza un travesaño extraíble tipo 2 en 1 que se apoye por la boca trasera y te permita volver al sonido peruano limpio cuando quieras.",
+  "products": [
+    {
+      "name": "Sela Quick Assembly Kit SE 001",
+      "badge": "Sistema de bordonera extraíble",
+      "bestFor": "Quienes buscan montar un cajón con bordonera modulable o entender el sistema de listón desmontable",
+      "category": "Kit de cajón con bordonera Sela",
+      "woodOrMaterial": "Cuerpo de abedul de 15 mm con listón portabordones patentado",
+      "snareSystem": "Sistema Sela Snare System extraíble en segundos por la boca trasera",
+      "priceRange": "79 € – 99 €",
+      "keySpecs": [
+        "Sistema de traviesa con bordonera que se inserta y extrae sin herramientas",
+        "Permite alternar entre timbre flamenco con bordón y cajón peruano puro",
+        "Regulación de presión contra la tapa mediante espuma amortiguadora",
+        "Construcción alemana precisa para aprendizaje y modificación"
+      ],
+      "pros": [
+        "La bordonera se quita en dos segundos si quieres tocar festejo o landó tradicional",
+        "Cero vibraciones parásitas gracias al apoyo acolchado de la traviesa",
+        "Fácil mantenimiento y sustitución de los hilos si se desgastan"
+      ],
+      "cons": [
+        "Si ya tienes un cajón propio, el kit completo incluye también las maderas del cajón",
+        "No ofrece el timbre de cuerdas de guitarra entorchadas, sino el chasquido crujiente de bordón"
+      ],
+      "analysis": "El Sela Quick Assembly Kit SE 001 demuestra el diseño más inteligente para resolver el dilema entre cajón peruano y cajón con bordonera. En lugar de atornillar un soporte definitivo que te impide recuperar el sonido seco original, Sela emplea un travesaño interior que encaja a presión y se retira por el agujero trasero en cualquier momento. Estudiar cómo funciona su barra portabordones es la mejor referencia si vas a fabricar una traviesa casera para tu propio cajón.",
+      "queryES": "Sela Quick Assembly Kit SE 001 cajon",
+      "queryUS": "Sela Snare Cajon Kit SE 001"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bordonera-vs-cuerdas-diferencia",
+      "heading": "Bordonera de caja vs cuerdas de guitarra: qué sonido aporta cada una",
+      "level": 2,
+      "paragraphs": [
+        "Antes de taladrar o pegar nada dentro de tu cajón peruano, conviene tener claro qué timbre buscas. Una bordonera de caja de batería (habitualmente de 20 hilos en espiral de acero) produce un chasquido muy abierto, crujiente y rápido, ideal para pop, rock acústico, funk y versiones modernas donde el cajón sustituye a una batería.",
+        "Las cuerdas de guitarra acústica (dos o cuatro bordones entorchados tensados en V), en cambio, ofrecen un siseo más metálico, melódico y definido, muy apreciado en el flamenco tradicional. Instalar media bordonera es mucho más sencillo en un cajón ya cerrado porque no requiere instalar clavijeros ni perforar la base para anclar cuerdas."
+      ]
+    },
+    {
+      "id": "materiales-necesarios-instalacion",
+      "heading": "Materiales necesarios y preparación de la bordonera",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas herramientas profesionales para realizar esta modificación. Con unos alicates de corte, un listón de madera de pino o haya de 2 × 2 cm, cola blanca (o cinta de doble cara extrafuerte si quieres que sea reversible) y media bordonera estándar de 14 pulgadas tendrás todo listo en menos de una hora."
+      ],
+      "table": {
+        "caption": "Componentes y medidas recomendadas para instalar bordonera en un cajón ya construido",
+        "headers": [
+          "Elemento",
+          "Especificación recomendada",
+          "Función acústica",
+          "Alternativa reversible"
+        ],
+        "rows": [
+          [
+            "Bordonera de caja",
+            "Estándar 14\" de 20 hilos, cortada por la mitad (2 mitades de ~16 cm)",
+            "Genera el sonido de caja al vibrar contra la tapa",
+            "Bordonera de 12 o 16 hilos para un siseo más discreto"
+          ],
+          [
+            "Listón soporte",
+            "Madera de 2 × 2 cm cortada al ancho interior del cajón (~27,5 cm)",
+            "Sujeta la chapa de la bordonera a 45° respecto a la tapa",
+            "Barra con extremos de espuma EVA a presión (sistema 2 en 1)"
+          ],
+          [
+            "Tornillos de fijación",
+            "2 tornillos cortos de 3 × 12 mm para sujetar la chapa metálica",
+            "Anclan la bordonera al listón sin vibraciones",
+            "Cinta americana o bridas pequeñas sobre el listón"
+          ],
+          [
+            "Amortiguador de armónicos",
+            "Tira de fieltro fino o cinta de carrocero de 2 cm",
+            "Evita el zumbido metálico continuo cuando golpeas el grave",
+            "Gomaespuma de baja densidad bajo la punta de los hilos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-instalacion-por-boca",
+      "heading": "Cómo colocar la bordonera paso a paso por la boca trasera",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cajón peruano tiene la tapa encolada, no la arranques: puedes trabajar cómodamente metiendo el brazo por el orificio trasero de 12 cm. Corta una bordonera de 14 pulgadas justo por la mitad con unos alicates de corte firmes. Te quedarán dos segmentos iguales con una placa metálica en un extremo y los hilos sueltos en el otro.",
+        "Atornilla ambas placas al listón de madera de modo que los hilos apunten hacia arriba en un ángulo aproximado de 45 grados. Si colocas las dos mitades separadas unos 10 cm entre sí (dejando el centro libre o cubriendo el tercio superior), obtendrás un reparto muy equilibrado para ambas manos."
+      ],
+      "bullets": [
+        "Mide con exactitud el ancho interior del cajón (habitualmente entre 27,4 y 27,8 cm) para que el listón encaje horizontalmente.",
+        "Sitúa el listón a unos 12–15 cm por debajo del borde superior interno, de forma que las puntas de los hilos apoyen en el tercio superior de la tapa.",
+        "Haz una prueba sujetando el listón con la mano mientras alguien golpea la tapa por fuera; ajusta la presión hasta lograr el equilibrio entre grave limpio y agudo crujiente.",
+        "Cuando encuentres el punto dulce, fija los extremos del listón a los laterales internos con dos pequeñas escuadras o con cinta de montaje extrafuerte."
+      ]
+    },
+    {
+      "id": "como-hacerla-extraible-2-en-1",
+      "heading": "Truco para convertirla en bordonera extraíble (2 en 1)",
+      "level": 2,
+      "paragraphs": [
+        "Si tocas tanto música afroperuana (donde la bordonera sobra) como pop o flamenco, haz que el listón sea desmontable. En lugar de atornillarlo a los laterales, recorta el listón 4 milímetros más corto que el ancho interior y pega en cada extremo una almohadilla de espuma EVA densa de 3 mm.",
+        "Así podrás introducir el travesaño inclinado por la boca trasera y encajarlo a presión girándolo hasta quedar horizontal contra la tapa. Cuando quieras tocar un landó o un vals peruano con el sonido seco original, solo tienes que tirar del listón y sacarlo por detrás."
+      ],
+      "callout": {
+        "label": "Evita el zumbido al dar el grave",
+        "text": "Si notas que la bordonera vibra demasiado cuando golpeas el centro del cajón (el grave), pega una tira fina de cinta de pintor o fieltro justo encima de la zona donde las puntas de los hilos tocan la tapa. Reducirá la vibración simpática sin matar el golpe seco superior."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde volumen de graves al ponerle bordonera a un cajón peruano?",
+      "answer": "Se pierde un porcentaje mínimo de limpieza en el grave porque los hilos siguen rozando la tapa al vibrar el parche, pero si colocas el listón en el tercio superior y controlas la presión con una tira de fieltro, el grave mantiene casi toda su pegada."
+    },
+    {
+      "question": "¿Puedo pegar la bordonera directamente a la tapa con cinta sin listón?",
+      "answer": "No es recomendable. Si pegas los hilos directamente sobre la tapa con cinta aislante o americana, no vibrarán con libertad sino que sonarán ahogados y dejarán restos de adhesivo en la madera. El listón inclinado permite que los hilos reboten libremente contra la tapa."
+    },
+    {
+      "question": "¿Qué bordonera es mejor comprar para modificar un cajón: de 16, 20 o 42 hilos?",
+      "answer": "La de 20 hilos estándar de 14 pulgadas es la más equilibrada. La de 42 hilos resulta excesivamente ruidosa y metálica dentro de una caja de madera pequeña, invadiendo el sonido de los graves."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-electroacusticos-amplificados",
+    "mejores-cajones-viaje-compactos",
+    "roland-ec-10-el-cajon",
+    "roland-ec-10m-mic-processor",
+    "mejores-bongos-calidad-precio"
+  ]
+}

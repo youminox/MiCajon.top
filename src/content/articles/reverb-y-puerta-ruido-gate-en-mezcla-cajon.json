@@ -1,0 +1,165 @@
+{
+  "id": 274,
+  "slug": "reverb-y-puerta-ruido-gate-en-mezcla-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Usar Reverb Corta y Noise Gate al Mezclar un Cajón",
+  "metaDescription": "Aprende a usar compresor, reverb corta y noise gate al mezclar un cajón en vivo o estudio: parámetros exactos en ms, frecuencias y errores que evitar.",
+  "primaryKeyword": "usar compresor reverb gate en cajon",
+  "secondaryKeywords": [
+    "usar compresor reverb",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre usar compresor reverb gate en cajon",
+  "amazonBrandsModels": [
+    "Sennheiser e 901"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Procesamiento y Mezcla de Cajón (Vivo y DAW)",
+    "woodOrMaterial": "Microfonía dual (Boundary interno + Condensador externo)",
+    "snareSystem": "Control dinámico de graves (80-100 Hz) y bordones (3-6 kHz)",
+    "dimensions": "Micrófono de superficie en base interna + condensador a 25 cm",
+    "tuningTip": "Aplica siempre un filtro paso alto en el envío de reverb (entre 180 y 250 Hz) para que el grave no embarre la mezcla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ],
+  "directAnswer": "Para mezclar un cajón con pegada y claridad sin embarrar el escenario ni la grabación, combina una puerta de ruido (noise gate) suave en el micrófono trasero de graves con un compresor de ataque medio (15–25 ms) y un envío de reverb corta tipo Room o Plate (0,6 a 0,9 segundos) filtrado por debajo de 200 Hz. El gate limpia la realimentación y el sangrado de otros instrumentos, el compresor nivela el grave frente al chasquido y la reverb corta aporta espacio tridimensional sin perder definición rítmica.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Sennheiser e 901",
+      "badge": "Estándar Pro de Superficie",
+      "bestFor": "Captar el grave interno del cajón con aislamiento máximo para aplicar gate y compresión limpios",
+      "woodOrMaterial": "Carcasa metálica robusta de perfil plano con base de goma antideslizante",
+      "snareSystem": "Cápsula de condensador semicardioide (boundary) optimizada para graves y ataque",
+      "priceRange": "260 € - 310 €",
+      "keySpecs": [
+        "Patrón polar semicardioide que rechaza el ruido lateral y trasero",
+        "Soporta niveles de presión sonora altísimos sin distorsionar",
+        "No requiere soporte ni pinza: se coloca directo sobre una toalla dentro del cajón",
+        "Respuesta rápida en transientes ideal para trabajar con puertas de ruido"
+      ],
+      "pros": [
+        "Aislamiento superior frente a guitarras y voces cercanas en directo",
+        "Entrega un grave firme en 70–100 Hz sin exceso de bola",
+        "Salida XLR directa sin necesidad de adaptadores externos"
+      ],
+      "cons": [
+        "Requiere alimentación Phantom de 48 V en la mesa o interfaz",
+        "Por sí solo capta poco chasquido agudo si no se combina con un micro frontal"
+      ],
+      "analysis": "Para que una puerta de ruido y un compresor funcionen con precisión quirúrgica en un cajón, necesitan una señal de entrada limpia. El Sennheiser e 901 es una de las mejores herramientas para conseguirlo: al colocarse plano en el suelo interior del cajón sobre una espuma fina, capta el pulso grave directo de la tapa mientras rechaza gran parte del sonido de la sala. Esa separación facilita ajustar el umbral del gate sin que las notas fantasma suaves se corten ni el bajo del escenario abra la puerta por accidente.",
+      "queryES": "Sennheiser e 901 microfono",
+      "queryUS": "Sennheiser e 901 microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el cajón se embarra en mezcla si no controlas la dinámica",
+      "paragraphs": [
+        "El cajón presenta un reto particular frente a una batería acústica: el mismo cuerpo de madera genera simultáneamente un subgrave cercano a los 80 Hz y un chasquido de bordones que supera los 4 kHz. Cuando el percusionista toca en directo junto a guitarras acústicas o contrabajos, el micrófono trasero de la boca suele recoger ruido ambiente de graves y generar realimentación o bola en los monitores.",
+        "Si además añades una reverb larga directamente sobre toda la señal sin filtrar, cada golpe grave deja una cola reverberante que choca con el golpe siguiente. La solución profesional pasa por ordenar la cadena en tres pasos lógicos: limpiar con puerta de ruido, nivelar con compresión y dar aire con una reverb corta filtrada."
+      ]
+    },
+    {
+      "heading": "Cómo ajustar el Noise Gate sin cortar las notas fantasma",
+      "paragraphs": [
+        "El error más común al usar un noise gate en el cajón es ajustar un umbral (Threshold) demasiado alto y una atenuación (Range) total de -80 dB. Si haces eso, los golpes suaves de relleno con las yemas desaparecerán o sonarán entrecortados de forma antinatural.",
+        "En su lugar, aplica el gate principalmente sobre el micrófono interno o trasero de graves. Ajusta el Range entre -12 dB y -18 dB para reducir el ruido de fondo sin silenciar del todo la acústica natural, utiliza un ataque rapidísimo (0,5 a 1 ms) para no comerte el transiente inicial del grave y deja un Hold de unos 80 ms seguido de un Release suave de 180 a 250 ms para que la madera respire."
+      ],
+      "callout": {
+        "label": "Truco de técnico de directo",
+        "text": "Si tu mesa digital permite Sidechain Filter en el gate, sintonízalo alrededor de 90–140 Hz en el micro trasero. Así la puerta solo se abrirá con los golpes reales de grave del cajón y no con el rasgueo de una guitarra cercana."
+      }
+    },
+    {
+      "heading": "Parámetros recomendados de compresor, gate y reverb corta",
+      "paragraphs": [
+        "La siguiente tabla reúne los puntos de partida seguros tanto para mesas digitales en vivo (Behringer X32, Allen & Heath SQ, Yamaha TF) como para cualquier DAW en estudio. Úsalos como base y ajusta el umbral según la pegada real del percusionista."
+      ],
+      "table": {
+        "caption": "Guía de ajuste inicial de procesadores para mezcla de cajón",
+        "headers": [
+          "Procesador",
+          "Parámetros clave recomendados",
+          "Objetivo en la mezcla"
+        ],
+        "rows": [
+          [
+            "Noise Gate (Micro trasero)",
+            "Attack: 0,5 ms | Hold: 80 ms | Release: 220 ms | Range: -15 dB",
+            "Evitar acoples y sangrado de graves sin cortar matices suaves"
+          ],
+          [
+            "Compresor (Bus de cajón)",
+            "Ratio: 3:1 | Attack: 18 ms | Release: 100 ms | GR: 3–4 dB",
+            "Dar pegada al ataque y acercar los golpes suaves al nivel principal"
+          ],
+          [
+            "Reverb Corta (Envío Aux)",
+            "Tipo: Room / Short Plate | Decay: 0,7 s | Pre-delay: 18 ms",
+            "Integrar el cajón en el espacio de la banda sin emborronar"
+          ],
+          [
+            "EQ del retorno de Reverb",
+            "Filtro paso alto (HPF) a 220 Hz | Paso bajo (LPF) a 6,5 kHz",
+            "Eliminar toda cola en los graves y suavizar el siseo metálico"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Uso inteligente del compresor: ataque lento para respetar el golpe",
+      "paragraphs": [
+        "A la hora de comprimir el cajón, evita los ataques ultrarrápidos (por debajo de 3 ms) a menos que busques aplastar la señal a propósito. Un ataque demasiado rápido aplana el impacto inicial de la mano contra la tapa y hace que el instrumento pierda presencia y retroceda en la mezcla.",
+        "Ajusta el ataque entre 15 y 25 ms para dejar pasar intacto el golpe seco de la madera y comprimir únicamente el cuerpo de la nota con un ratio moderado de 3:1 o 4:1. Con un Release rápido (entre 80 y 120 ms), el compresor se recuperará antes del siguiente golpe en semicorcheas, manteniendo el groove vivo y elástico."
+      ]
+    },
+    {
+      "heading": "Reverb corta y filtrado: la clave para que no suene a cueva",
+      "paragraphs": [
+        "Un cajón totalmente seco en estudio o en una sala muy absorbente puede sonar pequeño y desconectado de la voz o la guitarra. Para integrarlo de forma natural, crea un envío auxiliar hacia una reverb tipo Wood Room o Plate muy corta, con un tiempo de decaimiento (Decay) de entre 0,6 y 0,9 segundos y un Pre-delay de 15 a 20 milisegundos para separar el impacto seco de la cola espacial.",
+        "El paso innegociable es ecualizar el retorno de esa reverb. Inserta un filtro paso alto contundente entre 180 Hz y 240 Hz en el canal de efecto: de ese modo, únicamente los medios y los bordones agudos recibirán ambiente espacial, mientras el bombo del cajón permanece completamente seco, centrado y con pegada."
+      ],
+      "bullets": [
+        "Nunca envíes el canal de graves al 100 % hacia una reverb larga de tipo Hall.",
+        "En directo en salas pequeñas con mucha reverberación natural, prescinde de la reverb en el cajón y deja solo gate y compresión.",
+        "Si grabas con dos micros (interno + frontal), envía principalmente el micro frontal a la reverb corta para lograr un ambiente más natural."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Debo poner el compresor antes o después de la puerta de ruido?",
+      "answer": "Coloca siempre la puerta de ruido (noise gate) antes del compresor en la cadena. Si comprimes primero, elevarás el nivel del ruido de fondo y del sangrado de otros instrumentos, dificultando que el gate distinga cuándo está sonando realmente el cajón."
+    },
+    {
+      "question": "¿Qué tipo de reverb suena más natural en un cajón flamenco?",
+      "answer": "Una reverb corta tipo Small Wood Room o Studio Ambience con un decay inferior a 0,8 segundos y un filtro paso alto en 220 Hz. Aporta la sensación de una sala acústica real sin añadir colas artificiales a las bulerías rápidas."
+    },
+    {
+      "question": "¿Necesito puerta de ruido si grabo el cajón solo en estudio?",
+      "answer": "En grabaciones en solitario dentro de un estudio silencioso no suele hacer falta un gate, ya que no hay sangrado de otros músicos y es mejor conservar todo el decaimiento natural de la madera. En directo o en grabaciones con banda en la misma sala sí resulta muy útil."
+    }
+  ]
+}

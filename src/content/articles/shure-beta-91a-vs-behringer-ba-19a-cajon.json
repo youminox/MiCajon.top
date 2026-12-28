@@ -1,0 +1,229 @@
+{
+  "id": 275,
+  "slug": "shure-beta-91a-vs-behringer-ba-19a-cajon",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Shure Beta 91A vs Behringer BA 19A: ¿Compensa el Precio?",
+  "metaDescription": "Comparativa directa Shure Beta 91A vs Behringer BA 19A: diferencias de madera, respuesta acústica, precio y cuál conviene según tu estilo.",
+  "primaryKeyword": "shure beta 91a vs behringer ba 19a cajon",
+  "secondaryKeywords": [
+    "shure beta 91a",
+    "behringer ba 19a",
+    "comparativa cara a cara",
+    "cual comprar"
+  ],
+  "searchIntentSummary": "Duelo directo cara a cara entre Shure Beta 91A y Behringer BA 19A",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Behringer BA 19A",
+    "Shure SM57"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófonos de superficie (boundary / PZM) de condensador para interior de cajón",
+    "woodOrMaterial": "Chasis metálico fundido de perfil bajo con base antideslizante de goma",
+    "snareSystem": "Patrón polar semicardioide · Filtro conmutable de medios-graves · Alimentación Phantom +48V",
+    "dimensions": "Aprox. 13,9 x 9,5 x 2 cm · Peso entre 470 g (Shure) y 540 g (Behringer)",
+    "tuningTip": "Coloca el micrófono sobre una toalla fina o espuma acústica en la base interior del cajón, a 8-12 cm de la tapa frontal, para aislar vibraciones mecánicas del suelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure Beta 91A ofrece mayor rango dinámico, un control de transientes más limpio y una construcción prácticamente indestructible para giras exigentes, pero cuesta casi cuatro veces más que el Behringer BA 19A. Si tocas en salas pequeñas, acústicos o ensayos y buscas sonorizar tu cajón con un solo cable y sin pie de micro, el Behringer BA 19A entrega un 85 % del carácter sonoro por una fracción del presupuesto; si trabajas con técnicos de directo exigentes o grabas en estudio, el Shure sigue siendo el estándar indiscutible.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Shure Beta 91A vs Behringer BA 19A vs Shure SM57",
+    "headers": [
+      "Modelo",
+      "Tipo y Patrón Polar",
+      "Respuesta en Frecuencia",
+      "Interruptor de Contorno",
+      "SPL Máximo",
+      "Perfil de Uso Ideal"
+    ],
+    "rows": [
+      [
+        "Shure Beta 91A",
+        "Condensador de superficie · Semicardioide",
+        "20 Hz – 20 kHz",
+        "Plano / Corte -7 dB en 400 Hz",
+        "155 dB SPL",
+        "Directo profesional, festivales y estudio de grabación"
+      ],
+      [
+        "Behringer BA 19A",
+        "Condensador de superficie · Semicardioide",
+        "50 Hz – 18 kHz",
+        "Plano / Realce en graves y agudos",
+        "135 dB SPL",
+        "Acústicos, bares, ensayos y presupuesto ajustado"
+      ],
+      [
+        "Shure SM57",
+        "Dinámico estándar · Cardioide",
+        "40 Hz – 15 kHz",
+        "Sin interruptor (respuesta fija)",
+        "> 160 dB SPL",
+        "Microfonía frontal externa o doble micro combinado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Estándar Profesional",
+      "bestFor": "Percusionistas de gira, técnicos de directo y estudios que exigen cero acoples y máxima definición",
+      "woodOrMaterial": "Carcasa de acero fundido con rejilla integrada y conector XLR sin preamplificador externo",
+      "snareSystem": "Cápsula de condensador semicardioide +48V con selector de contorno en la base",
+      "priceRange": "290 - 340 EUR",
+      "keySpecs": [
+        "Respuesta en frecuencia de 20 Hz a 20 kHz optimizada para ataque y subgrave",
+        "Interruptor de dos posiciones: respuesta plana o recorte de 7 dB en 400 Hz",
+        "Soporta hasta 155 dB SPL sin distorsión armónica audible",
+        "Preamplificador integrado en el cuerpo (conexión XLR directa)"
+      ],
+      "pros": [
+        "Captura grave y bordón con un solo micrófono dentro del cajón sin sangrado externo",
+        "El filtro en 400 Hz limpia al instante la resonancia acartonada de cajas baratas",
+        "Construcción blindada frente a golpes accidentales al meterlo por la boca trasera"
+      ],
+      "cons": [
+        "Precio elevado si solo tocas en formatos acústicos esporádicos",
+        "Requiere alimentación Phantom +48V obligatoria en la mesa o interfaz"
+      ],
+      "analysis": "El Shure Beta 91A revolucionó la microfonía de cajón al eliminar la necesidad de llevar un pie corto de jirafa en escenarios pequeños. Al apoyarlo en el suelo interior del cajón, su cápsula semicardioide aprovecha el efecto de superficie para sumar hasta 6 dB de sensibilidad limpia frente a las reflexiones internas. En la práctica, su respuesta en graves baja con autoridad hasta los 50-60 Hz sin emborronar la mezcla, mientras que el pico natural de presencia entre 4 kHz y 7 kHz recoge el chasquido de las cuerdas o la bordonera con una rapidez de transiente asombrosa. Su interruptor inferior de recorte en 400 Hz es una herramienta salvavidas: en cajones de gama media con exceso de resonancia de caja, activarlo deja el sonido pre-ecualizado y listo para subir el fader.",
+      "queryES": "Shure Beta 91A microfono",
+      "queryUS": "Shure Beta 91A boundary microphone"
+    },
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Mejor Relación Precio",
+      "bestFor": "Músicos independientes, tríos acústicos y home studios que buscan el formato boundary sin gastar 300 euros",
+      "woodOrMaterial": "Chasis metálico pesado con base acolchada de espuma y goma antideslizante",
+      "snareSystem": "Condensador semicardioide +48V con interruptor de filtro de presencia",
+      "priceRange": "65 - 85 EUR",
+      "keySpecs": [
+        "Respuesta en frecuencia de 50 Hz a 18 kHz adaptada a percusión grave",
+        "Interruptor deslizable en la base para realce de ataque y subgrave",
+        "Preamplificador interno con conector XLR macho estándar",
+        "Incluye estuche rígido acolchado de transporte"
+      ],
+      "pros": [
+        "Cuesta menos de una cuarta parte que el Shure Beta 91A con formato idéntico",
+        "Aislamiento muy decente frente a guitarras acústicas o monitores de escenario",
+        "No necesita pinza ni soporte adicional: entra directo por la boca trasera"
+      ],
+      "cons": [
+        "Techo de SPL inferior (135 dB) y algo más de ruido propio al subir ganancia",
+        "Agudos ligeramente más ásperos si golpeas muy fuerte con mano abierta"
+      ],
+      "analysis": "El Behringer BA 19A nació claramente inspirado en el diseño de superficie del Beta 91A, pero adaptado a un rango de precio accesible para cualquier percusionista. Cuando lo colocas dentro de un cajón flamenco o peruano, la primera sorpresa es lo bien que resuelve la ecuación grave-agudo sin necesidad de dos micrófonos. Su cápsula tiene un carácter algo más coloreado en medios-bajos que el Shure, con un grave con pegada en torno a 80-100 Hz y un brillo marcado para destacar el golpe agudo superior. En salas pequeñas, bares con música en directo o ensayos amplificados, cumple con nota siempre que no lo sometas a niveles extremos de presión sonora ni a mesas de mezclas con preamplificadores ruidosos. Si ajustas un ligero recorte en 350-450 Hz desde la mesa, el resultado sorprende incluso a técnicos escépticos.",
+      "queryES": "Behringer BA 19A microfono",
+      "queryUS": "Behringer BA 19A boundary microphone"
+    },
+    {
+      "name": "Shure SM57",
+      "badge": "Alternativa Externa Versátil",
+      "bestFor": "Quienes prefieren microfonear la tapa frontal desde fuera o combinarlo con un micro de graves",
+      "woodOrMaterial": "Cuerpo tubular metálico con rejilla giratoria de plástico endurecido",
+      "snareSystem": "Cápsula dinámica cardioide pasiva (no requiere Phantom +48V)",
+      "priceRange": "105 - 125 EUR",
+      "keySpecs": [
+        "Respuesta en frecuencia de 40 Hz a 15 kHz con presencia en medios-agudos",
+        "Patrón polar cardioide muy consistente para rechazar ruido lateral",
+        "Soporta presiones sonoras extremas sin saturar ni requerir alimentación",
+        "Sirve además para congas, bongos, caja de batería y amplificadores"
+      ],
+      "pros": [
+        "Cero dependencia de Phantom +48V y fiabilidad mecánica legendaria",
+        "Captura el tacto real de los dedos y las escobillas sobre la tapa frontal"
+      ],
+      "cons": [
+        "Por sí solo carece del subgrave profundo que da un micro interno o trasero",
+        "Obliga a usar un pie de micrófono delante del cajón, estorbando en escenarios reducidos"
+      ],
+      "analysis": "Incluir el Shure SM57 en esta comparativa ayuda a entender por qué los micrófonos de superficie como el Beta 91A o el BA 19A han ganado tanto terreno. El SM57 es un todoterreno imbatible para capturar el ataque de la madera y el detalle de las escobillas desde unos 15 cm frente a la tapa frontal, pero si intentas cubrir todo el rango del cajón con un único SM57 notarás que falta cuerpo en el grave. En cambio, si ya tienes un SM57 en tu maleta, combinarlo con un Behringer BA 19A dentro de la caja te da un sistema estéreo o híbrido de dos canales muy superior a cualquier micro único, manteniendo un presupuesto total por debajo del precio de un Beta 91A.",
+      "queryES": "Shure SM57 microfono",
+      "queryUS": "Shure SM57 instrument microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia real de sonido dentro del cajón",
+      "paragraphs": [
+        "Aunque por fuera el Shure Beta 91A y el Behringer BA 19A comparten silueta de cuña plana, peso similar y patrón semicardioide, su comportamiento acústico dentro de una caja de abedul o haya muestra matices claros en cuanto subes el volumen en una PA potente. El Shure entrega una transición más lineal entre el golpe grave central y el chasquido de las cuerdas, manteniendo la separación de frecuencias incluso cuando tocas redobles rápidos de rumba o bulerías.",
+        "El Behringer BA 19A tiende a comprimir ligeramente los picos más agresivos y presenta una curva con algo más de cuerpo en medios-graves (entre 150 y 300 Hz). En un bar o en un set acústico con guitarra y voz, esa calidez extra resulta agradable y fácil de empastar; sin embargo, en un escenario grande con subwoofers de 18 pulgadas exige un poco más de trabajo con el ecualizador paramétrico de la mesa para evitar bola en graves."
+      ],
+      "callout": {
+        "label": "Consejo de técnico de directo",
+        "text": "Nunca apoyes ninguno de los dos micrófonos directamente sobre la madera desnuda del suelo del cajón. Coloca debajo una pequeña pieza de neopreno o una toalla doblada de 1 cm de grosor para desacoplar los golpes de talón y las vibraciones del entarimado."
+      }
+    },
+    {
+      "heading": "Construcción, conector XLR y resistencia en directo",
+      "paragraphs": [
+        "Meter y sacar un micrófono por el agujero trasero de 12 centímetros de un cajón es una prueba de fuego para cualquier conector. El Shure Beta 91A integra el preamplificador dentro del propio chasis de acero y ofrece un conector XLR macho empotrado que no sobresale en exceso, además de tolerar tirones accidentales del cable sin holguras con el paso de los años.",
+        "El Behringer BA 19A replica esa comodidad de conexión directa sin cables intermedios mini-XLR, algo que se agradece frente a modelos antiguos que usaban adaptadores externos frágiles. Su carcasa metálica es sólida y sorprende positivamente para su precio, aunque el interruptor deslizable de la base y las tolerancias del conector XLR son algo más sencillos que los de Shure. Si lo guardas siempre en su estuche tras cada bolo, te durará años sin problemas."
+      ]
+    },
+    {
+      "heading": "Cómo colocarlos y ecualizarlos para evitar acoples",
+      "paragraphs": [
+        "La ventaja principal de un micrófono boundary dentro del cajón es su altísimo rechazo a la realimentación (feedback), porque las propias paredes de madera actúan como pantalla física frente a los monitores de cuña. Aun así, la posición exacta dentro de la caja cambia radicalmente el balance entre grave y agudo:",
+        "Cuanto más cerca sitúes la cápsula de la tapa frontal golpeadora, más protagonismo tendrán las cuerdas en V o la bordonera; cuanto más la retrases hacia la boca trasera, más dominará el grave profundo y la resonancia del aire."
+      ],
+      "bullets": [
+        "Posición equilibrada estándar: a unos 10 cm detrás de la tapa frontal, centrado y apuntando ligeramente hacia arriba.",
+        "Para flamenco con mucha definición de bordón: acércalo a 5-7 cm de la tapa y activa el recorte de 400 Hz en el Beta 91A.",
+        "Para percusión peruana sin bordonera: retrásalo hacia el centro de la base (14-16 cm) para recoger el grave redondo de la madera.",
+        "Filtro paso alto (HPF) en mesa: fíjalo entre 45 Hz y 55 Hz para eliminar ruidos subsónicos de pisadas sin perder pegada."
+      ]
+    },
+    {
+      "heading": "Cuándo merece la pena pagar el Shure y cuándo elegir Behringer",
+      "paragraphs": [
+        "La decisión económica entre ambos modelos no debería basarse solo en el logotipo, sino en cuántas veces al mes vas a amplificar tu cajón y en qué tipo de equipo se va a conectar. Si tocas más de 30 bolos al año, compartes escenario con baterías o instrumentos eléctricos de alto volumen y valoras que el técnico de sonido sonría al ver tu micro en el rider, el Shure Beta 91A es una inversión segura que conserva además un excelente valor de reventa.",
+        "Por el contrario, si estás montando tu primer equipo de directo para salas pequeñas, bodas, ensayos o grabaciones caseras en interfaz de audio, gastar 300 euros en un solo micrófono puede desequilibrar tu presupuesto. El Behringer BA 19A te resuelve la sonorización interna de forma limpia por menos de 80 euros, dejándote margen para invertir en una buena funda acolchada, un cable XLR profesional o un segundo micro dinámico como el SM57."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un micrófono de superficie para cajón",
+    "paragraphs": [
+      "Antes de decidirte entre el Shure Beta 91A y el Behringer BA 19A, verifica siempre que tu mesa de mezclas, altavoz autoamplificado o tarjeta de sonido disponga de alimentación Phantom +48V real. A diferencia de los micros dinámicos tradicionales, ambos modelos incorporan cápsulas de condensador que no emitirán señal alguna si conectas el cable a una entrada sin Phantom, algo frecuente en amplificadores acústicos antiguos o combos de calle a batería.",
+      "Ten en cuenta también las dimensiones de la boca trasera de tu cajón. El diámetro estándar oscila entre 11,5 y 13 cm, espacio más que suficiente para introducir cualquiera de los dos micrófonos en diagonal. Por último, utiliza un cable XLR con conector acodado (en L) o un cable flexible de buena calidad: un conector recto demasiado largo puede chocar con la tapa trasera o forzar la salida si apoyas el cajón cerca de una pared."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito dos micrófonos si uso el Shure Beta 91A o el Behringer BA 19A?",
+      "answer": "En el 90 % de los directos con un solo micrófono de superficie dentro del cajón es suficiente, ya que recoge tanto el grave interno como el chasquido de la bordonera. Solo en estudio o grandes giras se añade un segundo micro dinámico o de condensador frente a la tapa frontal para tener control independiente de ambos planos."
+    },
+    {
+      "question": "¿Se puede usar el Behringer BA 19A en un amplificador de guitarra acústica?",
+      "answer": "Sí, siempre que el canal de micrófono XLR de tu amplificador suministre alimentación Phantom +48V (muchos modelos de Fishman, Roland o Acus la incluyen). Si tu combo no tiene Phantom, necesitarás intercalar una fuente de alimentación Phantom externa entre el micro y el ampli."
+    },
+    {
+      "question": "¿Cuál de los dos acopla menos en escenarios pequeños?",
+      "answer": "El Shure Beta 91A ofrece un margen ligeramente superior antes del acople gracias a su cápsula más controlada en frecuencias medias-bajas y a su filtro de 400 Hz, aunque ambos superan con holgura a cualquier micrófono externo colocado sobre pie."
+    },
+    {
+      "question": "¿Vale la pena combinar cualquiera de los dos con un Shure SM57?",
+      "answer": "Sí. Si dispones de dos canales libres en tu mesa o interfaz, colocar el BA 19A o el Beta 91A dentro para el cuerpo grave y un SM57 a 15 cm frente a la tapa para el toque de dedos y escobillas ofrece un sonido de estudio inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

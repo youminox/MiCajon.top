@@ -1,0 +1,205 @@
+{
+  "id": 55,
+  "slug": "como-microfonear-cajon-1-vs-2-microfonos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Microfonear un Cajón: Técnica de 1 vs 2 Micrófonos",
+  "metaDescription": "Guía práctica sobre como microfonear un cajon en directo y estudio: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "como microfonear un cajon en directo y estudio",
+  "secondaryKeywords": [
+    "como microfonear un",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como microfonear un cajon en directo y estudio",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Shure SM57"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Microfonía profesional de cajón en directo y estudio de grabación",
+    "woodOrMaterial": "Cápsula de condensador de superficie (PZM/Boundary) + dinámico cardioide de instrumento",
+    "snareSystem": "Captación diferenciada: graves traseros (60–120 Hz) y chasquido frontal (2–6 kHz)",
+    "dimensions": "Distancias clave: 0 cm en interior, 10–15 cm en boca trasera, 15–30 cm en tapa frontal",
+    "tuningTip": "Al usar 2 micrófonos enfrentados (frontal y trasero), invierte la polaridad (botón Ø) en uno de los canales para evitar cancelación de fase en los graves."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica de 1 micrófono es ideal para escenarios pequeños o cambios rápidos: un micrófono de superficie dentro del cajón (sobre una espuma) o un dinámico de bombo a 10 cm de la boca trasera ofrece buen cuerpo sin acoples. La técnica de 2 micrófonos (uno trasero/interno para el grave y un dinámico o condensador frontal para el chasquido) proporciona control total de mezcla, mayor definición en notas fantasma y sonido de estudio, siempre que se invierta la fase de uno de los canales.",
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Estándar en giras profesionales",
+      "bestFor": "Captación interna limpia sin pie de micro, con grave contundente y ataque definido",
+      "category": "Micrófono de superficie (Boundary) semicardioide",
+      "woodOrMaterial": "Carcasa metálica reforzada con rejilla de acero y previo integrado",
+      "snareSystem": "Patrón polar semicardioide optimizado para superficies planas y recintos cerrados",
+      "priceRange": "280 € – 330 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 20 Hz a 20 kHz adaptada a impactos de baja frecuencia",
+        "Conmutador integrado de contorno de medios (recorte en 400 Hz para limpiar resonancia de caja)",
+        "Soporta hasta 155 dB SPL sin distorsionar",
+        "No requiere pie de micrófono externo: se apoya dentro del cajón sobre gomaespuma"
+      ],
+      "pros": [
+        "Aislamiento sobresaliente frente a otros instrumentos del escenario (guitarras, monitores)",
+        "Cero riesgo de tropiezos con pies de micro alrededor del percusionista",
+        "El filtro de medios integrado elimina al instante el sonido encajonado"
+      ],
+      "cons": [
+        "Requiere alimentación Phantom (+48V) desde la mesa de mezclas o interfaz",
+        "Su inversión es más alta que la de un micrófono dinámico convencional"
+      ],
+      "analysis": "El Shure Beta 91A es el recurso favorito de los técnicos de directo cuando un cajón debe sonar grande en salas ruidosas o festivales. Al apoyarse directamente en la base interior del cajón (preferiblemente sobre un trozo fino de espuma acústica para desacoplar golpes de pie o vibraciones del suelo), capta tanto la presión del grave como parte del ataque de las cuerdas internas. Si además activas su conmutador de recorte en medios-graves, el sonido llega a la mesa prácticamente mezclado, con una pegada imposible de igualar con un solo micro externo.",
+      "queryES": "Shure Beta 91A microfono",
+      "queryUS": "Shure Beta 91A microphone"
+    },
+    {
+      "name": "Shure SM57",
+      "badge": "El todoterreno para el chasquido frontal",
+      "bestFor": "Captar el ataque de los dedos, las escobillas y el timbre de la madera en la tapa frontal",
+      "category": "Micrófono dinámico cardioide",
+      "woodOrMaterial": "Cápsula dinámica Unidyne III con cuerpo metálico robusto",
+      "snareSystem": "Patrón cardioide muy direccional que rechaza el ruido lateral",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Respuesta de 40 Hz a 15 kHz con realce natural de presencia entre 3 kHz y 6 kHz",
+        "No necesita alimentación Phantom (+48V)",
+        "Resistencia mecánica legendaria frente a golpes accidentales con baquetas o manos",
+        "Impedancia de 150 ohmios compatible con cualquier mesa o previo"
+      ],
+      "pros": [
+        "Realza con naturalidad el chasquido flamenco y el roce de las escobillas",
+        "Muy resistente a la realimentación (acoples) en directos con monitores cerca",
+        "Precio contenido y utilidad garantizada para amplis, cajas o percusión menor"
+      ],
+      "cons": [
+        "Por sí solo en la tapa frontal no recoge suficiente subgrave profundo",
+        "Necesita un pie de jirafa bajo colocado frente al percusionista"
+      ],
+      "analysis": "Cuando pasas de microfonear un cajón con un solo micro a una configuración dual, el Shure SM57 es el compañero natural para la tapa frontal. Mientras el micro trasero o interno se encarga del peso del grave, el SM57 apuntando a unos 15–20 cm hacia el tercio superior de la tapa recoge cada matiz de las notas fantasma, el timbre de la madera y el barrido de las escobillas. Al ser dinámico y cardioide, no capta en exceso el ambiente de la sala ni la guitarra acústica que tengas al lado.",
+      "queryES": "Shure SM57 microfono",
+      "queryUS": "Shure SM57 microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cuándo elegir 1 micrófono y cuándo dar el salto a 2 micrófonos",
+      "paragraphs": [
+        "La decisión entre usar uno o dos micrófonos para sonorizar un cajón depende de tres factores: el tamaño del escenario, el número de canales disponibles en la mesa y el estilo musical. En formatos acústicos íntimos (dúo de guitarra y cajón en un bar, o ensayo grabado con una interfaz de dos entradas), un solo micrófono bien ubicado resuelve el 80 % de las necesidades sin complicar la fase ni el cableado.",
+        "Sin embargo, en cuanto entra un bajo eléctrico, una banda completa o una grabación de estudio donde el cajón sustituye a la batería, un único micrófono obliga a elegir: si lo pones atrás tendrás grave pero perderás articulación de dedos; si lo pones delante tendrás chasquido pero te faltará pegada en el pecho. La técnica de dos micrófonos separa ambos mundos para ecualizarlos y comprimirlos de forma independiente."
+      ],
+      "bullets": [
+        "Usa 1 micrófono si buscas rapidez de montaje, pocos canales libres, cero problemas de fase y máximo rechazo en escenarios pequeños.",
+        "Usa 2 micrófonos si necesitas presencia de escobillas, definición en notas fantasma rápidas, o control separado entre bombo (grave) y caja (agudo) en la mezcla."
+      ]
+    },
+    {
+      "heading": "Comparativa técnica: técnica de 1 vs 2 micrófonos",
+      "paragraphs": [
+        "La siguiente tabla resume las diferencias prácticas entre ambas configuraciones para que escojas la más eficiente según tu bolo o sesión de grabación."
+      ],
+      "table": {
+        "caption": "Comparación entre microfonía simple y dual en cajón",
+        "headers": [
+          "Criterio",
+          "1 Micrófono (Boca o Interior)",
+          "2 Micrófonos (Trasero/Interno + Frontal)"
+        ],
+        "rows": [
+          [
+            "Balance grave / agudo",
+            "Fijo según la posición del micro",
+            "Ajustable al milímetro desde la mesa"
+          ],
+          [
+            "Riesgo de cancelación de fase",
+            "Nulo",
+            "Alto si no se invierte la polaridad (Ø)"
+          ],
+          [
+            "Tiempo de prueba de sonido",
+            "1–2 minutos",
+            "5–10 minutos"
+          ],
+          [
+            "Claridad de escobillas y dedos",
+            "Media (depende de si es interno)",
+            "Muy alta gracias al micro frontal"
+          ],
+          [
+            "Estabilidad frente a acoples",
+            "Muy alta con micro interno",
+            "Media-alta (cuidado con el micro frontal)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo colocar 1 solo micrófono para un sonido equilibrado",
+      "paragraphs": [
+        "Si solo dispones de un canal, tienes dos opciones ganadoras. La primera es introducir un micrófono de superficie (como el Shure Beta 91A o Behringer BA 19A) dentro del cajón, apoyado en la base sobre una lámina fina de gomaespuma y mirando hacia la tapa golpeadora. Esta posición recoge el grave de la caja de resonancia y, sorprendentemente, capta bastante bien el chasquido de las cuerdas interiores.",
+        "La segunda opción, si solo cuentas con un micrófono dinámico de bombo o instrumento convencional en un pie, consiste en colocarlo detrás del cajón, a unos 12–15 cm de la boca trasera y ligeramente descentrado hacia el borde del agujero (nunca justo en el centro de la corriente de aire). Si el sonido resulta demasiado oscuro, angula el micrófono unos 30 grados hacia arriba apuntando al interior de la tapa."
+      ],
+      "callout": {
+        "label": "Truco rápido en directo",
+        "text": "Si solo tienes un SM57 y necesitas sonorizar un cajón en un acústico de emergencia, colócalo delante a unos 25 cm apuntando al centro-bajo de la tapa, nunca pegado a la boca trasera; así conservarás un balance natural sin saturar la cápsula."
+      }
+    },
+    {
+      "heading": "La técnica de 2 micrófonos y el control de la fase",
+      "paragraphs": [
+        "Al microfonear con dos cápsulas —una trasera o interna para el grave y otra frontal para el ataque de las manos— estás captando la misma fuente sonora desde lados opuestos. Cuando golpeas la tapa, la madera se desplaza hacia dentro (compresión en el micro trasero, rarefacción en el frontal). Si sumas ambas señales tal cual, las frecuencias graves entre 70 Hz y 150 Hz se cancelan entre sí y el cajón suena hueco y sin peso.",
+        "Para solucionarlo, sigue siempre este orden durante la prueba de sonido: abre primero el canal del micrófono trasero/interno hasta conseguir un grave sólido; después sube poco a poco el micrófono frontal hasta que aparezca el chasquido de los dedos; y por último pulsa el botón de inversión de polaridad (Ø) en el canal frontal. Quédate con la posición en la que el grave suene más lleno y redondo."
+      ],
+      "bullets": [
+        "Micro frontal (Shure SM57 o condensador de diafragma pequeño): a 15–25 cm de la tapa, apuntando al tercio superior o ligeramente lateral para no molestar a las rodillas del músico.",
+        "Micro trasero/interno (Shure Beta 91A, Beta 52A o Audix D6): dentro del cajón o a 10–15 cm de la boca trasera.",
+        "Filtro paso alto (HPF): aplica un corte de graves agresivo en el canal frontal (alrededor de 150–200 Hz) para que solo aporte agudos y medios, evitando que ensucie el grave del canal trasero."
+      ]
+    },
+    {
+      "heading": "Errores habituales que arruinan la toma",
+      "paragraphs": [
+        "El error más repetido es colocar el micrófono frontal demasiado cerca de las manos: cualquier movimiento del percusionista al inclinarse cambia drásticamente el volumen y provoca golpes de aire desagradables. Mantener al menos 15–20 cm de distancia estabiliza la dinámica.",
+        "También es muy común olvidarse de desacoplar el micrófono interno. Si apoyas un micrófono de superficie directamente sobre la madera desnuda del fondo del cajón, cada vez que el músico mueva los pies o golpee el suelo se colará un ruido sordo por toda la PA. Un simple cuadrado de alfombrilla de ratón o espuma de 1 cm debajo del micro elimina el problema."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un micrófono de condensador de estudio delante del cajón en directo?",
+      "answer": "Sí, especialmente un condensador de diafragma pequeño (como un Shure SM81 o Rode NT5) en escenarios acústicos tranquilos. En salas con batería o monitores a alto volumen, un dinámico como el SM57 es mucho más seguro frente a acoples."
+    },
+    {
+      "question": "¿Dónde coloco el cable del micrófono si lo meto dentro del cajón?",
+      "answer": "Saca el cable XLR por la boca trasera procurando que no toque los bordes de madera del agujero ni las cuerdas internas. Fija el cable a una pata del asiento o enróllalo suavemente en la base exterior para que no vibre."
+    },
+    {
+      "question": "¿Qué hago si mi mesa de mezclas pequeña no tiene botón de inversión de fase (Ø)?",
+      "answer": "Puedes evitar la cancelación colocando ambos micrófonos en el mismo lado (por ejemplo, uno en la boca trasera y otro en el lateral de la tapa apuntando hacia adelante) o utilizando un cable adaptador inversor de polaridad XLR en el canal frontal."
+    },
+    {
+      "question": "¿Es mejor un micro de pinza en la boca trasera que un pie de micro?",
+      "answer": "Los micrófonos de pinza son muy cómodos si el percusionista se inclina mucho hacia atrás al tocar, ya que mantienen siempre la misma distancia respecto a la boca. Solo asegúrate de que la pinza tenga buena suspensión elástica para no transmitir vibraciones de la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

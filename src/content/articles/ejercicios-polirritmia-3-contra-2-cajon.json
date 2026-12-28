@@ -1,0 +1,180 @@
+{
+  "id": 198,
+  "slug": "ejercicios-polirritmia-3-contra-2-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-percusion-pie",
+  "title": "Polirritmia 3 contra 2 Aplicada al Cajón Flamenco y Afroperuano",
+  "metaDescription": "Domina la polirritmia 3 contra 2 en cajón flamenco y afroperuano paso a paso: método de la cuadrícula de 6 tiempos, ejercicios con manos y pie y aplicaciones reales.",
+  "primaryKeyword": "polirritmia 3 contra 2 en cajon percusion",
+  "secondaryKeywords": [
+    "polirritmia 3 contra",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre polirritmia 3 contra 2 en cajon percusion",
+  "amazonBrandsModels": [
+    "Schlagwerk 2inOne CP404"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón flamenco o afroperuano (con o sin pedal de pie)",
+    "woodOrMaterial": "Tapa de abedul de 3 mm con buena diferenciación tonal entre grave y agudo",
+    "snareSystem": "Bordonera desmontable (sistema 2inOne) o cuerdas en V tensadas para claridad polirrítmica",
+    "dimensions": "Estándar 50 x 30 x 30 cm",
+    "tuningTip": "Para estudiar polirritmias entre manos o con el pie, busca un contraste nítido entre el grave central y los agudos de las esquinas; si el bordón tapa el grave, destensa o retira la bordonera temporalmente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La polirritmia 3 contra 2 (tres pulsos equidistantes superpuestos sobre dos pulsos en el mismo ciclo) se domina en el cajón mediante el mínimo común múltiplo de 6 subdivisiones: cuenta del 1 al 6 a velocidad constante, golpea el ritmo de 3 con una mano en los números 1, 3 y 5, y el ritmo de 2 con la otra mano (o con el pie) en los números 1 y 4. La frase mnemotécnica «CO-ME PA-TA-TA» reproduce al instante su cadencia sonora.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Schlagwerk 2inOne CP404",
+      "badge": "Referencia para estudio flamenco y afroperuano",
+      "bestFor": "Percusionistas que practican tanto flamenco con bordón como landó o festejo afroperuano en seco",
+      "woodOrMaterial": "Cuerpo de abedul de 8 capas y tapa frontal de abedul báltico",
+      "snareSystem": "Espiral extraíble 2inOne de 40 bordones que convierte el cajón de flamenco a peruano en segundos",
+      "priceRange": "155 € - 185 €",
+      "keySpecs": [
+        "Sistema 2inOne desmontable sin herramientas para pasar de sonido moderno a tradicional",
+        "Grave profundo de 50 cm de altura ideal para distinguir la voz grave en el 3 contra 2",
+        "Tapa de abedul de respuesta uniforme en ambas esquinas",
+        "Compatible con pedales de cajón estándar por su base estable"
+      ],
+      "pros": [
+        "Versatilidad total para estudiar compases de 6/8 afroperuanos sin bordón y bulerías con bordón",
+        "Separación de frecuencias muy limpia entre el centro y las esquinas",
+        "Construcción alemana robusta de referencia en conservatorios"
+      ],
+      "cons": [
+        "No incluye funda de serie",
+        "El grave puede resultar algo grande si prefieres cajones flamencos muy secos"
+      ],
+      "analysis": "Cuando trabajas la polirritmia 3 contra 2, la claridad entre las dos voces (grave contra agudo, o mano izquierda contra derecha) lo es todo. El Schlagwerk 2inOne CP404 brilla precisamente aquí porque te permite practicar en modo flamenco —con 40 bordones sensibles para los tresillos en las esquinas— y extraer la espiral en diez segundos cuando pasas a estudiar un landó o un festejo afroperuano, donde el cajón tradicional suena a madera pura sin metal. Su altura de 50 cm ofrece una caja de resonancia generosa para que la voz de «2» en el centro no quede enterrada bajo la de «3».",
+      "queryES": "Schlagwerk CP404 2inOne cajon",
+      "queryUS": "Schlagwerk CP404 2inOne Large Cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la polirritmia 3 contra 2 y por qué define el flamenco y la música afroperuana",
+      "paragraphs": [
+        "La polirritmia 3 contra 2 (también llamada hemiola cuando aparece alternando en el compás) consiste en hacer sonar tres golpes exactamente equidistantes mientras otra voz ejecuta dos golpes equidistantes dentro del mismo marco temporal. Lejos de ser un ejercicio matemático frío, es el motor rítmico que da ese balanceo magnético a la bulería, las alegrías, la guajira, el festejo y el landó afroperuano.",
+        "En el cajón flamenco y afroperuano, esta dualidad permite que una misma frase se sienta en compás binario (de 2 tiempos, 1-2-3 / 1-2-3 como un 6/8) o en compás ternario (de 3 tiempos, 1-2 / 1-2 / 1-2 como un 3/4) sin cambiar el pulso real. Dominarla con independencia en las manos y en el pie multiplica tus recursos para acompañar palmas, guitarras o cantos."
+      ]
+    },
+    {
+      "heading": "El método de la cuadrícula de 6 pasos para interiorizar el sonido",
+      "paragraphs": [
+        "Intentar calcular «tres contra dos» de oído desde cero suele frustrar al cerebro porque intenta dividir el tiempo en dos mitades y tres tercios a la vez. El atajo infalible pasa por usar el mínimo común múltiplo de ambos números: 6. Si divides el ciclo en 6 corcheas o pulsos iguales, ambos ritmos encajan en casillas exactas.",
+        "La voz de 2 golpes cae en los tiempos 1 y 4 (cada tres pasos: 1-2-3, 4-5-6). La voz de 3 golpes cae en los tiempos 1, 3 y 5 (cada dos pasos: 1-2, 3-4, 5-6). Si lo lees seguido pronunciando qué mano suena en cada casilla obtienes: AMBAS (1) - silencio (2) - TRES (3) - DOS (4) - TRES (5) - silencio (6). Cántalo en voz alta usando la frase «CO-ME PA-TA-TA» (CO=ambas, ME=3, PA=2, TA=3, y el último TA cierra la cadencia en el siguiente 1) antes de tocar la madera."
+      ],
+      "table": {
+        "caption": "Cuadrícula matemática de la polirritmia 3 contra 2 en 6 subdivisiones",
+        "headers": [
+          "Subdivisión (1 a 6)",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "rows": [
+          [
+            "Voz de 2 (Grave / Pie / Mano Izq.)",
+            "GOLPE (1)",
+            "-",
+            "-",
+            "GOLPE (2)",
+            "-",
+            "-"
+          ],
+          [
+            "Voz de 3 (Agudo / Mano Der.)",
+            "GOLPE (1)",
+            "-",
+            "GOLPE (2)",
+            "-",
+            "GOLPE (3)",
+            "-"
+          ],
+          [
+            "Resultado combinado",
+            "JUNTOS",
+            "Silencio",
+            "Der.",
+            "Izq.",
+            "Der.",
+            "Silencio"
+          ],
+          [
+            "Sílabas guía (sin parar)",
+            "JUNTOS",
+            "...",
+            "PA",
+            "TA",
+            "TA",
+            "..."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4 ejercicios progresivos en el cajón (de manos alternas a pedal de pie)",
+      "paragraphs": [
+        "Una vez que escuchas claramente la melodía rítmica «juntos - der - izq - der», trasládala al cajón con cuatro niveles de dificultad creciente. Empieza siempre con metrónomo lento (entre 65 y 75 BPM contando cada ciclo de 6) para que la coordinación muscular se grabe sin tensiones.",
+        "Cuando superes el nivel 2, prueba a invertir los roles de las manos: que la izquierda haga el 3 y la derecha el 2. Esa inversión evita vicios de simetría y prepara el terreno para el nivel 4, donde el pie derecho (con un pedal de cajón o stompbox) sostiene uno de los pulsos mientras las manos improvisan encima."
+      ],
+      "bullets": [
+        "Ejercicio 1 (Manos separadas en timbre): Mano izquierda en el grave (casillas 1 y 4) y mano derecha en la esquina aguda (casillas 1, 3 y 5). Mantén 2 minutos seguidos.",
+        "Ejercicio 2 (Inversión de manos): Mano derecha en el grave (1 y 4) y mano izquierda en la esquina aguda (1, 3 y 5). Ayuda a equilibrar la mano débil.",
+        "Ejercicio 3 (Cambio de acento en compás de 12 tiempos flamenco): Toca dos ciclos seguidos con el 2 en el grave y los dos siguientes marcando el 3 en el grave (1, 3, 5) para sentir el giro clásico de la hemiola en bulerías y alegrías.",
+        "Ejercicio 4 (Con pedal de cajón o pie marcando): Golpea el 2 con el pie derecho (casillas 1 y 4) y toca el 3 con las manos alternadas (casillas 1, 3 y 5) en la tapa superior."
+      ],
+      "callout": {
+        "label": "Regla de oro al estudiar con metrónomo",
+        "text": "Pon el metrónomo marcando solo el tiempo 1 y 4 (el pulso de 2) durante tres minutos, y luego cámbialo para que marque los tiempos 1, 3 y 5 (el pulso de 3) sin que tus manos cambien lo que están tocando. Ese cambio de perspectiva auditiva es el momento en que realmente dominas la polirritmia."
+      }
+    },
+    {
+      "heading": "Aplicación práctica: de la bulería al festejo y el landó",
+      "paragraphs": [
+        "En el flamenco de compás de amalgama (12 tiempos: 1-2-3, 1-2-3, 1-2, 1-2, 1-2), los seis primeros tiempos funcionan de forma natural como un bloque de 6/8 donde el cajonero acentúa el 1 y el 4, mientras que los seis últimos tiempos suelen agruparse de dos en dos (1-3-5). Entender el 3 contra 2 te permite deslizar remates ternarios sobre el acompañamiento binario de las palmas sin perder nunca el cierre en el tiempo 10 o 12.",
+        "En la música afroperuana, especialmente en el landó lento y en el panalivio, el cajón dialoga constantemente entre el pulso grave de dos golpes por compás y las frases de tres notas que dibuja la quijada o la guitarra criolla. Aplicar este ejercicio con volumen contenido y notas fantasma entre las casillas vacías (2 y 6) aporta un sabor orgánico inmediato."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuál es el error más común al practicar el 3 contra 2 en cajón?",
+      "answer": "Acelerar la mano que toca las casillas 3 y 5 o convertir el ritmo en un tresillo irregular donde el tiempo 4 (la mano izquierda) se adelanta. Grábate con el móvil a tempo lento para comprobar que las dos voces suenan perfectamente simétricas."
+    },
+    {
+      "question": "¿Necesito un pedal de cajón para trabajar esta polirritmia?",
+      "answer": "No es obligatorio. Puedes empezar con las dos manos sobre el cajón (una en el grave y otra en el agudo) o marcando el pulso de 2 con el talón en el suelo mientras las manos tocan el de 3."
+    },
+    {
+      "question": "¿Cuánto tiempo diario hace falta para automatizar el 3 contra 2?",
+      "answer": "Con 10 minutos diarios bien enfocados y usando la cuadrícula de 6 pasos con metrónomo, la mayoría de estudiantes logra ejecutar el patrón básico con fluidez en una o dos semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-para-cajon",
+    "mejores-stompboxes-panderetas-pie",
+    "schlagwerk-cap100-pedal-cajon",
+    "cajones-stompbox-ortega",
+    "mejores-bongos-calidad-precio"
+  ]
+}

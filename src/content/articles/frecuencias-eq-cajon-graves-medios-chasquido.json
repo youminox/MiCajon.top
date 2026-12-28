@@ -1,0 +1,211 @@
+{
+  "id": 266,
+  "slug": "frecuencias-eq-cajon-graves-medios-chasquido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Mapa de Frecuencias del Cajón: Dónde Están el Grave y el Chasquido",
+  "metaDescription": "Guía práctica sobre tabla frecuencias ecualizacion cajon flamenco: técnica explicada paso a paso, errores habituales, tabla de referencia y ajustes en vivo.",
+  "primaryKeyword": "tabla frecuencias ecualizacion cajon flamenco",
+  "secondaryKeywords": [
+    "tabla frecuencias ecualizacion",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre tabla frecuencias ecualizacion cajon flamenco",
+  "amazonBrandsModels": [
+    "Audix D6"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Guía técnica de ecualización (EQ) para cajón flamenco y peruano",
+    "woodOrMaterial": "Aplicable a tapas de abedul, haya, pino o caoba y sistemas de bordones/cuerdas",
+    "snareSystem": "Separación espectral: grave trasero (60–120 Hz) vs chasquido frontal (2,5–6 kHz)",
+    "dimensions": "Rango útil del instrumento: 55 Hz a 12 kHz (filtro paso alto recomendado en 45–55 Hz)",
+    "tuningTip": "Antes de tocar la EQ, mueve el micrófono trasero 5 cm hacia fuera de la boca si notas exceso de aire o resonancia en 120 Hz."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1544,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El grave profundo del cajón flamenco reside entre 60 Hz y 100 Hz, el cuerpo o posible encajonamiento en madera aparece entre 200 Hz y 400 Hz, y el chasquido característico de los bordones o cuerdas se sitúa entre 2,5 kHz y 6 kHz. Aplicando un filtro paso alto en 50 Hz, recortando levemente alrededor de 250 Hz y realzando con suavidad los 4 kHz conseguirás un cajón definido, con pegada y sin bolas de graves.",
+  "products": [
+    {
+      "name": "Audix D6",
+      "badge": "Referencia en Graves",
+      "bestFor": "Capturar la boca trasera del cajón con pegada instantánea y mínima ecualización",
+      "woodOrMaterial": "Cuerpo de aluminio mecanizado con rejilla de acero resistente a giras",
+      "snareSystem": "Patrón hipercardioide · Respuesta 30 Hz – 15 kHz · Curva pre-ecualizada en V",
+      "priceRange": "195 € – 245 €",
+      "keySpecs": [
+        "Realce natural en subgraves (60 Hz) y presencia de ataque (4–5 kHz)",
+        "Atenuación integrada en medios-graves para evitar sonido acartonado",
+        "Patrón hipercardioide que reduce acoples en escenarios ruidosos",
+        "Soporta más de 144 dB SPL sin distorsión"
+      ],
+      "pros": [
+        "Entrega un sonido de cajón listo para mezcla casi sin tocar la EQ de la mesa",
+        "Aísla muy bien la boca trasera frente a guitarras o monitores cercanos",
+        "Construcción compacta y robusta fácil de colocar detrás del cajón"
+      ],
+      "cons": [
+        "Su curva en V es menos neutra si buscas un timbre 100 % acústico tradicional",
+        "Necesita acompañarse de un micro frontal si quieres detalle fino de escobillas"
+      ],
+      "analysis": "El Audix D6 es uno de los micrófonos más agradecidos cuando se busca un grave contundente en el cajón sin pelearse con la mesa de mezclas. Su cápsula ya incorpora de fábrica un realce musical en torno a los 60 Hz y una limpieza natural en la zona de los 250–350 Hz, justo donde suelen acumularse las resonancias molestas de la madera. Al colocarlo ligeramente angulado a unos cuatro dedos de la boca trasera, entrega un bajo redondo y controlado que convive con el bajo eléctrico o el contrabajo sin emborronar la mezcla.",
+      "queryES": "Audix D6 microfono",
+      "queryUS": "Audix D6 microphone"
+    },
+    {
+      "name": "Shure SM57",
+      "badge": "Estándar Frontal",
+      "bestFor": "Capturar el ataque de los dedos, los bordones y el chasquido en la tapa delantera",
+      "woodOrMaterial": "Chasis metálico fundido con rejilla rotatoria de policarbonato",
+      "snareSystem": "Dinámico cardioide · Respuesta 40 Hz – 15 kHz · Realce natural en medios-agudos",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Realce de presencia entre 3 kHz y 6 kHz ideal para bordones",
+        "Patrón cardioide uniforme que rechaza sonido lateral del escenario",
+        "No requiere alimentación phantom (+48V)",
+        "Extremadamente resistente a golpes accidentales"
+      ],
+      "pros": [
+        "Capta el chasquido del cajón flamenco con enorme naturalidad y cero estridencia",
+        "Precio accesible y fiabilidad absoluta tanto en directo como en estudio",
+        "Fácil de combinar con un micro trasero aplicando inversión de fase si es necesario"
+      ],
+      "cons": [
+        "Por sí solo se queda corto en subgraves si no se suma un micro en la boca",
+        "Requiere un pie pequeño o pinza de aro para posicionarlo cómodamente"
+      ],
+      "analysis": "Cuando trabajas con una configuración de dos micrófonos en el cajón, el Shure SM57 colocado a unos 25 centímetros frente a la esquina superior de la tapa hace magia con el chasquido. Su respuesta realza de forma orgánica la banda de 3 a 6 kHz sin resultar metálica ni fatigante, permitiendo que las notas fantasma y el roce de las yemas se entiendan con claridad sobre la guitarra flamenca.",
+      "queryES": "Shure SM57 microfono",
+      "queryUS": "Shure SM57 microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla completa de frecuencias del cajón: dónde actuar y qué evitar",
+      "paragraphs": [
+        "Ecualizar un cajón flamenco o peruano sin conocer su comportamiento acústico suele llevar al mismo error: subir graves y agudos al máximo hasta conseguir un sonido artificial, hueco y propenso a acoplarse. Cada madera y cada sistema de bordonera (cuerdas de guitarra o bordones de caja) concentra su energía en bandas muy concretas.",
+        "La siguiente tabla de referencia resume exactamente qué ocurre en cada rango de frecuencias y cuál es el ajuste más efectivo tanto en consola analógica como en ecualizador paramétrico digital."
+      ],
+      "table": {
+        "caption": "Mapa de frecuencias de ecualización para cajón flamenco y peruano",
+        "headers": [
+          "Rango (Hz / kHz)",
+          "Qué aporta al sonido",
+          "Problema habitual",
+          "Ajuste recomendado"
+        ],
+        "rows": [
+          [
+            "20 – 50 Hz",
+            "Sub-aire y vibración del suelo",
+            "Ruido de pisadas, soplido de aire y acoples",
+            "Filtro Paso Alto (HPF) obligatorio entre 45 y 55 Hz"
+          ],
+          [
+            "60 – 100 Hz",
+            "Peso y profundidad del grave (bombo)",
+            "Exceso si el micro está dentro de la boca",
+            "Realce suave (+2 a +4 dB) en 75–85 Hz si falta cuerpo"
+          ],
+          [
+            "180 – 350 Hz",
+            "Calidez de la madera del casco",
+            "Sonido acartonado, opaco o 'de caja de cartón'",
+            "Recorte quirúrgico (-3 a -5 dB) con Q media en 220–280 Hz"
+          ],
+          [
+            "600 Hz – 1,2 kHz",
+            "Definición de notas medias y toque seco",
+            "Sonido nasal o demasiado plástico en tapas finas",
+            "Atenuar levemente (-2 dB) si suena muy 'madera dura'"
+          ],
+          [
+            "2,5 – 6 kHz",
+            "Chasquido de bordones y ataque de dedos",
+            "Estridencia si se abusa por encima de 5 kHz",
+            "Realce musical (+2 a +4 dB) en 3,5–4,5 kHz"
+          ],
+          [
+            "8 – 12 kHz",
+            "Aire, escobillas y detalle fino de uñas",
+            "Siseo de platillos o ambiente de sala",
+            "Shelf suave (+1,5 dB) solo en estudio o formato íntimo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso 1: Limpiar el subgrave y controlar la boca trasera",
+      "paragraphs": [
+        "El primer movimiento en cualquier canal de cajón debe ser activar el filtro paso alto (High-Pass Filter) alrededor de 45 a 55 Hz. Aunque parezca contradictorio cortar graves en un instrumento percusivo, por debajo de esa frontera no hay tono musical útil del cajón: solo ruidos mecánicos de la tarima, golpes del pie del percusionista y ráfagas de aire que salen por la boca trasera.",
+        "Al limpiar esas frecuencias subsónicas, el compresor de la mesa y los altavoces de graves trabajan mucho más descansados. Como resultado inmediato, la pegada real en 70–90 Hz suena más firme, rápida y definida."
+      ],
+      "callout": {
+        "label": "Consejo de técnico de directo",
+        "text": "Si el grave del cajón te suena exagerado y retumbón, nunca intentes arreglarlo solo con EQ: saca el micrófono 4 o 5 centímetros hacia fuera de la boca o apúntalo hacia un borde en lugar de al centro del agujero."
+      }
+    },
+    {
+      "heading": "Paso 2: Eliminar el encajonamiento en los medios-graves (200–350 Hz)",
+      "paragraphs": [
+        "Un cajón es, literalmente, una caja de madera resonante. Por pura física acústica, todos los cajones generan una resonancia interior prominente entre los 200 Hz y los 350 Hz, dependiendo de su altura, profundidad y grosor de las paredes. Si dejas esa banda sin tratar, el instrumento sonará embarrado y tapará a la guitarra española o a la voz.",
+        "Para localizar la frecuencia exacta de ese cajón en concreto, usa un ecualizador paramétrico con un factor Q estrecho, sube unos +6 dB y barre lentamente entre 180 Hz y 380 Hz mientras el músico golpea el grave y los medios. Cuando escuches un zumbido hueco muy molesto, invierte la ganancia y recorta entre 3 y 5 dB."
+      ]
+    },
+    {
+      "heading": "Paso 3: Sacar el chasquido y el brillo de los bordones sin estridencias",
+      "paragraphs": [
+        "En el cajón flamenco, el alma expresiva vive en la parte superior de la tapa donde rozan las cuerdas o bordones. Esa textura arenosa y rápida se concentra entre los 2,5 kHz y los 6 kHz. Si estás grabando con un solo micrófono de superficie (boundary) dentro del cajón, notarás que esta zona llega algo apagada porque el cuerpo del instrumento filtra los agudos; ahí conviene aplicar un realce amplio de +3 dB alrededor de 4 kHz.",
+        "Por el contrario, si utilizas un micrófono frontal dedicado frente a la tapa, sé conservador con los agudos. Demasiado realce por encima de 6 kHz convierte el toque de los dedos en un chasquido plástico e incómodo para el oído en directos largos."
+      ],
+      "bullets": [
+        "Cajón con cuerdas de guitarra (estilo flamenco tradicional): suele pedir un toque en 3,5 kHz para destacar el bordón metálico.",
+        "Cajón con bordonera de caja (estilo 2inOne): tiene mucha presencia natural en 4–5 kHz; a menudo basta con un +1,5 dB suave.",
+        "Cajón peruano (sin bordones): busca la definición de la madera entre 1,5 kHz y 3 kHz en lugar de subir agudos extremos."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes al ecualizar un cajón en directo y en mezcla",
+      "paragraphs": [
+        "Uno de los fallos más habituales cuando se trabaja con dos micrófonos (uno en la boca trasera y otro en la tapa delantera) es olvidar comprobar la polaridad. Al estar enfrentados en direcciones opuestas, es muy común que ambos canales se cancelen parcialmente en graves, dejando un sonido delgado y sin fuerza. Pulsa el botón de inversión de fase (Ø) en uno de los dos canales y quédate con la posición que entregue mayor cuerpo natural sin tocar la EQ.",
+        "Otro error clásico es comprimir demasiado agresivamente buscando pegada. Si aplicas un ataque demasiado rápido en el compresor, aplastarás el transitorio inicial de la palma y matarás la dinámica del chasquido. Ajusta tiempos de ataque lentos (entre 15 y 30 ms) y liberación rápida para conservar intacta la pegada natural del percusionista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la frecuencia exacta del grave del cajón flamenco?",
+      "answer": "El núcleo del golpe grave del cajón se sitúa entre los 65 Hz y los 100 Hz, dependiendo de la profundidad del casco y de cómo se coloque el micrófono respecto a la boca trasera."
+    },
+    {
+      "question": "¿Cómo quitar el sonido acartonado o hueco de un cajón?",
+      "answer": "Realiza un recorte de 3 a 5 dB con un ecualizador paramétrico entre 200 Hz y 320 Hz. Esa es la banda donde se acumula la resonancia interna de la madera."
+    },
+    {
+      "question": "¿Dónde está el chasquido de los bordones al ecualizar?",
+      "answer": "El chasquido característico de las cuerdas o bordones del cajón aparece entre los 2,5 kHz y los 6 kHz, siendo 3,5–4,5 kHz el punto más musical para darle presencia."
+    },
+    {
+      "question": "¿Es obligatorio usar dos micrófonos para conseguir buena EQ?",
+      "answer": "No es obligatorio: un buen micrófono de superficie en el interior (como el Shure Beta 91A o Sennheiser e 901) permite ecualizar grave y chasquido en un solo canal con resultados profesionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

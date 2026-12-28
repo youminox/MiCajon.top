@@ -1,0 +1,177 @@
+{
+  "id": 226,
+  "slug": "como-lubricar-tensores-lugs-herrajes-percusion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bongos-percusion-latina",
+  "title": "Cómo Lubricar los Tensores (Lugs) y Evitar Óxido en Herrajes",
+  "metaDescription": "Guía práctica sobre lubricar tensores lugs bongos y congas: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de.",
+  "primaryKeyword": "lubricar tensores lugs bongos y congas",
+  "secondaryKeywords": [
+    "lubricar tensores lugs",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre lubricar tensores lugs bongos y congas",
+  "amazonBrandsModels": [
+    "Meinl Marathon Free Ride FWB190"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Mantenimiento de herrajes y tensores (lugs) de bongós y congas",
+    "woodOrMaterial": "Acero cromado, acero cepillado o herrajes con recubrimiento en polvo",
+    "snareSystem": "Varillas roscadas de 5/16\" o 3/8\" con arandelas planas y tuercas de afinación",
+    "dimensions": "Llave fija o de carraca estándar de 1/2\" (13 mm) o 7/16\" según marca",
+    "tuningTip": "Nunca uses aceites penetrantes multiusos (tipo WD-40) como lubricante fijo; utiliza grasa blanca de litio o vaselina sólida neutra en una capa muy fina."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1474,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lubricar correctamente los tensores (lugs) de bongós y congas sin atraer polvo ni manchar los parches, desmonta las tuercas, limpia la rosca vieja con un paño seco o alcohol isopropílico, y aplica una película mínima de grasa blanca de litio o vaselina sólida solo en los últimos hilos de la varilla y en la cara de la arandela. Evita los sprays multiusos líquidos porque se secan rápido y dejan la rosca expuesta a la corrosión.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Meinl Marathon Free Ride FWB190",
+      "badge": "Herrajes Free Ride Referencia",
+      "bestFor": "Percusionistas que buscan bongós sin perforaciones en el casco y herrajes duraderos de fácil mantenimiento",
+      "woodOrMaterial": "Cascos de roble de Siam con herrajes de acero recubierto (sistema Free Ride)",
+      "snareSystem": "Sistema de suspensión libre con tensores de 8 mm y aros SSR redondeados",
+      "priceRange": "155 - 185 EUR",
+      "keySpecs": [
+        "Sistema patentado Free Ride sin agujeros en la madera entre macho y hembra",
+        "Tensores resistentes de 8 mm con rosca precisa y arandelas de apoyo",
+        "Aros SSR (Safe & Sound Rim) de borde redondeado para proteger las manos",
+        "Parches naturales de búfalo seleccionados a mano",
+        "Incluye llave de afinación en L y bolsa de accesorios"
+      ],
+      "pros": [
+        "Los herrajes Free Ride facilitan acceder a cada tensor de forma limpia sin bloques intermedios",
+        "Excelente estabilidad de afinación una vez engrasadas ligeramente las roscas"
+      ],
+      "cons": [
+        "El conjunto pesa algo más que unos bongós básicos de madera ligera",
+        "Requiere revisar la tensión tras los primeros cambios de humedad del parche natural"
+      ],
+      "analysis": "El Meinl Marathon Free Ride FWB190 es un ejemplo perfecto de por qué unos herrajes bien diseñados agradecen un mantenimiento mínimo pero regular. Al no tener un bloque central atravesando los cascos de roble de Siam, cada varilla roscada trabaja alineada y sin tensiones laterales. Si mantienes sus tensores de 8 mm limpios y con un punto de grasa blanca en la arandela de contacto, podrás subir o bajar la afinación del macho con dos dedos de fuerza en la llave, evitando que la rosca gripe justo antes de un concierto.",
+      "queryES": "Meinl Marathon Free Ride FWB190 bongos",
+      "queryUS": "Meinl Marathon Series Free Ride Bongos FWB190"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se agarrotan y oxidan los tensores de percusión",
+      "paragraphs": [
+        "Cada vez que giras la llave para subir la afinación de un bongó o una conga, la tuerca de afinación empuja contra la arandela metálica bajo una presión de decenas de kilos. Si la rosca está completamente seca o acumula polvo y virutas microscópicas de metal, la fricción se dispara. El resultado es esa sensación áspera y chirriante al girar la llave que termina deformando los hilos de la varilla (lo que en taller llamamos gripar la rosca).",
+        "A esa fricción mecánica se suma la humedad ambiental y el sudor de las manos. Cuando tocamos en locales cerrados, terrazas cerca del mar o ensayos largos, el salitre y la condensación se depositan en la unión entre la tuerca y el puente del casco. Si los herrajes son cromados de gama económica, cualquier microfisura en el baño de cromo permite que aparezca óxido naranja en cuestión de meses."
+      ]
+    },
+    {
+      "heading": "Qué lubricante usar y cuáles debes evitar a toda costa",
+      "paragraphs": [
+        "El error más extendido entre percusionistas es rociar los tensores con un spray aflojatodo multiusos como el clásico WD-40 pensando que lubrica para siempre. Ese producto es un disolvente desplazador de humedad: sirve para desbloquear una tuerca ya oxidada, pero al evaporarse deja la rosca seca y, peor aún, puede gotear sobre el parche de cuero natural o manchar el barniz del casco de madera.",
+        "Para un mantenimiento limpio y duradero, necesitas un lubricante estable que no escurra con el calor del verano ni se solidifique en invierno. La grasa blanca de litio, la grasa de silicona o una simple vaselina neutra de farmacia cumplen esa función con eficacia y sin olores fuertes."
+      ],
+      "table": {
+        "caption": "Comparativa de lubricantes para tensores (lugs) y herrajes de percusión",
+        "headers": [
+          "Producto",
+          "Idoneidad",
+          "Ventaja principal",
+          "Precaución o defecto"
+        ],
+        "rows": [
+          [
+            "Grasa blanca de litio",
+            "Óptima (Profesional)",
+            "Aguanta presión extrema y repele la humedad",
+            "Aplicar solo una gota para no manchar la funda"
+          ],
+          [
+            "Vaselina sólida neutra",
+            "Muy buena (Casera)",
+            "No daña la madera ni el cuero si cae una pizca",
+            "Dura algo menos que la grasa de litio en climas cálidos"
+          ],
+          [
+            "Grasa de silicona",
+            "Buena",
+            "Transparente, limpia y excelente barrera antióxido",
+            "Evitar siliconas en spray cerca de maderas sin barnizar"
+          ],
+          [
+            "Aceite 3 en 1 / Spray multiusos",
+            "No recomendada",
+            "Desbloquea tuercas oxidadas al instante",
+            "Se evapora, gotea, atrae polvo y mancha el parche"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso para lubricar los tensores sin dañar el parche",
+      "paragraphs": [
+        "La clave para no desequilibrar la tensión del parche de cuero natural es no soltar todas las tuercas de golpe si el parche está muy viejo o seco, aunque lo ideal es aprovechar un cambio de estación para aflojar de forma uniforme en cruz y limpiar todo el conjunto.",
+        "Sigue este orden de trabajo sobre una mesa protegida con un paño:"
+      ],
+      "bullets": [
+        "1. Afloja en cruz: gira cada tuerca media vuelta en orden opuesto (como las ruedas de un coche) hasta liberar por completo la tensión del aro.",
+        "2. Limpia las roscas viejas: pasa un cepillo de dientes viejo o un paño impregnado en alcohol isopropílico por los hilos de cada tensor para retirar restos de grasa sucia y polvo negro.",
+        "3. Revisa las arandelas: asegúrate de que las arandelas planas no estén dobladas; si alguna está mellada, cámbiala porque frena el giro de la tuerca.",
+        "4. Aplica la grasa mínima: pon una cantidad equivalente a medio grano de arroz de grasa blanca de litio o vaselina en la parte media-inferior de la rosca y un toque mínimo en la cara superior de la arandela.",
+        "5. Monta y limpia el sobrante: enrosca las tuercas a mano hasta hacer tope con suavidad y pasa papel absorbente por el extremo sobrante de la varilla para que no manche tu funda ni tu ropa."
+      ],
+      "callout": {
+        "label": "Truco de luthier para roscas tocadas",
+        "text": "Si notas que una tuerca se frena en un punto concreto de la varilla, no fuerces con la llave. Desmóntala y pasa una tuerca nueva del mismo paso por toda la rosca a mano con una gota de aceite antes de limpiar y engrasar."
+      }
+    },
+    {
+      "heading": "Cómo prevenir el óxido en aros, puentes y placas laterales",
+      "paragraphs": [
+        "Más allá de las varillas roscadas, el sudor ácido de las manos ataca directamente los aros superiores (especialmente en las congas, donde la palma apoya cerca del borde) y las placas laterales que sujetan los tensores al casco. Después de cada ensayo intenso o bolo en verano, basta con pasar una bayeta de microfibra seca por todo el perímetro del aro antes de meter el instrumento en su funda.",
+        "Si vives en zona de costa o guardas los instrumentos en un sótano húmedo, mete dos o tres bolsitas grandes de gel de sílice dentro de la funda rígida o acolchada. Y dos veces al año, aplica una capa finísima de cera protectora para metales o pulimento suave no abrasivo sobre los aros cromados; creará una película hidrofóbica invisible que frena la corrosión sin alterar el tacto al tocar."
+      ]
+    },
+    {
+      "heading": "Cada cuánto tiempo conviene repetir este mantenimiento",
+      "paragraphs": [
+        "No hace falta desmontar tus bongós cada mes. Para un músico que ensaya dos o tres veces por semana en interior, una limpieza y lubricación anual de los tensores es más que suficiente para mantener un giro suave y preciso. Si tocas en orquestas de verbena, pasacalles o locales con aire acondicionado y humedad cambiante, adelanta la revisión a cada seis meses.",
+        "La señal inequívoca de que ha llegado el momento no es visual, sino táctil: en cuanto notes que una tuerca cruje, salta a trompicones o te exige hacer fuerza con la muñeca para subir medio tono el macho, para y lubrica antes de pasar de rosca el tensor."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite de máquina de coser o aceite de oliva en los tensores?",
+      "answer": "No es recomendable. El aceite de oliva se enrancia con el tiempo y se vuelve pegajoso, atrayendo pelusa y polvo. El aceite fino de máquina de coser es demasiado líquido y termina bajando por la varilla hasta manchar las placas o el interior de la funda. Usa siempre grasa espesa en cantidad mínima."
+    },
+    {
+      "question": "¿Qué hago si un tensor ya tiene óxido y no gira la tuerca?",
+      "answer": "Desmonta si es posible o protege el casco de madera con un trapo, aplica una gota localizada de aflojatodo penetrante solo en la unión de la tuerca y espera 15 minutos. Gira suavemente adelante y atrás hasta liberarla. Luego limpia por completo el aflojatodo con alcohol y aplica grasa nueva."
+    },
+    {
+      "question": "¿Hay que lubricar también las roscas de los pies o atriles de bongo?",
+      "answer": "En los soportes de pie no conviene engrasar los tubos telescópicos porque las abrazaderas de apriete perderían agarre y el soporte se bajaría con el peso. Ahí basta con mantener los tubos limpios y secos, y poner si acaso una pizca mínima de aceite en el tornillo de la palomilla si va duro."
+    },
+    {
+      "question": "¿Las arandelas de nailon sustituyen a la lubricación?",
+      "answer": "Las arandelas de nailon o teflón reducen muchísimo la fricción entre la tuerca y el puente, haciendo que la afinación sea más suave. Aun así, la rosca metálica interna sigue necesitando un punto ligero de grasa para no griparse ni oxidarse por dentro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bongos-calidad-precio",
+    "mejores-bongos-profesionales-madera",
+    "lp-aspire-bongos-lpa601",
+    "lp-generation-ii-bongos-lp201ax",
+    "mejores-cajones-electroacusticos-amplificados"
+  ]
+}

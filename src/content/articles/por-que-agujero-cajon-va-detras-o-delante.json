@@ -1,0 +1,193 @@
+{
+  "id": 100,
+  "slug": "por-que-agujero-cajon-va-detras-o-delante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-electroacusticos-viaje",
+  "title": "Por Qué la Boca del Cajón Va Detrás (y Cuándo Va Delante)",
+  "metaDescription": "Guía práctica sobre por que el agujero del cajon esta atras o adelante: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "por que el agujero del cajon esta atras o adelante",
+  "secondaryKeywords": [
+    "por que el",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre por que el agujero del cajon esta atras o adelante",
+  "amazonBrandsModels": [
+    "Meinl Jumbo Bass SUBCAJ5WN"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón acústico (puerto trasero tradicional vs puerto frontal bass-reflex)",
+    "woodOrMaterial": "Abedul báltico, nogal o fresno con tapa delantera de 2,8 a 3,5 mm",
+    "snareSystem": "Bordonera de caja o cuerdas de guitarra en V (independiente de la ubicación del puerto)",
+    "dimensions": "Boca circular estándar de 11 a 13 cm de diámetro (4,3\" a 5\")",
+    "tuningTip": "En cajones con boca trasera, coloca el instrumento a 30–50 cm de una pared para reforzar los subgraves naturales sin emborronar la sala."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agujero del cajón (boca acústica) va detrás en la mayoría de modelos flamencos y peruanos porque actúa como un resonador de Helmholtz: deja libre la tapa delantera para el golpeo y expulsa la onda grave hacia atrás con mínima cancelación de fase. En cambio, los cajones con boca delantera o lateral tipo subwoofer dirigen el aire hacia el público y simplifican la microfonía con un solo micrófono frontal.",
+  "products": [
+    {
+      "name": "Meinl Jumbo Bass SUBCAJ5WN",
+      "badge": "Referencia con puerto frontal",
+      "bestFor": "Conciertos acústicos sin equipo de sonido o grabaciones rápidas con un único micrófono delantero",
+      "category": "Cajón subwoofer bass-reflex",
+      "woodOrMaterial": "Tapa frontal de nogal americano y cuerpo de MDF acústico de alta densidad",
+      "snareSystem": "Bordoneras internas fijas situadas en las esquinas superiores",
+      "priceRange": "155 € – 195 €",
+      "keySpecs": [
+        "Puerto bass-reflex frontal orientado directamente hacia el oyente",
+        "Dimensiones ampliadas (50 x 34 x 31 cm) para bajar la frecuencia fundamental",
+        "Tapa de nogal con ataque cálido y chasquido definido en esquinas",
+        "Anillo protector interno en la boca para evitar turbulencias de aire"
+      ],
+      "pros": [
+        "Proyecta los graves hacia delante sin depender de una pared trasera",
+        "Se microfonea con un solo condensador o dinámico frontal en directo",
+        "Respuesta subgrave muy llena ideal para pop, cantautores y folk"
+      ],
+      "cons": [
+        "Más voluminoso y pesado que un cajón estándar de 30 cm de ancho",
+        "El chasquido flamenco queda algo más redondeado frente a un cajón de abedul con cuerdas"
+      ],
+      "analysis": "El Meinl Jumbo Bass SUBCAJ5WN demuestra por qué tiene sentido mover la boca del cajón al panel frontal. Al prescindir del agujero en la tapa trasera y abrir un puerto bass-reflex delantero, toda la presión acústica generada al golpear el centro sale en la misma dirección que el ataque de las manos. En salas abiertas o terrazas donde no tienes una pared detrás para que rebote el grave, la diferencia se nota al instante: el bombo suena presente a cinco metros de distancia sin necesidad de amplificación.",
+      "queryES": "Meinl Jumbo Bass SUBCAJ5WN cajon",
+      "queryUS": "Meinl Jumbo Bass Subwoofer Cajon SUBCAJ5WN"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-acustica-boca-trasera",
+      "heading": "La física detrás del agujero trasero: el resonador de Helmholtz",
+      "level": 2,
+      "paragraphs": [
+        "Un cajón no es una simple caja cerrada; funciona acústicamente como un resonador de Helmholtz, el mismo principio que gobierna una guitarra acústica o el puerto bass-reflex de un altavoz. Cuando golpeas el centro de la tapa delantera, la madera se flexiona hacia dentro, comprime el volumen de aire interior y empuja una columna de aire a través de la boca trasera.",
+        "La razón histórica y física de colocar ese orificio en la parte posterior es doble. Por un lado, mantiene intacta toda la superficie útil de la tapa delantera para que puedas golpear graves, medios y agudos sin tropezar con un hueco. Por otro, separa espacialmente la onda frontal (rica en ataque y chasquido de bordones) de la onda trasera (concentrada entre 60 Hz y 110 Hz), evitando que ambas presiones se anulen justo delante de tus manos."
+      ],
+      "bullets": [
+        "Diámetro estándar: entre 11 y 13 cm; un agujero más pequeño baja ligeramente la frecuencia de resonancia, pero puede generar ruido de aire (soplido) en golpes muy fuertes.",
+        "Grosor del panel trasero: suele rondar los 9 a 12 mm para ofrecer rigidez estructural y evitar que la espalda del cajón vibre como una segunda tapa."
+      ]
+    },
+    {
+      "id": "cuando-va-delante-o-al-lado",
+      "heading": "Cuándo va el agujero delante (o en el lateral) y qué cambia",
+      "level": 2,
+      "paragraphs": [
+        "En los últimos años han ganado popularidad los cajones tipo subwoofer —como el Meinl SUBCAJ5WN— que trasladan la boca al panel frontal, normalmente en la parte inferior o superior de la tapa, o bien incorporan salidas laterales. En estos diseños, el golpeo se desplaza ligeramente hacia la zona central-superior mientras el puerto apunta hacia el público.",
+        "Este diseño resuelve un problema clásico de los directos acústicos sin PA: en un escenario abierto o una plaza, un cajón tradicional dispara gran parte de su energía grave hacia atrás, donde se pierde si no hay una pared reflectante. Con el puerto delante, el grave viaja en línea recta hacia la audiencia. También existen cajones con doble puerto lateral pensados para percusionistas que tocan pegados a una pared o que usan pedales de cajón en la parte trasera."
+      ],
+      "callout": {
+        "label": "Consejo de luthier",
+        "text": "Nunca sientes el cajón con la boca trasera pegada a menos de 10 cm de una pared dura o dentro de un rincón cerrado. Si bloqueas la salida de aire, el resonador deja de respirar, el grave se vuelve nasal y la tapa delantera se siente dura bajo los dedos."
+      }
+    },
+    {
+      "id": "tabla-comparativa-ubicacion-boca",
+      "heading": "Tabla comparativa: boca trasera vs boca frontal vs puerto lateral",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre un diseño clásico y uno con puerto frontal o lateral depende de cómo tocas, dónde ensayas y si microfoneas el instrumento con frecuencia. La siguiente tabla resume el comportamiento real de cada arquitectura."
+      ],
+      "table": {
+        "caption": "Diferencias acústicas y prácticas según la posición de la boca del cajón",
+        "headers": [
+          "Característica",
+          "Boca trasera tradicional",
+          "Boca frontal (Subwoofer)",
+          "Puerto lateral / doble"
+        ],
+        "rows": [
+          [
+            "Proyección del grave al aire libre",
+            "Media (requiere pared a 30–50 cm)",
+            "Alta (dispara directo al público)",
+            "Media-alta (dispersión en 180°)"
+          ],
+          [
+            "Superficie útil de golpeo",
+            "100 % de la tapa delantera",
+            "75–85 % (el puerto ocupa zona inferior)",
+            "100 % de la tapa delantera"
+          ],
+          [
+            "Microfonía recomendada",
+            "2 micros (1 trasero grave + 1 delantero ataque)",
+            "1 micro frontal de diafragma grande o dinámico",
+            "1 delantero + 1 lateral según sala"
+          ],
+          [
+            "Riesgo de acoplamiento (feedback)",
+            "Medio-alto si el micro trasero apunta a monitores",
+            "Bajo y muy predecible en escenario",
+            "Medio"
+          ],
+          [
+            "Uso ideal",
+            "Flamenco, estudio, tablaos y percusionistas clásicos",
+            "Acústicos al aire libre, pop/indie y cantautores",
+            "Sets híbridos y espacios reducidos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "microfonia-y-fase-segun-boca",
+      "heading": "Cómo cambia la microfonía y el control de fase",
+      "level": 2,
+      "paragraphs": [
+        "La posición del agujero determina por completo dónde debes colocar los micrófonos. En un cajón con boca trasera, el método estándar de estudio y directo usa dos micros: un dinámico de bombo (como un Shure Beta 52A o AKG D112) justo en el borde de la boca trasera —nunca metido dentro por completo para evitar un efecto bola excesivo— y un condensador o dinámico de instrumento apuntando a la parte superior de la tapa.",
+        "Cuando trabajas con dos micrófonos enfrentados (uno delante y otro detrás), las ondas llegan con polaridad opuesta. Por eso es imprescindible invertir la fase (botón Ø) en uno de los canales de la mesa para que los graves se sumen en lugar de cancelarse. En un cajón de boca frontal, en cambio, tanto el puerto como los bordones miran hacia delante: basta un único micrófono colocado a 25–35 cm apuntando al punto medio entre la boca y el centro de la tapa."
+      ]
+    },
+    {
+      "id": "errores-habituales-posicionamiento",
+      "heading": "Errores comunes relacionados con la boca del cajón",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente entre principiantes es pensar que el agujero debe mirar hacia el público y sentarse al revés, golpeando el panel trasero grueso en lugar de la tapa fina donde están las cuerdas o la bordonera. Si alguna vez notas que tu cajón suena seco como un mueble y sin chasquido, comprueba que estás tocando la cara con tornillos visibles o logotipo del fabricante.",
+        "Otro error habitual es tapar parcialmente la boca trasera con la ropa, con una mochila apoyada detrás o metiendo cojines y mantas dentro sin criterio. Aunque introducir una toalla pequeña sirve para atenuar armónicos indeseados en salas muy reverberantes, rellenar la caja en exceso anula el volumen de aire necesario para que el resonador genere subgraves."
+      ],
+      "bullets": [
+        "Si tocas en un local con demasiada resonancia, coloca un pequeño trozo de espuma o paño en el fondo interno sin obstruir la boca.",
+        "Para reforzar el grave en acústico sin micro, busca una pared sólida a unos 40 cm detrás de tu espalda.",
+        "Evita apoyar micrófonos con pinza directamente en el borde de la boca si el anillo no está reforzado; el roce genera ruidos mecánicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede tocar un cajón con la boca mirando hacia delante?",
+      "answer": "En un cajón tradicional con boca trasera, no: el panel trasero es mucho más grueso (9–12 mm) y no tiene contacto con las cuerdas o bordones. Solo debes orientar la boca hacia delante si el cajón ha sido diseñado específicamente como modelo subwoofer con puerto frontal en la propia tapa de golpeo."
+    },
+    {
+      "question": "¿Por qué algunos cajones tienen un tubo o anillo dentro del agujero?",
+      "answer": "Ese tubo se denomina puerto bass-reflex entonado. Alarga el cuello del resonador de Helmholtz para sintonizar la caja a una frecuencia grave más baja (alrededor de 60–75 Hz) y suavizar el flujo de aire, reduciendo el ruido de turbulencia cuando golpeas fuerte."
+    },
+    {
+      "question": "¿A qué distancia de la pared debo poner un cajón con boca trasera?",
+      "answer": "La distancia óptima para aprovechar el refuerzo de graves sin ahogar el instrumento está entre 30 y 50 centímetros respecto a una pared sólida. Más cerca de 15 cm el sonido se vuelve comprimido y pierde proyección natural."
+    },
+    {
+      "question": "¿Influye la forma del agujero (redondo, ovalado o ranura) en el sonido?",
+      "answer": "Más que la forma geométrica, lo que define la respuesta es el área total de apertura y la profundidad del borde. Un agujero redondo estándar evita turbulencias en los ángulos, mientras que las ranuras frontales permiten integrar el puerto sin robar espacio central a las manos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-electroacusticos-amplificados",
+    "mejores-cajones-viaje-compactos",
+    "roland-ec-10-el-cajon",
+    "roland-ec-10m-mic-processor",
+    "mejores-bongos-calidad-precio"
+  ]
+}

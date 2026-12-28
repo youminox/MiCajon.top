@@ -1,0 +1,293 @@
+{
+  "id": 89,
+  "slug": "sennheiser-e-901-cajon",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Sennheiser e 901 en Cajón: Análisis Boundary Pro",
+  "metaDescription": "Análisis técnico real de Sennheiser e 901: maderas, sonido en graves y agudos, pros, contras y comparativa frente a Shure Beta 91A en Amazon.",
+  "primaryKeyword": "sennheiser e 901 opiniones analisis",
+  "secondaryKeywords": [
+    "sennheiser e 901",
+    "sennheiser e 901 precio amazon",
+    "shure beta 91a",
+    "especificaciones tecnicas"
+  ],
+  "searchIntentSummary": "Análisis profundo de producto individual en Amazon: Sennheiser e 901",
+  "amazonBrandsModels": [
+    "Sennheiser e 901",
+    "Shure Beta 91A",
+    "Behringer BA 19A",
+    "AKG D112 MkII"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófono de superficie (Boundary) de condensador semicardioide",
+    "woodOrMaterial": "Chasis metálico ultrarresistente con base de goma antideslizante",
+    "snareSystem": "Cápsula de condensador pre-polarizada con preamplificador integrado (requiere +48V Phantom)",
+    "dimensions": "126,5 x 105 x 26,5 mm · Peso: 550 g · Respuesta: 20 Hz – 20.000 Hz",
+    "tuningTip": "Colócalo plano sobre una pequeña toalla o espuma fina en el suelo interior del cajón, apuntando en diagonal hacia la zona media-alta de la tapa para equilibrar grave y bordonera."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sennheiser e 901 es uno de los micrófonos boundary más limpios y rápidos para sonorizar un cajón flamenco desde el interior sin necesidad de soportes ni pinzas. Frente al Shure Beta 91A, el e 901 ofrece un sonido más natural y abierto en agudos, captando con gran detalle tanto el ataque de la bordonera como los graves profundos, con un preamplificador interno que evita cables adaptadores en escenario.",
+  "comparisonTable": {
+    "caption": "Comparativa del Sennheiser e 901 frente a sus rivales para microfonía de cajón en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de cápsula",
+      "Respuesta en frecuencia",
+      "Preamplificador / Conector",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Sennheiser e 901",
+        "Condensador boundary semicardioide",
+        "20 Hz – 20.000 Hz",
+        "XLR integrado (Phantom 48V)",
+        "Sonido natural y rápido sin soportes"
+      ],
+      [
+        "Shure Beta 91A",
+        "Condensador boundary semicardioide",
+        "20 Hz – 20.000 Hz (switch medios)",
+        "XLR integrado (Phantom 48V)",
+        "Pegada moderna con recorte de medios"
+      ],
+      [
+        "Behringer BA 19A",
+        "Condensador boundary semicardioide",
+        "50 Hz – 18.000 Hz (switch contorno)",
+        "Mini-XLR o XLR según versión (48V)",
+        "Presupuesto ajustado y ensayos"
+      ],
+      [
+        "AKG D112 MkII",
+        "Dinámico de diafragma grande",
+        "20 Hz – 17.000 Hz",
+        "XLR directo (sin Phantom)",
+        "Refuerzo puro de graves tras el cajón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sennheiser e 901",
+      "badge": "Protagonista · Boundary Pro",
+      "bestFor": "Técnicos de sonido y cajoneros que buscan un único micrófono interior con respuesta rápida, graves definidos y agudos naturales",
+      "woodOrMaterial": "Carcasa metálica maciza de perfil bajo con base amortiguadora de goma",
+      "snareSystem": "Condensador boundary semicardioide · SPL máx. 154 dB · XLR directo",
+      "priceRange": "Gama profesional (270 € – 330 €)",
+      "keySpecs": [
+        "Patrón polar semicardioide optimizado para superficies planas",
+        "Soporta hasta 154 dB SPL sin distorsión",
+        "Preamplificador integrado: conexión directa por cable XLR estándar (+48V)",
+        "Base de goma antideslizante que no requiere taladrar el cajón",
+        "Incluye funda acolchada de transporte"
+      ],
+      "pros": [
+        "Cero pies de micro alrededor del cajón: evita golpes accidentales y ahorra espacio en escenario",
+        "Transitorios ultrarrápidos que respetan el chasquido flamenco de las bordoneras",
+        "Conector XLR estándar integrado en el propio cuerpo sin cajitas externas colgando"
+      ],
+      "cons": [
+        "Requiere alimentación Phantom +48V en la mesa o interfaz de audio",
+        "Precio profesional superior al de un dinámico convencional"
+      ],
+      "analysis": "Colocar el Sennheiser e 901 dentro de un cajón cambia por completo la limpieza de una mezcla en directo. Al tratarse de un micrófono de superficie (boundary), aprovecha la reflexión acústica de la propia base de madera del cajón para sumar +6 dB de sensibilidad coherente y eliminar las cancelaciones de fase típicas de los micros colocados sobre pie. Su firma sonora es ligeramente más lineal y orgánica que la del Shure Beta 91A: mantiene un subgrave sólido hasta los 50 Hz sin sonar artificialmente hinchado, y deja respirar los medios-altos para que el toque de dedos y la bordonera flamenca suenen presentes incluso sin un segundo micro frontal. Con 154 dB de presión sonora máxima, es prácticamente imposible saturarlo.",
+      "queryES": "Sennheiser e 901",
+      "queryUS": "Sennheiser e 901"
+    },
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Rival directo en estudio y gira",
+      "bestFor": "Técnicos que prefieren un carácter más pre-ecualizado en V para estilos pop, rock o fusión",
+      "woodOrMaterial": "Cuerpo metálico robusto con rejilla perforada y base antideslizante",
+      "snareSystem": "Condensador boundary semicardioide con selector de contorno de medios",
+      "priceRange": "Gama profesional (280 € – 340 €)",
+      "keySpecs": [
+        "Interruptor de dos posiciones: respuesta plana o recorte de medios (-4 dB en 400 Hz)",
+        "XLR integrado directamente en la parte trasera",
+        "SPL máximo de 155 dB",
+        "Requiere alimentación Phantom +48V"
+      ],
+      "pros": [
+        "El selector de contorno elimina al instante la resonancia acartonada de caja",
+        "Construcción indestructible estándar en riders de festivales",
+        "Gran pegada en graves"
+      ],
+      "cons": [
+        "Puede sonar ligeramente más agresivo en agudos que el Sennheiser e 901",
+        "Precio similar o ligeramente superior al e 901"
+      ],
+      "analysis": "El Shure Beta 91A es el competidor histórico del Sennheiser e 901. Ambos comparten concepto, XLR integrado y calidad profesional. La diferencia principal está en el timbre: el Beta 91A, especialmente con su interruptor de contorno activado, recorta los 400 Hz y entrega un sonido muy 'listo para mezcla' en contextos pop/rock, mientras que el Sennheiser e 901 respeta más la madera natural del cajón y resulta más agradecido para flamenco puro o acústico.",
+      "queryES": "Shure Beta 91A",
+      "queryUS": "Shure Beta 91A"
+    },
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Alternativa económica",
+      "bestFor": "Salas de ensayo, home studio y presupuestos ajustados que quieren probar el formato boundary",
+      "woodOrMaterial": "Carcasa metálica compacta de perfil bajo",
+      "snareSystem": "Condensador semicardioide con filtro de contorno conmutable",
+      "priceRange": "Gama económica (65 € – 90 €)",
+      "keySpecs": [
+        "Respuesta en frecuencia optimizada para bombos y cajones",
+        "Interruptor de presencia para realzar ataque",
+        "Conector XLR directo con alimentación +48V"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que el Sennheiser e 901",
+        "Resultados muy dignos en locales de ensayo y grabaciones caseras"
+      ],
+      "cons": [
+        "Menor definición en los agudos de la bordonera y mayor ruido propio",
+        "Mayor sensibilidad a golpes físicos en el suelo del escenario"
+      ],
+      "analysis": "El Behringer BA 19A permite acceder a la comodidad de un micrófono boundary dentro del cajón por una fracción del precio del Sennheiser e 901. Cumple sobradamente en ensayos o bolos pequeños, pero al compararlos en un equipo PA profesional, el e 901 muestra mucha mayor claridad en los matices suaves de los dedos y una resistencia superior al acople.",
+      "queryES": "Behringer BA 19A",
+      "queryUS": "Behringer BA 19A"
+    },
+    {
+      "name": "AKG D112 MkII",
+      "badge": "Alternativa dinámica clásica",
+      "bestFor": "Escenarios donde no hay alimentación Phantom disponible o se busca un micro trasero dedicado solo al grave",
+      "woodOrMaterial": "Cuerpo compuesto y rejilla metálica con pinza integrada",
+      "snareSystem": "Dinámico de diafragma grande cardioide",
+      "priceRange": "Gama media (150 € – 190 €)",
+      "keySpecs": [
+        "No requiere Phantom +48V",
+        "Realce natural por debajo de 100 Hz y en 4 kHz",
+        "Soporta más de 160 dB SPL"
+      ],
+      "pros": [
+        "Funciona en cualquier mesa sin +48V",
+        "Indestructible y muy conocido por todos los técnicos"
+      ],
+      "cons": [
+        "Requiere pie de micro corto detrás del cajón",
+        "Por sí solo capta poca bordonera y suele necesitar un segundo micro frontal"
+      ],
+      "analysis": "El AKG D112 MkII es un clásico para recoger el puerto trasero de graves del cajón, pero exige llevar un pie de micro extra y casi siempre obliga a añadir un condensador delante para el chasquido. El Sennheiser e 901 resuelve ambas cosas desde dentro con un solo canal de mesa.",
+      "queryES": "AKG D112 MkII",
+      "queryUS": "AKG D112 MkII"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un micrófono boundary funciona tan bien dentro del cajón",
+      "paragraphs": [
+        "Sonorizar un cajón en directo suele ser un dolor de cabeza por culpa de los acoples y el sangrado de guitarras o voces cercanas. Al introducir un micrófono boundary como el Sennheiser e 901 dentro de la propia caja de resonancia, la madera del cajón actúa como un aislamiento natural frente al resto de instrumentos del escenario.",
+        "Además, los micrófonos de superficie están calibrados para trabajar pegados a un plano rígido. El sonido directo y la primera reflexión sobre el suelo del cajón llegan prácticamente en fase a la cápsula, evitando ese efecto hueco o metálico que aparece cuando metemos un micrófono dinámico normal sin soporte dentro del instrumento."
+      ],
+      "bullets": [
+        "Aislamiento natural frente a monitores de suelo y guitarras amplificadas.",
+        "Cero pies de micro estorbando delante o detrás del cajonero.",
+        "Montaje en 10 segundos pasando el cable XLR por el puerto trasero."
+      ]
+    },
+    {
+      "heading": "Colocación exacta dentro del cajón para equilibrar grave y agudo",
+      "paragraphs": [
+        "Aunque el Sennheiser e 901 se puede apoyar directamente sobre la base interior del cajón, la posición determina el balance entre el grave del centro y el chasquido de las cuerdas superiores. Si lo colocas pegado a la tapa frontal mirando hacia atrás, captarás un ataque muy seco y menos cuerpo.",
+        "La posición más equilibrada consiste en situarlo hacia la mitad o el tercio trasero del suelo interior, ligeramente en diagonal apuntando hacia la zona superior de la tapa golpeadora. Así recoges tanto la onda grave de la cámara como la brillantez de las bordoneras."
+      ],
+      "callout": {
+        "label": "Truco anti-vibraciones en escenarios de madera",
+        "text": "Si tocas sobre una tarima hueca o si mueves mucho el cajón al inclinarte, coloca un cuadrado fino de espuma acústica o una toalla doblada de 1 cm bajo el e 901. Evitarás que los golpes de tacón o el movimiento del cajón se transmitan como ruidos graves al PA."
+      }
+    },
+    {
+      "heading": "Ecualización recomendada en mesa para el Sennheiser e 901",
+      "paragraphs": [
+        "Una de las grandes ventajas del e 901 es que necesita muy poca ecualización para sonar musical. Sin embargo, todos los cajones tienen una frecuencia de resonancia de caja (normalmente entre 250 Hz y 450 Hz) que puede sonar acartonada cuando se amplifica.",
+        "Aplicar un filtro paso alto suave en 45-50 Hz limpiará la energía subgrave inútil, mientras que un recorte estrecho de 3 a 5 dB en la zona de 300-400 Hz abrirá al instante el sonido profesional de estudio."
+      ],
+      "table": {
+        "caption": "Puntos de partida de ecualización para Sennheiser e 901 en cajón",
+        "headers": [
+          "Banda de frecuencia",
+          "Ajuste sugerido",
+          "Efecto en el sonido del cajón"
+        ],
+        "rows": [
+          [
+            "HPF (Paso alto) 45 – 50 Hz",
+            "Activar pendiente 18/24 dB",
+            "Elimina retumbes de tarima sin perder el golpe grave"
+          ],
+          [
+            "80 – 100 Hz",
+            "+2 dB suave (opcional)",
+            "Refuerza la pegada de bombo en directo"
+          ],
+          [
+            "300 – 400 Hz",
+            "-3 a -5 dB (Q medio)",
+            "Quita el sonido encajonado o de cartón"
+          ],
+          [
+            "4 – 6 kHz",
+            "+1 a +3 dB (solo si falta brillo)",
+            "Destaca el chasquido de la bordonera y los dedos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Sennheiser e 901 vs. Shure Beta 91A: cuál elegir",
+      "paragraphs": [
+        "Ambos micrófonos son el estándar de la industria y ofrecen XLR directo integrado sin cajita externa. La decisión entre el Sennheiser e 901 y el Shure Beta 91A depende sobre todo del estilo musical que toques.",
+        "Si tocas flamenco tradicional, jazz acústico o percusión latina donde la fidelidad de la madera y los matices suaves con las yemas son prioritarios, el Sennheiser e 901 resulta más natural y transparente. Si tocas en bandas de pop-rock con batería o bajo eléctrico potente, el recorte de medios integrado del Shure Beta 91A te dará esa pegada moderna al instante."
+      ]
+    },
+    {
+      "heading": "Uso con un solo micrófono o en combinación estéreo/dual",
+      "paragraphs": [
+        "En el 90 % de los conciertos en salas, teatros o bares, el Sennheiser e 901 basta como micrófono único para el cajón. Su cápsula de condensador capta suficiente detalle agudo desde dentro gracias a su amplio rango hasta 20 kHz.",
+        "En grabaciones de estudio profesional o giras grandes, muchos técnicos combinan el e 901 en el interior (encargado del grave y el cuerpo) con un condensador de diafragma pequeño como el Sennheiser e 614 o Shure SM57 fuera, a unos 25 cm frente a la esquina superior de la tapa, para sumar aire y estéreo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Sennheiser e 901 en Amazon",
+    "paragraphs": [
+      "El Sennheiser e 901 es una inversión definitiva para cualquier cajonero que toque habitualmente con equipo de sonido o grabe maquetas de calidad. Antes de comprarlo, asegúrate de que tu mesa de mezclas, interfaz de audio o amplificador acústico dispone de alimentación Phantom +48V, ya que al ser un micrófono de condensador no funcionará sin ella.",
+      "Comprueba también el diámetro del agujero trasero de tu cajón: aunque casi todos los modelos estándar permiten pasar un conector XLR hembra sin dificultad, algunos cajones compactos o de viaje tienen puertos muy estrechos. Si es tu caso, necesitarás un cable XLR de perfil bajo o angular para no forzar la salida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Sennheiser e 901 necesita alimentación Phantom +48V?",
+      "answer": "Sí. Es un micrófono de condensador pre-polarizado con preamplificador integrado en el chasis, por lo que requiere activar el botón +48V en el canal de tu mesa de mezclas o interfaz de audio."
+    },
+    {
+      "question": "¿Se puede usar un solo Sennheiser e 901 sin otro micrófono delante del cajón?",
+      "answer": "Sí, en la mayoría de directos y grabaciones funciona perfectamente como micrófono único gracias a que capta tanto los graves del puerto como la definición aguda de las cuerdas o bordones."
+    },
+    {
+      "question": "¿Hay que atornillarlo o pegarlo a la madera del cajón?",
+      "answer": "No. Su base de goma antideslizante y su peso de 550 gramos lo mantienen estable simplemente apoyado en el suelo interior del cajón, o sobre una fina espuma si quieres aislarlo aún más."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el e 901 y un micro dinámico de bombo como el AKG D112?",
+      "answer": "El e 901 va dentro del cajón sin soporte y capta un rango completo con agudos nítidos de condensador; el D112 es dinámico, necesita pie fuera del cajón y está enfocado casi exclusivamente en las frecuencias graves."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

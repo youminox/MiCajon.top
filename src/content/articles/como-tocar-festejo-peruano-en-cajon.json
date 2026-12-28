@@ -1,0 +1,189 @@
+{
+  "id": 48,
+  "slug": "como-tocar-festejo-peruano-en-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-peruanos-2en1",
+  "title": "Cómo Tocar Festejo Peruano en Cajón: Patrón Base en 6/8",
+  "metaDescription": "Guía práctica sobre como tocar festejo peruano en cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de.",
+  "primaryKeyword": "como tocar festejo peruano en cajon",
+  "secondaryKeywords": [
+    "como tocar festejo",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como tocar festejo peruano en cajon",
+  "amazonBrandsModels": [
+    "Gon Bops Alex Acuña Peruvian"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón peruano tradicional (sin bordonera)",
+    "woodOrMaterial": "Mohena, cedro o abedul con tapa limpia sin cuerdas",
+    "snareSystem": "Sin bordonera o con bordonera extraída para timbre amaderado",
+    "dimensions": "48–50 × 30 × 33 cm aprox.",
+    "tuningTip": "Si usas un cajón 2 en 1, retira la bordonera por completo; el festejo pide un contraste seco entre madera grave y madera aguda sin zumbido metálico."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El festejo peruano se toca en cajón sin bordones sobre un compás ternario de 6/8 (dos pulsos de tres corcheas: 1-2-3, 4-5-6), con tempo alegre y sensación de empuje constante. La clave del patrón base consiste en marcar el grave en la corchea 1 y 4 o 5 según la variante, combinando agudos secos de madera en los puntos 3 y 6 para generar su característico balanceo festivo.",
+  "products": [
+    {
+      "name": "Gon Bops Alex Acuña Peruvian",
+      "badge": "Sonido auténtico para festejo y música criolla",
+      "bestFor": "Percusionistas que buscan el timbre seco y potente del cajón limeño",
+      "category": "Cajón peruano tradicional de gama alta",
+      "woodOrMaterial": "Madera maciza de mohena peruana",
+      "snareSystem": "Tradicional sin bordones ni cuerdas metálicas",
+      "priceRange": "250 € – 320 €",
+      "keySpecs": [
+        "Construcción artesanal peruana en madera de mohena",
+        "Sin bordonera para máxima pureza en graves y agudos de madera",
+        "Tornillos superiores ajustables para regular el «tiro» agudo",
+        "Incluye funda acolchada de transporte"
+      ],
+      "pros": [
+        "Proyección acústica sobresaliente en contextos acústicos sin microfonía",
+        "Agudo seco con pegada perfecta para los repiques rápidos del festejo",
+        "Grave profundo que llena la base sin embarrar la síncopa"
+      ],
+      "cons": [
+        "No resulta versátil para pop o flamenco moderno con cuerdas",
+        "Inversión alta si solo buscas un instrumento ocasional"
+      ],
+      "analysis": "El festejo es un género rápido, alegre y exigente en cuanto a articulación: cada corchea debe escucharse limpia incluso a velocidades altas. El Gon Bops Alex Acuña Peruvian brilla precisamente en ese terreno porque prescinde de cualquier cuerda metálica que pueda emborronar la madera. Sus graves tienen un ataque inmediato y sus esquinas superiores atornilladas ofrecen un «palmazo» cortante que dialoga de forma natural con la quijada, el cajón segundo y la guitarra criolla.",
+      "queryES": "Gon Bops Alex Acuña Peruvian cajon",
+      "queryUS": "Gon Bops Alex Acuna Peruvian cajon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sentir-el-compas-6-8-festejo",
+      "heading": "Cómo sentir el 6/8 del festejo antes de golpear la madera",
+      "level": 2,
+      "paragraphs": [
+        "El festejo es la danza y el ritmo más festivo de la costa afroperuana. Aunque suele escribirse en 6/8 (seis corcheas por compás agrupadas en dos tiempos de tres: 1-2-3, 4-5-6), no se toca con la rigidez de un ejercicio académico. Su carácter tiene un empuje alegre que invita al movimiento de hombros y caderas.",
+        "Antes de sentarte en el cajón, palmotea el pulso binario grande (1 y 2) mientras cantas mentalmente las seis corcheas internas: «1-2-3, 4-5-6» o con la onomatopeya tradicional «ca-jón-pe-ru-a-no» / «pan-con-que-so». Ese pulso interno es el ancla que te impedirá perderte cuando añadas repiques."
+      ],
+      "bullets": [
+        "Instrumentación tradicional: el cajón suele dialogar con la quijada de burro, el cencerro, la cajita afroperuana y las palmas.",
+        "Sin bordoneras: el festejo auténtico suena a madera pura; si tocas con cuerdas tensas, perderás la calidez criolla."
+      ]
+    },
+    {
+      "id": "patron-base-6-8-paso-a-paso",
+      "heading": "Patrón base de festejo paso a paso sobre 6 corcheas",
+      "level": 2,
+      "paragraphs": [
+        "Existen distintas variantes según el arreglo o la región (Lima o Chincha), pero la base más sólida para acompañar cualquier festejo combina Grave (G) en el centro, Agudo (A) en la esquina superior y un toque suave (s) de apoyo en el borde:"
+      ],
+      "table": {
+        "caption": "Patrón base de festejo peruano en 6/8 (G = Grave, A = Agudo, s = toque suave)",
+        "headers": [
+          "Corchea",
+          "1 (Tierra)",
+          "2",
+          "3",
+          "4 (Tierra 2)",
+          "5",
+          "6"
+        ],
+        "rows": [
+          [
+            "Base clásica",
+            "G (D)",
+            "s (I)",
+            "A (D)",
+            "G (I) o silencio",
+            "G (D)",
+            "A (I)"
+          ],
+          [
+            "Variante sincopada",
+            "G (D)",
+            "A (I)",
+            "G (D)",
+            "s (I)",
+            "G (D)",
+            "A (I)"
+          ],
+          [
+            "Acentuación",
+            "Fuerte",
+            "Suave",
+            "Medio-alto",
+            "Respira / suave",
+            "Fuerte (empuje)",
+            "Medio-alto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-secreto-de-la-corchea-5",
+      "heading": "El motor del festejo: la fuerza de la corchea 5 y el diálogo con el bajo",
+      "level": 2,
+      "paragraphs": [
+        "Fíjate en la primera fila de la tabla anterior: el golpe grave en la corchea 5 (justo después de la tierra del segundo pulso) es el responsable de esa sensación de salto y alegría tan propia del festejo. Si tocas el grave en la 1 y en la 4 de manera cuadrada, sonará a marcha o a chacarera; al desplazar el segundo grave hacia la corchea 5, el ritmo cobra vida al instante.",
+        "Cuando tocas con otros músicos, la mano derecha suele llevar el peso del grave mientras la izquierda mantiene la agilidad en los bordes superiores para responder con agudos secos en las corcheas 3 y 6."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Consejo de práctica",
+        "text": "Empieza practicando el patrón base a 85 BPM (pensando en el pulso de negra con puntillo, es decir, un clic cada tres corcheas). Cuando la coordinación salga fluida, ve subiendo progresivamente hasta el rango real del festejo (110–130 BPM)."
+      }
+    },
+    {
+      "id": "repiques-y-llamadas-festejo",
+      "heading": "Llamadas, repiques y el papel del cajón segundo",
+      "level": 2,
+      "paragraphs": [
+        "En las agrupaciones afroperuanas tradicionales suele haber dos cajones: un cajón base que sostiene el patrón constante con mucha firmeza y un cajón «repicador» que improvisa frases en tresillos o semicorcheas para conversar con el cantante o el bailarín.",
+        "Si tocas un solo cajón, mantén la base durante el 80 % del tema y reserva pequeños repiques únicamente para el final de cada estrofa (cada 4 u 8 compases), usando golpes alternos rápidos D-I-D-I en la zona aguda antes de caer con autoridad en el grave del tiempo 1."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-tocar-festejo",
+      "heading": "Errores habituales al estudiar festejo peruano",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en percusionistas acostumbrados al rock o al flamenco es dejar la bordonera activada con mucha tensión. El zumbido metálico tapa los matices de la madera y hace que los agudos en la corchea 3 y 6 suenen estridentes.",
+        "También es frecuente acelerar el tempo de forma inconsciente durante los estribillos. Practica con metrónomo grabándote en vídeo o audio durante dos minutos seguidos para comprobar que tu pulso se mantiene estable tanto en las partes suaves como en los clímax."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué compás se toca el festejo peruano?",
+      "answer": "El festejo peruano se toca en compás de 6/8 (dos pulsos ternarios por compás, divididos en seis corcheas), aunque en ocasiones se percibe una ligera polirritmia con acentos binarios superpuestos en los repiques."
+    },
+    {
+      "question": "¿Puedo tocar festejo en un cajón flamenco con cuerdas?",
+      "answer": "Puedes practicar el patrón rítmico, pero para lograr el timbre auténtico conviene usar un cajón peruano sin bordones o un modelo 2 en 1 al que le hayas retirado la bordonera interna."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el festejo y el landó en el cajón?",
+      "answer": "Ambos son ritmos afroperuanos en 6/8 o 12/8, pero el festejo es mucho más rápido, alegre y enérgico (110–130 BPM), mientras que el landó es lento, cadencioso y profundo (68–88 BPM) con mayor protagonismo de los silencios."
+    },
+    {
+      "question": "¿Cómo se coloca el cuerpo para tocar festejo con comodidad?",
+      "answer": "Siéntate firme con los pies bien apoyados, inclina muy ligeramente el cajón hacia atrás si necesitas proyectar más grave (o déjalo plano para mayor estabilidad en velocidades altas) y mantén los hombros sueltos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-peruanos-tradicionales",
+    "mejores-cajones-2-en-1-bordonera-extraible",
+    "schlagwerk-2inone-cp404",
+    "schlagwerk-2inone-cp408-dark-oak",
+    "mejores-bongos-calidad-precio"
+  ]
+}

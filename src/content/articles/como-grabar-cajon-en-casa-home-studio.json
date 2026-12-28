@@ -1,0 +1,208 @@
+{
+  "id": 92,
+  "slug": "como-grabar-cajon-en-casa-home-studio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Grabar un Cajón en Casa (Home Studio) con Sonido Limpio",
+  "metaDescription": "Guía práctica sobre como grabar cajon en casa home studio: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de.",
+  "primaryKeyword": "como grabar cajon en casa home studio",
+  "secondaryKeywords": [
+    "como grabar cajon",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como grabar cajon en casa home studio",
+  "amazonBrandsModels": [
+    "Shure SM57",
+    "Behringer BA 19A"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón flamenco o 2 en 1 grabado en habitación doméstica",
+    "woodOrMaterial": "Configuración híbrida: 1 dinámico/condensador frontal + 1 micrófono de superficie/bombo atrás",
+    "snareSystem": "Captura separada de bordonera (frente, 2–5 kHz) y puerto grave (trasera, 60–110 Hz)",
+    "dimensions": "Distancia frontal: 25–40 cm; distancia trasera: ras del agujero o interior sobre espuma",
+    "tuningTip": "Invierte la polaridad (botón Phase Ø) en uno de los dos canales si grabas delante y detrás a la vez para no cancelar los graves."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un cajón en casa con sonido limpio y profesional, coloca un micrófono dinámico o de condensador a 30–40 cm frente a la tapa apuntando ligeramente hacia arriba para capturar la bordonera, y un segundo micrófono de superficie (boundary) dentro o detrás cerca del agujero para recoger el grave sin resonancias de la sala. Comprueba siempre la fase entre ambos canales.",
+  "products": [
+    {
+      "name": "Shure SM57",
+      "badge": "Estándar versátil de home studio",
+      "bestFor": "Capturar el ataque frontal, las galletas y el brillo de la bordonera sin recoger exceso de sala",
+      "category": "Micrófono dinámico cardioide",
+      "woodOrMaterial": "Cuerpo metálico fundido con rejilla giratoria resistente a golpes",
+      "snareSystem": "Patrón polar cardioide que rechaza reflexiones traseras de paredes sin tratar",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 40 Hz a 15 kHz con realce natural en medios-agudos (3–6 kHz)",
+        "Patrón cardioide muy direccional ideal para habitaciones sin tratamiento acústico",
+        "Soporta niveles de presión sonora altísimos sin saturar la cápsula",
+        "No requiere alimentación phantom (+48V) para funcionar"
+      ],
+      "pros": [
+        "Aísla mucho mejor la tapa del cajón frente al eco de la habitación que un condensador de diafragma grande",
+        "Captura el chasquido flamenco y la definición de dedos con carácter inmediato",
+        "Sirve después para guitarras acústicas, amplis o voces en el mismo home studio"
+      ],
+      "cons": [
+        "Si lo usas como único micrófono a más de 30 cm, el subgrave profundo queda algo corto",
+        "Necesita un pie de micro jirafa bajo para posicionarlo cómodo frente a tus rodillas"
+      ],
+      "analysis": "En un home studio doméstico sin paneles acústicos, el Shure SM57 suele rendir mejor como micrófono frontal que un condensador caro de estudio, porque su patrón cardioide cerrado ignora gran parte del rebote de las paredes de yeso. Apuntado a unos 25 o 30 cm hacia la mitad superior de la tapa, recoge con precisión el chasquido de la bordonera y el cuerpo medio de la madera. Si más adelante quieres grabar con dos pistas, hace pareja perfecta con un micrófono de superficie en el interior para los graves.",
+      "queryES": "Shure SM57 microfono",
+      "queryUS": "Shure SM57 microphone"
+    },
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Grave profundo económico",
+      "bestFor": "Recoger los graves de 60–100 Hz desde el interior o la boca trasera con presupuesto ajustado",
+      "category": "Micrófono de superficie (boundary) para percusión",
+      "woodOrMaterial": "Chasis metálico plano con base de goma aislante antideslizante",
+      "snareSystem": "Patrón medio-cardioide con filtro conmutable para realce de ataque",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Diseñado específicamente para colocarse dentro de bombos y cajones sin pie de micro",
+        "Alimentación phantom +48V estándar desde cualquier interfaz de audio USB",
+        "Interruptor de filtro para enfatizar graves redondos o ataque seco",
+        "Conector XLR integrado en la parte trasera de perfil bajo"
+      ],
+      "pros": [
+        "Ahorra comprar un segundo pie de micro: simplemente se apoya dentro sobre una toalla o espuma",
+        "Aísla muchísimo el grave frente a ruidos externos de la habitación",
+        "Precio imbatible frente a modelos de gama alta para grabar en casa"
+      ],
+      "cons": [
+        "Requiere interfaz de audio con alimentación phantom +48V obligatoria",
+        "Si lo colocas directo sobre la madera sin espuma debajo, transmite vibraciones de los pies"
+      ],
+      "analysis": "El Behringer BA 19A democratiza la técnica más limpia para grabar graves de cajón en casa: el micrófono de superficie interior. Al apoyarlo dentro del cajón sobre una espuma acústica fina o una toalla doblada, queda protegido de los ecos de tu dormitorio y capta una señal gruesa y controlada entre 60 y 120 Hz. Combinado con un SM57 delante de la tapa, te da dos pistas independientes en tu DAW para equilibrar el bombo y la caja a tu gusto en la mezcla.",
+      "queryES": "Behringer BA 19A microfono",
+      "queryUS": "Behringer BA 19A microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acondicionamiento-rapido-de-la-habitacion",
+      "heading": "Acondicionamiento rápido de la habitación antes de pulsar REC",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de una grabación casera de cajón no es el micrófono ni la interfaz de audio, sino la reverberación metálica de una habitación vacía con paredes paralelas y suelo de baldosa o tarima. Un cajón genera transitorios muy rápidos en agudos y ondas largas en graves que rebotan en las esquinas creando una 'bola' de sonido confusa.",
+        "No necesitas gastar dinero en trampas de graves profesionales para limpiar la toma. Coloca el cajón sobre una alfombra gruesa (también evita que el cajón resbale y pase vibraciones estructurales al suelo), sitúate de espaldas a un armario abierto lleno de ropa o a unas cortinas pesadas, y aleja el cajón al menos 80 centímetros de la pared trasera para que el agujero de resonancia respire sin rebotes inmediatos."
+      ],
+      "bullets": [
+        "Evita grabar en esquinas de la habitación: acumulan frecuencias graves entre 80 y 150 Hz y emborronan el bombo del cajón.",
+        "Cierra ventanas y apaga ventiladores o aires acondicionados; si usas micrófono de condensador, captarán cualquier zumbido de fondo.",
+        "Si tocas con calzado, apoya los talones sobre la alfombra para que los golpes del pie no se cuelen por el suelo hacia el pie de micro."
+      ]
+    },
+    {
+      "id": "tecnica-con-un-solo-microfono-vs-dos-microfonos",
+      "heading": "Técnica de grabación: un micrófono frente a configuración de dos micrófonos",
+      "level": 2,
+      "paragraphs": [
+        "Si solo dispones de un micrófono (por ejemplo, un Shure SM57 o un condensador de diafragma pequeño o grande), la clave está en encontrar el punto de equilibrio entre graves y agudos. Colócalo a 35–45 cm frente a la tapa, a la altura de tus rodillas, apuntando ligeramente en diagonal hacia el tercio superior del cajón. Si lo acercas a menos de 15 cm, el efecto de proximidad disparará los graves pero perderás naturalidad y tus manos podrían golpear la rejilla.",
+        "Cuando cuentas con una interfaz de dos entradas y dos micrófonos, la grabación da un salto de estudio inmediato. Dejas el micrófono frontal exclusivamente para el brillo, las galletas y el chasquido de la bordonera, y colocas el segundo micrófono en la parte trasera (o un boundary como el Behringer BA 19A en el interior) para capturar el grave profundo. De este modo, en la mezcla podrás comprimir el grave o subir la presencia de la bordonera de forma independiente."
+      ],
+      "table": {
+        "caption": "Guía de colocación, distancia y ajuste de ganancia en home studio",
+        "headers": [
+          "Configuración",
+          "Ubicación exacta",
+          "Distancia recomendada",
+          "Qué captura",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "1 micro frontal (dinámico)",
+            "Frente a la tapa, altura media-alta",
+            "30 – 40 cm",
+            "Equilibrio general + ataque de bordonera",
+            "Inclinar 20° hacia arriba para evitar aire directo"
+          ],
+          [
+            "1 micro frontal (condensador)",
+            "Frente a la tapa, ligeramente lateral",
+            "45 – 60 cm",
+            "Sonido natural de madera y detalles suaves",
+            "Requiere habitación con algo de absorción"
+          ],
+          [
+            "Micro trasero de grave",
+            "Detrás, al borde del agujero (off-axis)",
+            "10 – 20 cm (nunca dentro del flujo directo)",
+            "Subgrave de 60–110 Hz con mucho cuerpo",
+            "Invertir fase (Ø) respecto al micro frontal"
+          ],
+          [
+            "Micro de superficie (interior)",
+            "Dentro del cajón sobre espuma/toalla",
+            "En el suelo interior, apuntando a la tapa",
+            "Grave aislado sin eco de la habitación",
+            "Comprobar fase y no saturar el previo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problema-de-fase-y-ajuste-de-ganancia",
+      "heading": "El error invisible: la cancelación de fase y el ajuste de ganancia",
+      "level": 2,
+      "paragraphs": [
+        "Al grabar con un micrófono delante de la tapa y otro detrás cerca del agujero, la membrana de madera se mueve hacia afuera por detrás al mismo tiempo que se aleja del micrófono delantero (y viceversa). Si sumas ambas pistas en tu DAW sin corregir la polaridad, las ondas graves llegan invertidas y se anulan entre sí, dejando un cajón sorprendentemente delgado y sin pegada.",
+        "La solución toma tres segundos: graba una prueba de 10 segundos golpeando el grave, pulsa el botón de inversión de fase (símbolo Ø) en la pista del micrófono trasero dentro de tu programa de grabación y escucha cuál de las dos posiciones suena con el grave más lleno y sólido. Respecto a la ganancia (gain) de tu interfaz, ajusta los previos golpeando el cajón tan fuerte como lo harías en el clímax de la canción: los picos deben situarse entre -10 dB y -6 dB en el medidor digital para tener margen de seguridad y evitar distorsiones digitales irreparables."
+      ],
+      "callout": {
+        "label": "Regla de oro en el agujero trasero",
+        "text": "Nunca coloques un micrófono convencional justo en el centro de la boca trasera a 2 cm de distancia: el chorro de aire que expulsa el cajón en cada golpe grave provocará un 'puf' de aire saturado. Apúntalo siempre al borde del agujero formando un ángulo de 45 grados."
+      }
+    },
+    {
+      "id": "ecualizacion-y-compresion-basica-en-mezcla",
+      "heading": "Ecualización y compresión básica para que el cajón encaje en la mezcla",
+      "level": 2,
+      "paragraphs": [
+        "Una vez grabadas las pistas limpias, aplica un filtro paso alto (High-Pass Filter) alrededor de 45–50 Hz para eliminar retumbes subgraves que solo consumen energía en los altavoces. Si el cajón suena 'acartonado' o a caja de cartón, busca una ligera atenuación de -2 a -4 dB entre 250 Hz y 450 Hz con una campana estrecha; esa limpieza abre espacio al instante para la guitarra acústica y la voz.",
+        "Para dar pegada, puedes realzar suavemente 2 dB alrededor de 80–95 Hz en la pista de grave y añadir aire o definición de dedos entre 3,5 kHz y 6 kHz en la pista frontal. Finaliza con un compresor suave (ratio 3:1, ataque medio-lento de 15–25 ms para dejar pasar el golpe inicial de madera, y liberación rápida de 60–100 ms) buscando solo 2 o 3 dB de reducción en los golpes más fuertes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede grabar un cajón en casa con un micrófono USB?",
+      "answer": "Sí, especialmente si es un modelo cardioide de buena calidad situado a unos 40–50 cm de la tapa. Baja la ganancia para que los golpes fuertes no saturen el conversor interno y graba en una habitación con alfombra y cortinas."
+    },
+    {
+      "question": "¿Es mejor un micrófono dinámico o de condensador para un dormitorio sin tratar?",
+      "answer": "En una habitación sin tratamiento acústico suele funcionar mejor un micrófono dinámico cardioide (como el Shure SM57) porque capta menos reverberación de las paredes que un condensador muy sensible."
+    },
+    {
+      "question": "¿Por qué mi cajón grabado suena con eco de caja de cartón?",
+      "answer": "Ese sonido acartonado proviene de la acumulación de frecuencias medias-graves entre 250 y 450 Hz y de colocar el cajón demasiado cerca de una pared. Separa el cajón de la pared y recorta suavemente esa banda con el ecualizador."
+    },
+    {
+      "question": "¿Hace falta poner manta o cojín dentro del cajón para grabar?",
+      "answer": "Solo si el cajón tiene demasiada cola de grave o un timbre muy hueco. Una toalla pequeña enrollada en el fondo interior controla la resonancia sin apagar el ataque natural de la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

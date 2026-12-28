@@ -1,0 +1,205 @@
+{
+  "id": 56,
+  "slug": "donde-colocar-microfono-boca-trasera-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Dónde Colocar el Micrófono en la Boca del Cajón sin Bola de Graves",
+  "metaDescription": "Guía práctica sobre donde colocar microfono en un cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de.",
+  "primaryKeyword": "donde colocar microfono en un cajon",
+  "secondaryKeywords": [
+    "donde colocar microfono",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre donde colocar microfono en un cajon",
+  "amazonBrandsModels": [
+    "Behringer BA 19A"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Posicionamiento acústico en boca trasera (Bass Reflex) e interior de cajón",
+    "woodOrMaterial": "Cápsula semicardioide de superficie o micrófono dinámico de gran diafragma",
+    "snareSystem": "Control de resonancia Helmholtz (80–120 Hz) y limpieza de medios-graves (200–350 Hz)",
+    "dimensions": "Distancia óptima: 10–18 cm fuera de la boca o en el tercio delantero interior",
+    "tuningTip": "Nunca apuntes el micrófono directamente al centro geométrico de la boca trasera; desplázalo hacia el borde y angúlalo 30 grados hacia la tapa."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar la bola de graves y el efecto de proximidad excesivo, no metas la cápsula justo en el plano de la boca trasera ni la apuntes al centro de la corriente de aire. Coloca un micrófono dinámico a 12–15 cm por detrás, desplazado hacia el borde del agujero y angulado hacia el interior, o introduce un micrófono de superficie (boundary) en el tercio delantero de la base sobre una espuma fina.",
+  "products": [
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Mejor relación calidad-precio interno",
+      "bestFor": "Percusionistas que buscan el sonido limpio de un micro de superficie dentro del cajón con presupuesto ajustado",
+      "category": "Micrófono de superficie (Boundary) para bombo y cajón",
+      "woodOrMaterial": "Chasis metálico robusto con base antideslizante",
+      "snareSystem": "Patrón semicardioide con filtro conmutable de realce de ataque",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Respuesta en frecuencia adaptada para graves profundos y chasquido definido",
+        "Interruptor deslizante para realzar presencia y recortar medios-graves",
+        "Conexión XLR estándar integrada con alimentación Phantom +48V",
+        "No necesita pie de micrófono ni pinzas externas"
+      ],
+      "pros": [
+        "Precio muy accesible frente a modelos de gama alta manteniendo un timbre sorprendentemente sólido",
+        "Elimina por completo las turbulencias de aire de la boca trasera al trabajar dentro de la caja",
+        "Muy fácil de transportar en la propia funda del cajón"
+      ],
+      "cons": [
+        "El nivel de ruido propio es algo mayor que el de un Shure Beta 91A en estudio silencioso",
+        "Exige entrada con alimentación Phantom +48V activa"
+      ],
+      "analysis": "Si sufres constantemente con la típica bola de graves al colocar un micro de pie detrás del cajón, el Behringer BA 19A es una solución práctica y económica. Al apoyarlo en el suelo interior del cajón, a unos centímetros de la tapa frontal y mirando hacia ella, te alejas por completo del cañón de aire que sale por la boca trasera. Además, su interruptor de contorno recorta esa zona turbia alrededor de los 300 Hz que suele emborronar los locales con mala acústica.",
+      "queryES": "Behringer BA 19A microfono",
+      "queryUS": "Behringer BA 19A microphone"
+    },
+    {
+      "name": "Shure Beta 52A",
+      "badge": "Referencia externa en boca trasera",
+      "bestFor": "Captar un grave gordo y controlado desde el exterior de la boca trasera sin saturar",
+      "category": "Micrófono dinámico supercardioide de gran diafragma",
+      "woodOrMaterial": "Cuerpo metálico con adaptador de soporte integrado y bloqueo dinámico",
+      "snareSystem": "Patrón supercardioide de alto rechazo lateral",
+      "priceRange": "185 € – 220 €",
+      "keySpecs": [
+        "Curva de respuesta moldeada de fábrica para instrumentos graves (20 Hz – 10 kHz)",
+        "Soporta presiones sonoras extremas de hasta 174 dB SPL",
+        "Montaje integrado con rosca estándar que no se desliza con las vibraciones",
+        "Rechazo supercardioide excelente frente a amplificadores cercanos"
+      ],
+      "pros": [
+        "Controla mucho mejor la bola de medios-graves que un micrófono de voz genérico",
+        "No requiere Phantom y resiste giras intensivas sin inmutarse",
+        "Ofrece un subgrave cálido y musical cuando se sitúa a 12 cm del borde de la boca"
+      ],
+      "cons": [
+        "Requiere un pie de micro corto o de jirafa detrás del cajón",
+        "Por su curva enfocada al grave, en contextos flamencos suele agradecer apoyo de un micro frontal"
+      ],
+      "analysis": "Cuando prefieres dejar el micrófono fuera del cajón sobre un pie bajo, el Shure Beta 52A es un valor seguro porque su ecualización interna ya atenúa parte de la resonancia acartonada de la madera. Si lo sitúas justo en el borde de la boca trasera a unos 12 o 15 cm, mirando ligeramente en diagonal hacia la pared interna del cajón, obtienes un grave firme sin que la ráfaga de aire de cada golpe sature la membrana.",
+      "queryES": "Shure Beta 52A microfono",
+      "queryUS": "Shure Beta 52A microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se produce la bola de graves en la boca trasera",
+      "paragraphs": [
+        "La abertura circular trasera del cajón no es un simple agujero para sacar el sonido: funciona físicamente como un puerto bass-reflex sintonizado a la frecuencia de resonancia del volumen interno de la caja, normalmente entre 80 Hz y 120 Hz. Cada vez que golpeas el centro de la tapa frontal, el aire contenido dentro del cajón se comprime y sale disparado por esa boca a gran velocidad.",
+        "Si colocas un micrófono cardioide o supercardioide justo en el plano de la abertura, ocurren dos fenómenos negativos a la vez. Primero, el desplazamiento brusco de aire golpea la cápsula produciendo un 'puf' subsónico incontrolable. Segundo, el efecto de proximidad natural de los micrófonos direccionales multiplica las frecuencias entre 100 Hz y 250 Hz, creando esa masa turbia que tapa la voz y la guitarra."
+      ]
+    },
+    {
+      "heading": "Las 4 posiciones clave y cómo suena cada una",
+      "paragraphs": [
+        "Mover el micrófono apenas cinco centímetros hacia dentro, hacia fuera o en ángulo transforma por completo el carácter del cajón. Antes de tocar la mesa de mezclas, busca el equilibrio físico adecuado."
+      ],
+      "table": {
+        "caption": "Mapa sonoro según la posición exacta del micrófono respecto a la boca trasera",
+        "headers": [
+          "Posición del micrófono",
+          "Distancia aproximada",
+          "Carácter de graves",
+          "Presencia de agudos / bordón",
+          "Riesgo de bola o viento"
+        ],
+        "rows": [
+          [
+            "En el centro exacto del agujero",
+            "0 a 3 cm",
+            "Excesivo y retumbón",
+            "Muy pobre",
+            "Crítico (satura por aire)"
+          ],
+          [
+            "En el borde de la boca, angulado 30°",
+            "10 a 15 cm atrás",
+            "Firme y definido",
+            "Media (equilibrada)",
+            "Bajo"
+          ],
+          [
+            "Alejado de la boca trasera",
+            "25 a 35 cm atrás",
+            "Natural y abierto",
+            "Baja-media",
+            "Nulo (pero capta más sala)"
+          ],
+          [
+            "Interior sobre espuma (Boundary)",
+            "Tercio delantero interno",
+            "Contundente y controlado",
+            "Alta (cerca de las cuerdas)",
+            "Nulo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso para colocar un micro externo sin que retumbe",
+      "paragraphs": [
+        "Si vas a trabajar con un micrófono dinámico o de condensador en un pie trasero, coloca primero el cajón en la posición exacta donde vas a tocar, ya que muchos percusionistas inclinan el instrumento hacia atrás al sentarse. Si calibras el pie con el cajón recto y luego lo inclinas, la distancia cambiará por completo.",
+        "Sitúa la cápsula a unos 12–15 cm por detrás del plano trasero, alineada con el borde lateral o inferior de la boca (no con el centro) y gira el micrófono unos 30 grados hacia el interior apuntando hacia la tapa golpeadora. De este modo, la ráfaga de aire pasa de largo sin chocar de frente contra el diafragma, mientras recoges tanto la resonancia grave como el timbre directo de las cuerdas."
+      ],
+      "bullets": [
+        "Usa un antipop fino o el propio parabrisas de espuma del micrófono si tocas en salas muy pequeñas y debes acercarte a menos de 10 cm.",
+        "Si el suelo del escenario es de tarima hueca, coloca una alfombra debajo del cajón y del pie de micro para cortar las vibraciones mecánicas.",
+        "Comprueba la ganancia de entrada (PFL) golpeando el grave más fuerte que vayas a dar en el concierto, dejando al menos 6–10 dB de margen."
+      ],
+      "callout": {
+        "label": "Regla de oro de la distancia",
+        "text": "Si al escuchar el cajón por auriculares o monitores notas un zumbido constante entre cada golpe, aléjate 5 cm de la boca trasera antes de recortar graves con el ecualizador."
+      }
+    },
+    {
+      "heading": "La alternativa interna: micrófono de superficie sobre espuma",
+      "paragraphs": [
+        "En escenarios con mucho volumen de guitarras, amplificadores o público cercano, colocar el micrófono dentro del propio cajón suele dar mejores resultados que cualquier posición trasera externa. Al quedar protegido por las paredes de madera, el aislamiento frente al ruido exterior aumenta drásticamente y desaparece el problema del viento en la boca.",
+        "Para instalarlo correctamente, apoya un micrófono de superficie (como el Behringer BA 19A o Shure Beta 91A) sobre un trozo de espuma acústica de 1 a 2 cm de grosor en el suelo interior del cajón, situado aproximadamente a un tercio de la distancia desde la tapa frontal. Asegúrate de que el cable XLR salga por la boca trasera sin tensarse ni rozar las cuerdas."
+      ]
+    },
+    {
+      "heading": "Qué evitar siempre al microfonear la parte trasera",
+      "paragraphs": [
+        "Nunca introduzcas un micrófono de mano o de voz estándar (con rejilla esférica) colgando por el cable dentro de la boca trasera: además de golpear la madera cuando te muevas, su filtro interno está pensado para rechazar distancias largas y potenciará los medios-graves de forma muy desagradable.",
+        "Tampoco tapes la boca trasera con cojines o mantas excesivas pensando que así controlarás el grave. Si bloqueas el agujero por completo, el cajón pierde su respiración acústica y suena como una caja de cartón cerrada; si necesitas atenuar una resonancia concreta en estudio, basta con colocar una pequeña pieza de gomaespuma plana en el suelo interior sin obstruir la salida de aire."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un micrófono de voz como el Shure SM58 para la boca del cajón?",
+      "answer": "Puede sacarte de un apuro si lo colocas a 15 cm del borde de la boca trasera y recortas en la mesa alrededor de 250–350 Hz, pero no tiene la respuesta extendida en subgraves ni el aguante de presión de un micrófono específico de bombo o superficie."
+    },
+    {
+      "question": "¿Qué hago si mi cajón tiene la boca trasera en un lateral?",
+      "answer": "Aplica exactamente el mismo principio: sitúa el micrófono a 12–15 cm del borde de la abertura lateral, en ángulo de 30 grados hacia la tapa delantera, evitando poner la cápsula justo frente al chorro de aire."
+    },
+    {
+      "question": "¿Se puede fijar el micrófono dentro del cajón con velcro?",
+      "answer": "Sí, pero es preferible pegar el velcro a una base de gomaespuma fina en lugar de directamente sobre la madera desnuda, para que las vibraciones de la estructura no se transmitan al chasis del micrófono."
+    },
+    {
+      "question": "¿A qué distancia coloco el micro si quiero grabar un sonido acústico muy natural?",
+      "answer": "En un estudio con buena acústica, prueba a colocar un micrófono de condensador de diafragma grande a unos 30–40 cm detrás de la boca o a 45 cm delante de la tapa, combinándolo con algo de sonido de sala."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

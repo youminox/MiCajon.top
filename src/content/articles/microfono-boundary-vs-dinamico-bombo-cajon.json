@@ -1,0 +1,209 @@
+{
+  "id": 140,
+  "slug": "microfono-boundary-vs-dinamico-bombo-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Micrófono Boundary vs Dinámico de Bombo en Cajón: Diferencias",
+  "metaDescription": "Guía práctica sobre microfono boundary vs dinamico para cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "microfono boundary vs dinamico para cajon",
+  "secondaryKeywords": [
+    "microfono boundary vs",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre microfono boundary vs dinamico para cajon",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Audix D6"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Microfonía profesional para cajón en directo y estudio",
+    "woodOrMaterial": "Condensador de superficie (PZM/Boundary) vs Dinámico de bobina móvil",
+    "snareSystem": "Captura equilibrada de puerto trasero (60–110 Hz) y bordones (2.5–6 kHz)",
+    "dimensions": "Boundary dentro de la caja (13–20 mm alto) | Dinámico en pie a 8–15 cm del puerto",
+    "tuningTip": "Si usas un dinámico de bombo detrás del cajón, apunta ligeramente hacia el borde del agujero para evitar el efecto de proximidad excesivo y el retumbo en 120 Hz."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1688,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El micrófono boundary (de superficie) se coloca dentro del cajón y captura con un solo cable tanto el grave del recinto como el chasquido de los bordones, eliminando pies de micro en escena. El dinámico de bombo se sitúa fuera, frente al puerto trasero, y ofrece un grave más gordo y aislado frente al acople, aunque pierde definición aguda y suele requerir un segundo micrófono frontal para las galletas.",
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Referencia Boundary Interior",
+      "bestFor": "Capturar todo el rango del cajón con una sola cápsula sin pies de micro",
+      "woodOrMaterial": "Carcasa metálica fundida de perfil bajo con rejilla de acero",
+      "snareSystem": "Condensador semi-cardioide con filtro -7 dB a 400 Hz",
+      "priceRange": "280 € – 330 €",
+      "keySpecs": [
+        "Respuesta en frecuencia: 20 Hz – 20 kHz",
+        "Patrón polar semi-cardioide sobre superficie",
+        "SPL máximo: 155 dB (requiere alimentación Phantom +48V)",
+        "Interruptor de contorno para limpiar resonancia de caja"
+      ],
+      "pros": [
+        "Recoge grave profundo y ataque de bordón simultáneamente",
+        "Inmune a golpes de pies o tropiezos al quedar dentro del cajón",
+        "Rechaza muy bien el sangrado de monitores y guitarras cercanas"
+      ],
+      "cons": [
+        "Requiere alimentación Phantom +48V en mesa o previo",
+        "Si el cajonero cambia de ángulo bruscamente, el cable XLR puede rozar la madera"
+      ],
+      "analysis": "El Shure Beta 91A resuelve el mayor quebradero de cabeza del técnico de directo: sonorizar un cajón con un solo canal y cero pies de micrófono estorbando en tablaos o escenarios pequeños. Al apoyarse sobre una espuma fina o toalla doblada en el suelo interior del cajón, su principio de zona de presión (boundary) evita cancelaciones de fase por reflexión cercana. El interruptor de contorno atenúa 7 dB alrededor de 400 Hz, eliminando al instante ese tono acartonado típico de las maderas finas de contrachapado. Basta un paso alto suave en 45 Hz para obtener un sonido listo para mezcla.",
+      "queryES": "Shure Beta 91A microfono",
+      "queryUS": "Shure Beta 91A boundary microphone"
+    },
+    {
+      "name": "Audix D6",
+      "badge": "Estándar Dinámico de Bombo",
+      "bestFor": "Sonido de grave contundente y máximo rechazo al acople en escenarios ruidosos",
+      "woodOrMaterial": "Cuerpo de aluminio mecanizado anodizado en negro",
+      "snareSystem": "Cápsula dinámica VLM Tipo E con curva pre-ecualizada",
+      "priceRange": "190 € – 240 €",
+      "keySpecs": [
+        "Respuesta en frecuencia: 30 Hz – 15 kHz",
+        "Patrón polar cardioide muy direccional",
+        "Realce natural en 60 Hz y en la zona de ataque de 3–5 kHz",
+        "No necesita alimentación Phantom +48V"
+      ],
+      "pros": [
+        "Soporta volúmenes extremos de escenario sin acoplar",
+        "Entrega un subgrave inmediato que empuja como un bombo acústico",
+        "Construcción indestructible ideal para alquiler y giras"
+      ],
+      "cons": [
+        "Necesita pie de micro corto detrás del cajón",
+        "En acústico íntimo suena demasiado coloreado en agudos y pobre en medios"
+      ],
+      "analysis": "El Audix D6 es la elección predilecta cuando el cajón comparte escenario con bajos eléctricos, baterías o guitarras amplificadas a alto volumen. Al ser dinámico y cardioide, ofrece una ganancia antes de acople superior a casi cualquier condensador. Su curva de fábrica ya dibuja una V muy marcada: realza el golpe seco en torno a 60 Hz y empuja el clic entre 3 y 5 kHz mientras vacía los medios-graves fangosos. Eso sí, al colocarse detrás del puerto acústico deja las galletas y fantasmas de la tapa frontal en un segundo plano, por lo que en flamenco puro conviene acompañarlo de un Shure SM57 delante.",
+      "queryES": "Audix D6 microfono bombo",
+      "queryUS": "Audix D6 kick drum microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona cada tipo de micrófono frente a la acústica del cajón",
+      "paragraphs": [
+        "Un cajón flamenco o peruano no radia todo su espectro desde el mismo punto. La tapa golpeadora delantera proyecta los transitorios rápidos, el chasquido de las cuerdas o bordones (entre 2 kHz y 8 kHz) y las notas fantasma de los dedos. Por el contrario, el agujero trasero o puerto bass-reflex concentra la presión de aire de baja frecuencia (entre 55 Hz y 130 Hz) junto con las resonancias internas de la caja.",
+        "Un micrófono boundary de condensador aprovecha el principio de superficie límite: su cápsula está montada a pocos milímetros de una base metálica plana. Al apoyarlo en el interior del cajón, las ondas directas y las reflejadas en la base llegan prácticamente en fase, duplicando la sensibilidad útil (+6 dB) y capturando de forma coherente tanto la presión del grave como el latigazo de la bordonera delantera. En cambio, un micrófono dinámico de bombo utiliza una bobina móvil pesada y un diafragma diseñado para moverse con altos niveles de presión sonora frente al puerto trasero, priorizando el peso del grave y el rechazo fuera de eje."
+      ],
+      "bullets": [
+        "Boundary (condensador semi-cardioide): respuesta rápida a transitorios, captura 20 Hz–20 kHz, requiere +48V Phantom.",
+        "Dinámico de bombo (cardioide): respuesta más lenta en agudos por masa del diafragma, gran resistencia al acople, cero dependencia de Phantom.",
+        "Relación con la fase: un solo boundary evita problemas de fase entre dos cápsulas; un dinámico trasero combinado con un micro frontal exige revisar la polaridad."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa técnica: Boundary interior vs Dinámico trasero",
+      "paragraphs": [
+        "Elegir entre ambos sistemas depende del estilo musical, el volumen del escenario y el número de canales disponibles en la mesa de mezclas. Esta tabla resume el comportamiento acústico y práctico de cada topología."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas y operativas entre micrófono boundary y dinámico de bombo en cajón",
+        "headers": [
+          "Parámetro",
+          "Boundary (ej. Shure Beta 91A)",
+          "Dinámico de bombo (ej. Audix D6 / Beta 52A)"
+        ],
+        "rows": [
+          [
+            "Ubicación habitual",
+            "Interior del cajón sobre espuma o toalla",
+            "Exterior, con pie corto a 8–15 cm del puerto"
+          ],
+          [
+            "Captura de bordones/galletas",
+            "Alta y natural con un solo micrófono",
+            "Limitada; suele requerir micro frontal extra"
+          ],
+          [
+            "Peso en subgraves (50–90 Hz)",
+            "Profundo y lineal, fácil de ecualizar",
+            "Muy pronunciado y con pegada rock/pop"
+          ],
+          [
+            "Resistencia al acople (feedback)",
+            "Alta si la tapa está cerrada, cuidado con monitores frontales",
+            "Muy alta gracias al patrón cardioide estrecho"
+          ],
+          [
+            "Necesidad de Phantom +48V",
+            "Sí, obligatorio en todas las mesas",
+            "No, funciona por inducción pasiva"
+          ],
+          [
+            "Comodidad para el percusionista",
+            "Máxima: permite inclinar el cajón sin golpear pies",
+            "Media: hay que vigilar el pie trasero al reclinarse"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Colocación exacta y trucos de ecualización en la mesa",
+      "paragraphs": [
+        "Si optas por un micrófono boundary, nunca lo apoyes directamente sobre la madera desnuda del fondo del cajón. Las vibraciones mecánicas de los pies y los golpes fuertes viajarán por la base hasta la cápsula generando un golpe sordo sub-sónico. Coloca debajo una alfombrilla de neopreno, un trozo de gomaespuma de 2 cm o una toalla fina doblada, orientando la cápsula hacia la tapa delantera a unos 12–15 cm de distancia.",
+        "Con un dinámico de bombo, el error más frecuente es meter la cabeza del micrófono completamente dentro del agujero trasero. Hacer eso dispara el efecto de proximidad y genera una bola de graves incontrolable alrededor de 100–140 Hz. Sitúalo justo en el plano del borde exterior del puerto, inclinado unos 30 grados hacia la esquina inferior de la tapa golpeadora para recoger algo de chasquido sin ahogar la salida de aire."
+      ],
+      "callout": {
+        "label": "Regla de oro de ecualización",
+        "text": "Tanto en boundary como en dinámico, aplica un filtro paso alto (HPF) entre 45 Hz y 55 Hz para limpiar golpes de tacón. Recorta entre 3 y 6 dB en la banda de 250 Hz a 400 Hz para quitar el sonido a caja de cartón, y busca la definición de los dedos entre 3.5 kHz y 5 kHz."
+      }
+    },
+    {
+      "heading": "Cuándo elegir cada opción según tu formato de directo",
+      "paragraphs": [
+        "Para dúos acústicos, flamenco tradicional, jazz íntimo o bandas donde el cajonero se mueve e inclina el instrumento con frecuencia, el micrófono boundary gana por goleada. Con un solo canal de mesa obtienes un sonido orgánico, tridimensional y fiel a las dinámicas suaves de las yemas de los dedos.",
+        "Por el contrario, en orquestas de verbena, pop-rock eléctrico o escenarios con monitores de cuña a gran volumen justo detrás del percusionista, el dinámico de bombo aporta seguridad absoluta frente al acople y una pegada densa que atraviesa guitarras distorsionadas. Si en ese contexto necesitas también la brillantez de los redobles flamencos, añade un condensador pequeño o un dinámico tipo SM57 apuntando a la esquina superior izquierda de la tapa frontal e invierte la fase de uno de los dos canales en la mesa."
+      ],
+      "bullets": [
+        "Un solo canal disponible y estilo acústico/flamenco: Shure Beta 91A o Sennheiser e 901 dentro del cajón.",
+        "Banda eléctrica con bajo y batería: Audix D6 o Shure Beta 52A atrás + SM57 delante.",
+        "Grabación en home studio: boundary dentro para el cuerpo + condensador de diafragma pequeño a 40 cm frente a la tapa."
+      ]
+    },
+    {
+      "heading": "Errores habituales al microfonear el cajón y cómo evitarlos",
+      "paragraphs": [
+        "El primer error habitual es dejar el cable XLR colgando libremente por el puerto trasero sin fijarlo. Cuando el percusionista inclina el cajón hacia atrás al tocar, el peso del propio instrumento pisa o pellizca el cable, produciendo chasquidos en la PA. Pasa el cable haciendo un pequeño bucle de alivio y sujétalo con cinta de carrocero o velcro al borde inferior del puerto.",
+        "El segundo fallo común ocurre al usar dos micrófonos (uno trasero dinámico y otro delantero) sin comprobar la polaridad. Como las ondas salen en sentidos opuestos por la tapa y por el agujero trasero, sumar ambos canales sin pulsar el botón de inversión de fase (Ø) en la mesa cancela los graves y deja el cajón hueco y sin cuerpo. Activa el inversor de fase en el canal frontal y quédate con la posición que entregue mayor pegada en 70 Hz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un micrófono boundary dentro del cajón si toco inclinado hacia atrás?",
+      "answer": "Sí, pero conviene colocar una base de goma antideslizante o fijar temporalmente una espuma fina con cinta de doble cara removible en el suelo interior del cajón. De ese modo el micrófono no resbala hacia el borde trasero cuando inclinas el instrumento."
+    },
+    {
+      "question": "¿Qué pasa si meto un micrófono dinámico de bombo dentro del cajón?",
+      "answer": "Aumentarás muchísimo la resonancia interna entre 120 y 250 Hz y el riesgo de acople en frecuencias medias-graves, además de complicar la salida del cable y la estabilidad sobre espuma. Los dinámicos de bombo rinden mejor en el exterior, justo en el borde del puerto trasero."
+    },
+    {
+      "question": "¿Necesita alimentación Phantom +48V un micrófono boundary como el Shure Beta 91A?",
+      "answer": "Sí. Los micrófonos boundary de referencia para cajón son condensadores electret y requieren +48V desde la mesa de mezclas o interfaz de audio para funcionar. Si tocas en mesas muy básicas sin Phantom, necesitarás un dinámico de bombo o un previo externo."
+    },
+    {
+      "question": "¿Es mejor un boundary solo o combinar dinámico trasero con micro frontal?",
+      "answer": "Si buscas rapidez de montaje, cero pies en el escenario y un sonido equilibrado con un solo canal, el boundary interior es la opción más práctica. Si tienes técnico propio, canales libres y necesitas aislar el grave extremo del ataque de los bordones en mezclas densas, el combo dinámico trasero más micro frontal ofrece mayor control."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

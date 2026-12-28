@@ -1,0 +1,233 @@
+{
+  "id": 73,
+  "slug": "shure-sm57-cajon-percusion",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Shure SM57 en Cajón, Bongós y Congas: Análisis Real",
+  "metaDescription": "Análisis técnico real de Shure SM57: maderas, sonido en graves y agudos, pros, contras y comparativa frente a Sennheiser e 604 en Amazon.",
+  "primaryKeyword": "shure sm57 opiniones analisis",
+  "secondaryKeywords": [
+    "shure sm57",
+    "shure sm57 precio amazon",
+    "sennheiser e 604",
+    "especificaciones tecnicas"
+  ],
+  "searchIntentSummary": "Análisis profundo de producto individual en Amazon: Shure SM57",
+  "amazonBrandsModels": [
+    "Shure SM57",
+    "Sennheiser e 604",
+    "Shure Beta 91A",
+    "Audix D6"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófono dinámico cardioide para percusión acústica",
+    "woodOrMaterial": "Cápsula dinámica Unidyne III en cuerpo metálico de acero/zinc",
+    "snareSystem": "Patrón polar cardioide sin necesidad de alimentación phantom (+48V)",
+    "dimensions": "Respuesta en frecuencia de 40 Hz a 15.000 Hz",
+    "tuningTip": "Para captar la tapa frontal de un cajón sin acoples, colócalo a 15–20 cm apuntando hacia la esquina superior donde tocas los agudos, y acompáñalo de un micro de graves detrás si buscas pegada de subgrave."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure SM57 sigue siendo la navaja suiza más fiable y económica para microfonear bongós, congas y la tapa frontal del cajón flamenco tanto en directo como en estudio casero. Su realce natural en medios-agudos hace que el chasquido de los bordones y el slap del cuero corten en la mezcla sin esfuerzo, aunque en solitario para la boca trasera del cajón se queda corto en subgraves frente a micros específicos como el Shure Beta 91A o el Audix D6.",
+  "comparisonTable": {
+    "caption": "Shure SM57 frente a sus principales rivales de microfonía para percusión en Amazon",
+    "headers": ["Modelo", "Tipo de cápsula", "Mejor aplicación", "Graves (<80 Hz)", "Montaje habitual"],
+    "rows": [
+      ["Shure SM57", "Dinámico cardioide", "Tapa frontal cajón, congas y bongós", "Moderados (corte natural en 40 Hz)", "Pie de micro estándar con pinza"],
+      ["Sennheiser e 604", "Dinámico cardioide compacto", "Congas, bongós y timbales en directo", "Equilibrados y rápidos", "Pinza directa al aro del tambor"],
+      ["Shure Beta 91A", "Condensador PZM de superficie", "Interior de cajón (todo en uno)", "Muy profundos y definidos", "Apoyado dentro del cajón sobre espuma"],
+      ["Audix D6", "Dinámico supercardioide", "Boca trasera del cajón (graves)", "Extremos con recorte en medios", "Pie corto a 5–10 cm de la boca trasera"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure SM57",
+      "badge": "Estándar de batalla #1",
+      "bestFor": "Percusionistas que buscan un micrófono todoterreno indestructible para tapas de cajón, congas y bongós",
+      "category": "Micrófono dinámico de instrumento",
+      "woodOrMaterial": "Cuerpo metálico fundido con rejilla giratoria y transformador interno",
+      "snareSystem": "Patrón cardioide de alto rechazo lateral (no requiere +48V)",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 40 Hz a 15 kHz con presencia marcada entre 3 y 6 kHz",
+        "Soporta altísimos niveles de presión sonora (SPL) sin distorsionar ante slaps fuertes",
+        "Patrón cardioide uniforme que reduce acoples en escenarios con monitores",
+        "No necesita alimentación phantom y funciona con cualquier mesa o interfaz"
+      ],
+      "pros": [
+        "Capta con enorme naturalidad el chasquido de la bordonera y el ataque de dedos en bongós y congas",
+        "Prácticamente irrompible ante caídas, golpes de baqueta o traslados constantes",
+        "Aislamiento lateral muy bueno en bares y escenarios pequeños"
+      ],
+      "cons": [
+        "Necesita pie de micrófono (ocupa más espacio visual que una pinza de aro)",
+        "Si se usa como único micro detrás del cajón, le falta peso en subgraves por debajo de 60 Hz"
+      ],
+      "analysis": "El Shure SM57 lleva décadas en los escenarios por una razón sencilla: nunca falla y suena predecible en cualquier equipo de sonido. En percusión manual, su curva de respuesta encaja como un guante en la parte aguda de los instrumentos: en la tapa frontal del cajón recoge las notas fantasma y el brillo del bordón sin volverse estridente; sobre un par de bongós capta con fidelidad tanto el martillo del macho como el abierto de la hembra; y entre dos congas ofrece un ataque seco en el slap sin saturar el previo. Su única limitación real aparece cuando intentas amplificar un cajón con un solo micrófono en salas grandes: si lo pones detrás te falta agudo, y si lo pones delante te falta subgrave. Combinado con un micro de bombo detrás —o usado sobre congas y bongós— es una compra segura de por vida.",
+      "queryES": "Shure SM57 microfono",
+      "queryUS": "Shure SM57 Instrument Microphone"
+    },
+    {
+      "name": "Sennheiser e 604",
+      "badge": "Mejor con pinza para congas",
+      "bestFor": "Percusionistas de directo que quieren enganchar el micro directo al aro sin usar pies",
+      "category": "Micrófono dinámico de pinza",
+      "woodOrMaterial": "Carcasa ligera de fibra de vidrio reforzada con pinza integrada",
+      "snareSystem": "Patrón cardioide optimizado para transitorios rápidos de percusión",
+      "priceRange": "125 € – 150 €",
+      "keySpecs": [
+        "Incluye pinza de montaje rápido para sujetarlo directamente al aro de congas o bongós",
+        "Respuesta de 40 Hz a 18 kHz con gran tolerancia a presión sonora (>160 dB)",
+        "Tamaño ultracompacto que no estorba al tocar con manos o baquetas",
+        "Ligero y resistente a golpes accidentales"
+      ],
+      "pros": [
+        "Ahorra pies de micro en escenarios estrechos",
+        "Transitorios rápidos y agudos ligeramente más abiertos que el SM57",
+        "Montaje en segundos antes de empezar el bolo"
+      ],
+      "cons": [
+        "No sirve para colocarlo en la parte frontal de un cajón sin adaptador externo",
+        "Algo más caro que el SM57"
+      ],
+      "analysis": "El Sennheiser e 604 es el rival más serio del SM57 cuando hablamos de congas, bongós y timbales en directo. Su gran baza es la comodidad: se engancha directamente al aro del tambor y te olvidas de tropezar con patas de trípode. En sonido, ofrece un agudo un poco más aireado y un grave ligeramente más redondo que el SM57, aunque en cajón pierde versatilidad frente al Shure porque no puedes orientarlo cómodamente frente a la tapa sin un soporte adicional.",
+      "queryES": "Sennheiser e 604 microfono",
+      "queryUS": "Sennheiser e 604 Dynamic Microphone"
+    },
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Referencia interior para cajón",
+      "bestFor": "Quienes quieren sonorizar el cajón con un solo micrófono oculto dentro de la caja",
+      "category": "Micrófono de superficie (condensador)",
+      "woodOrMaterial": "Chasis metálico plano de perfil bajo con interruptor de contorno de medios",
+      "snareSystem": "Condensador semicardioide (requiere alimentación phantom +48V)",
+      "priceRange": "285 € – 330 €",
+      "keySpecs": [
+        "Diseño plano de superficie para apoyar directamente en el suelo interior del cajón",
+        "Cápsula de condensador con respuesta de 20 Hz a 20 kHz",
+        "Interruptor selector de contorno para moldear graves y ataque",
+        "Cableado XLR estándar sin necesidad de pie de micro"
+      ],
+      "pros": [
+        "Captura graves profundos y chasquido frontal con un único micrófono",
+        "Cero pies de micro alrededor del cajonero y estética totalmente limpia",
+        "Sonido de estudio inmediato en mesas digitales"
+      ],
+      "cons": [
+        "Precio casi tres veces superior al de un SM57",
+        "No sirve para bongós o congas y exige phantom +48V"
+      ],
+      "analysis": "Si tu único instrumento es el cajón y quieres olvidarte de pies de micro, el Shure Beta 91A juega en otra liga. Al apoyarse dentro del cajón sobre una pequeña espuma, capta la presión interna del grave y el ataque cercano de la tapa al mismo tiempo. Frente al SM57, el Beta 91A gana por goleada en comodidad y subgrave en cajón, pero pierde toda versatilidad si también tocas congas, bongós o guitarras acústicas.",
+      "queryES": "Shure Beta 91A",
+      "queryUS": "Shure Beta 91A Boundary Condenser Microphone"
+    },
+    {
+      "name": "Audix D6",
+      "badge": "Complemento perfecto para graves",
+      "bestFor": "Combinar con un SM57 frontal para conseguir un sonido de cajón gigante en salas grandes",
+      "category": "Micrófono dinámico para graves",
+      "woodOrMaterial": "Cuerpo compacto de aluminio mecanizado",
+      "snareSystem": "Patrón cardioide con curva preecualizada para bombo y cajón trasero",
+      "priceRange": "195 € – 230 €",
+      "keySpecs": [
+        "Respuesta optimizada de 30 Hz a 15 kHz con realce marcado en subgraves",
+        "Diseño compacto que cabe en pies de micro bajos detrás del cajón",
+        "Alto rechazo a otros instrumentos del escenario",
+        "No necesita alimentación phantom"
+      ],
+      "pros": [
+        "Saca un grave demoledor en la boca trasera del cajón sin apenas tocar la ecualización",
+        "Forma pareja de lujo con un SM57 en la tapa delantera",
+        "Muy resistente y fácil de posicionar"
+      ],
+      "cons": [
+        "Poco útil para congas, bongós o la parte aguda del cajón por su recorte en medios",
+        "Precio elevado para un uso tan específico"
+      ],
+      "analysis": "El Audix D6 no compite directamente contra el SM57, sino que lo complementa. Mientras el SM57 se encarga de la articulación y el brillo en la tapa delantera del cajón, el Audix D6 colocado a unos centímetros de la boca trasera entrega un grave profundo y controlado que llena salas grandes o escenarios al aire libre.",
+      "queryES": "Audix D6 microfono",
+      "queryUS": "Audix D6 Dynamic Kick Drum Microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo colocar el Shure SM57 en un cajón flamenco o peruano",
+      "paragraphs": [
+        "La posición del micrófono cambia por completo el carácter del cajón. Si colocas el Shure SM57 apuntando directo al centro de la tapa frontal a menos de 10 cm, el efecto de proximidad inflará los graves pero puede resultar algo encajonado y molestar a tus manos al tocar. La posición más musical para un SM57 frontal es a unos 18–25 cm de la tapa, apuntando en un ángulo de 45 grados hacia la esquina superior derecha (o izquierda, según tu mano dominante).",
+        "Si necesitas tocar con un solo micrófono en un bar pequeño y buscas equilibrar grave y agudo sin usar dos canales de mesa, prueba a situar el SM57 de lado, a unos 15 cm de la esquina inferior trasera, mirando hacia el interior en ángulo diagonal. Ganarás cuerpo grave aprovechando la boca trasera sin perder por completo el clic de las manos."
+      ],
+      "callout": {
+        "label": "Regla de oro anti-acoples",
+        "text": "Si usas dos micrófonos (uno detrás y un SM57 delante del cajón), invierte la fase (botón Ø) en uno de los dos canales de la mesa. Muchas veces los dos micros se cancelan entre sí en graves y hacen que el cajón suene fino."
+      }
+    },
+    {
+      "heading": "Rendimiento real en congas, bongós y percusión menor",
+      "paragraphs": [
+        "Donde el Shure SM57 brilla sin competencia en su rango de precio es sobre congas y bongós. Para un set de dos congas, basta un único SM57 colocado entre ambos tambores, a unos 15–20 cm por encima de los aros y apuntando ligeramente hacia el punto de unión. Su patrón cardioide recoge con equilibrio el tono abierto, el bajo y la pegada seca del slap sin saturar incluso cuando tocas con energía.",
+        "En bongós, conviene situar el SM57 unos 20 cm por encima del puente central, ligeramente inclinado hacia el macho si tocas salsa o bachata para que el patrón de martillo tenga presencia. También responde de maravilla frente a maracas, güiros, cencerros y claves gracias a su tolerancia extrema a picos de volumen rápidos."
+      ]
+    },
+    {
+      "heading": "Ajustes rápidos de ecualización en mesa para el SM57",
+      "paragraphs": [
+        "Aunque el SM57 suena usable en plano, unos pequeños retoques en el ecualizador de la mesa limpian al instante las frecuencias que suelen ensuciar la percusión en directo."
+      ],
+      "bullets": [
+        "Filtro paso alto (HPF): Actívalo en 70–80 Hz si usas el SM57 solo para la tapa frontal o para bongós; evitarás vibraciones del suelo y zumbidos innecesarios.",
+        "Recorte en medios-graves (250–350 Hz): Atenúa entre 2 y 4 dB si notas el cajón «acartonado» o con sensación de caja de zapatos.",
+        "Realce suave de ataque (4–5 kHz): Sube 2 dB solo si tocas con escobillas o en una banda con guitarras eléctricas densas.",
+        "Graves (80–100 Hz): Si es tu único micro en el cajón y está detrás, añade +3 dB en campana ancha para ganar redondez."
+      ]
+    },
+    {
+      "heading": "Cuidado con las falsificaciones de SM57 en marketplaces",
+      "paragraphs": [
+        "Por su popularidad mundial, el Shure SM57 es uno de los micrófonos más copiados del mercado de segunda mano. Las réplicas suelen pesar mucho menos (un SM57 original pesa unos 284 gramos gracias a su transformador interno), tienen rejillas con holgura o presentan graves inexistentes y zumbidos eléctricos.",
+        "Compra siempre en distribuidores autorizados o en tiendas oficiales dentro de Amazon, evitando ofertas sospechosamente por debajo de los 80 euros sin garantía oficial de Shure."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Shure SM57 y cuándo elegir otro micro",
+    "paragraphs": [
+      "El Shure SM57 es la compra más inteligente si tocas varios instrumentos de percusión (cajón, bongós, congas, djembe o percusión menor) y quieres un micrófono todoterreno que funcione en cualquier mesa de mezclas sin depender de alimentación phantom ni configuraciones delicadas. También es la mejor primera inversión para empezar a grabar tus maquetas de percusión en casa con una interfaz USB básica.",
+      "En cambio, si tu objetivo exclusivo es amplificar un cajón flamenco en formato dúo o banda completa con un solo micrófono y sin pies por medio, te compensa ahorrar para un micrófono de superficie interno como el Shure Beta 91A, o bien combinar un SM57 frontal con un micrófono específico de bombo en la boca trasera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shure SM57 necesita alimentación phantom +48V para funcionar?",
+      "answer": "No. Al ser un micrófono dinámico de bobina móvil, funciona conectado directamente a cualquier previo de micrófono o mesa de mezclas sin activar el +48V."
+    },
+    {
+      "question": "¿Sirve un solo SM57 para sonorizar un cajón completo?",
+      "answer": "Para ensayos, bares pequeños o grabaciones acústicas suaves cumple bien colocado en ángulo diagonal trasero-lateral. Para conciertos con banda completa o música moderna necesitarás acompañarlo de un micro de graves detrás."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Shure SM57 y el SM58 para percusión?",
+      "answer": "Ambos comparten casi la misma cápsula, pero el SM57 tiene una rejilla plana que permite acercarlo más a la fuente sonora y capta un poco más de agudo y detalle en instrumentos de percusión que el SM58 pensado para voz."
+    },
+    {
+      "question": "¿Incluye pinza y funda el Shure SM57 de Amazon?",
+      "answer": "El paquete estándar oficial incluye la pinza de soporte para pie de micro (A25D), una funda blanda con cremallera y una cinta de velcro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

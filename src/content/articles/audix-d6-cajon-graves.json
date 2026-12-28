@@ -1,0 +1,259 @@
+{
+  "id": 121,
+  "slug": "audix-d6-cajon-graves",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Audix D6 en Cajón: Análisis de Subgraves en Directo",
+  "metaDescription": "Análisis técnico real de Audix D6: maderas, sonido en graves y agudos, pros, contras y comparativa frente a AKG D112 MkII en Amazon.",
+  "primaryKeyword": "audix d6 opiniones analisis",
+  "secondaryKeywords": [
+    "audix d6",
+    "audix d6 precio amazon",
+    "akg d112 mkii",
+    "especificaciones tecnicas"
+  ],
+  "searchIntentSummary": "Análisis profundo de producto individual en Amazon: Audix D6",
+  "amazonBrandsModels": [
+    "Audix D6",
+    "AKG D112 MkII",
+    "Shure Beta 91A",
+    "Sennheiser e 602-II"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófono dinámico cardioide de diafragma grande para subgraves",
+    "woodOrMaterial": "Cuerpo mecanizado en aluminio aeroespacial con rejilla de acero",
+    "snareSystem": "Cápsula dinámica VLM (Very Low Mass) con respuesta moldeada",
+    "dimensions": "117 mm de longitud x 54 mm de diámetro | 254 gramos",
+    "tuningTip": "Colócalo a 5-10 cm del borde del agujero trasero apuntando en ángulo de 30° para evitar exceso de soplido de aire"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Audix D6 es uno de los micrófonos dinámicos más eficaces para captar los subgraves del cajón en directo sin apenas ecualización previa. Su curva pre-moldeada realza los graves profundos alrededor de 60 Hz y limpia los medios embarrados, entregando una pegada seca y moderna con un rechazo excelente frente a acoples en escenarios con monitores.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Audix D6 frente a sus rivales directos para graves de cajón",
+    "headers": [
+      "Modelo",
+      "Tipo y patrón",
+      "Rango de frecuencia",
+      "Carácter sonoro en cajón",
+      "Peso / Formato"
+    ],
+    "rows": [
+      [
+        "Audix D6",
+        "Dinámico VLM cardioide",
+        "30 Hz - 15 kHz",
+        "Subgrave profundo (60 Hz), medios limpios y ataque moderno",
+        "254 g / Cuerpo compacto de aluminio"
+      ],
+      [
+        "AKG D112 MkII",
+        "Dinámico diafragma grande cardioide",
+        "20 Hz - 17 kHz",
+        "Grave redondo más clásico (100 Hz) con leve realce en 4 kHz",
+        "300 g / Formato clásico con pinza integrada"
+      ],
+      [
+        "Shure Beta 91A",
+        "Condensador semicardioide (Boundary)",
+        "20 Hz - 20 kHz",
+        "Máxima definición de grave y bordón desde el interior sin pie",
+        "470 g / Placa plana para suelo o interior"
+      ],
+      [
+        "Sennheiser e 602-II",
+        "Dinámico cardioide ligero",
+        "20 Hz - 16 kHz",
+        "Subgrave muy denso y cálido; respuesta rápida en transitorios",
+        "318 g / Cuerpo ligero con rótula integrada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audix D6",
+      "badge": "Análisis Principal · Rey del Subgrave",
+      "bestFor": "Sonorizar el puerto trasero del cajón en directos pop, rock, fusión y bandas con PA potente",
+      "woodOrMaterial": "Chasis torneado en aluminio sólido anodizado en negro",
+      "snareSystem": "Cápsula dinámica VLM Tipo B de baja masa sin necesidad de alimentación phantom",
+      "priceRange": "185 € - 220 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 30 Hz a 15 kHz con ecualización interna pre-ajustada",
+        "Soporta presiones sonoras superiores a 144 dB SPL sin distorsionar",
+        "Patrón polar cardioide con excelente aislamiento fuera de eje",
+        "Incluye pinza de nylon DCLIP resistente y funda acolchada"
+      ],
+      "pros": [
+        "Suena prácticamente listo para mezclar nada más subir el fader en la mesa",
+        "Tamaño muy compacto que facilita colocarlo en pies cortos detrás del cajón",
+        "Gran resistencia a la realimentación incluso con monitores de cuña cerca"
+      ],
+      "cons": [
+        "Su curva en V no es neutra; si buscas un sonido acústico muy natural, resulta coloreado",
+        "Si se coloca demasiado dentro del agujero puede captar demasiada bola de subgrave"
+      ],
+      "analysis": "Al conectar un Audix D6 frente a la boca trasera de un cajón flamenco o peruano, lo primero que llama la atención es la limpieza de la zona media-baja. Mientras muchos micrófonos planos acumulan una resonancia molesta entre 200 y 400 Hz que suena a caja de cartón, la cápsula VLM del D6 atenúa de fábrica ese rango y empuja con autoridad los 55-65 Hz. El resultado es un grave que se siente en el pecho como un bombo de batería acústica, manteniendo un ligero chasquido en torno a los 4-5 kHz que ayuda a definir el golpe de la palma. Su cuerpo corto de aluminio permite situarlo en un pie de sobremesa o jirafa baja sin que estorbe al percusionista al inclinarse hacia atrás.",
+      "queryES": "Audix D6 microfono",
+      "queryUS": "Audix D6 kick drum microphone"
+    },
+    {
+      "name": "AKG D112 MkII",
+      "badge": "Alternativa Clásica",
+      "bestFor": "Técnicos y percusionistas que prefieren un grave más redondo en 100 Hz y menos subgrave extremo",
+      "woodOrMaterial": "Carcasa metálica robusta con suspensión elástica integrada",
+      "snareSystem": "Cápsula dinámica de diafragma grande con soporte giratorio integrado",
+      "priceRange": "140 € - 175 €",
+      "keySpecs": [
+        "Respuesta de 20 Hz a 17 kHz con realce suave en bajos y presencia",
+        "SPL máximo de 160 dB sin saturación de cápsula",
+        "Montaje integrado con rosca estándar sin depender de pinzas externas",
+        "Impedancia nominal de 210 ohmios"
+      ],
+      "pros": [
+        "Grave más centrado en medios-bajos que funciona bien en equipos PA pequeños",
+        "Pinza integrada muy sólida que no se afloja con las vibraciones",
+        "Precio habitualmente inferior al del Audix D6"
+      ],
+      "cons": [
+        "Requiere algo más de recorte en 250-350 Hz en cajones muy resonantes",
+        "Diseño más voluminoso que ocupa mayor espacio detrás del instrumento"
+      ],
+      "analysis": "El AKG D112 MkII es un viejo conocido en escenarios de todo el mundo y sigue siendo una opción muy sólida para cajón cuando no buscas un subgrave tan agresivo. A diferencia del Audix D6, su empuje principal se sitúa ligeramente más arriba, cerca de los 90-110 Hz, lo que permite que el cajón se escuche con claridad incluso en sistemas de sonido sin subwoofers dedicados. En salas pequeñas o bares acústicos, esa característica evita que los graves se descontrolen en las esquinas, aunque en comparación directa con el D6 ofrece un timbre menos moderno y algo más leñoso en la zona media.",
+      "queryES": "AKG D112 MkII microfono",
+      "queryUS": "AKG D112 MkII microphone"
+    },
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Opción Interna Pro",
+      "bestFor": "Percusionistas que no quieren pies de micro detrás del cajón y buscan captar grave y bordón juntos",
+      "woodOrMaterial": "Cuerpo pesado de fundición metálica con rejilla de acero perforado",
+      "snareSystem": "Condensador electret semicardioide (requiere phantom +48V) con interruptor de contorno",
+      "priceRange": "250 € - 295 €",
+      "keySpecs": [
+        "Patrón polar semicardioide (hemisférico) diseñado para apoyarse en superficies",
+        "Conmutador de contorno plano o corte de medios-bajos en 400 Hz",
+        "Preamplificador integrado sin adaptadores externos en línea",
+        "Respuesta de 20 Hz a 20 kHz con gran velocidad de transitorios"
+      ],
+      "pros": [
+        "Se coloca dentro del cajón sobre una toalla o espuma: cero pies de micro visibles",
+        "Capta tanto el cuerpo grave como el chasquido interno de las cuerdas con un solo cable",
+        "Inmune a golpes accidentales con el talón o el respaldo"
+      ],
+      "cons": [
+        "Necesita alimentación phantom de 48V obligatoria en la mesa o interfaz",
+        "Precio notablemente más alto que los dinámicos traseros"
+      ],
+      "analysis": "El Shure Beta 91A cambia por completo la lógica de microfonía porque trabaja desde el interior del cajón. Al apoyarlo sobre una base de gomaespuma dentro de la caja, recoge la presión interna de los graves y, al mismo tiempo, el brillo directo del bordón o las cuerdas por la parte trasera de la tapa. Su selector de contorno integrado recorta precisamente la banda de 400 Hz donde suele acumularse el sonido a caja cerrada. Frente al Audix D6, ofrece mayor detalle en los agudos con un solo micrófono, aunque el D6 conserva un impacto subgrave más contundente y no depende de phantom.",
+      "queryES": "Shure Beta 91A microfono",
+      "queryUS": "Shure Beta 91A boundary microphone"
+    },
+    {
+      "name": "Sennheiser e 602-II",
+      "badge": "Rival Directo en Subgraves",
+      "bestFor": "Quienes buscan una extensión subgrave similar al D6 con un tacto ligeramente más cálido y suave",
+      "woodOrMaterial": "Carcasa ligera de aluminio anodizado con soporte articulado integrado",
+      "snareSystem": "Bobina móvil dinámica con suspensión interna y patrón cardioide",
+      "priceRange": "155 € - 185 €",
+      "keySpecs": [
+        "Respuesta extendida de 20 Hz a 16 kHz",
+        "Bobina compensadora de zumbidos electromagnéticos",
+        "Soporte integrado con ajuste de inclinación sin pinza extra",
+        "Alta tolerancia a niveles extremos de presión sonora"
+      ],
+      "pros": [
+        "Subgrave muy lleno y musical sin sonar excesivamente comprimido",
+        "Rótula integrada muy cómoda para apuntar al borde del agujero",
+        "Excelente relación calidad-precio frente a otros micros de gama alta"
+      ],
+      "cons": [
+        "Menor realce en el clic de ataque (4-5 kHz) que el Audix D6",
+        "Su cuerpo algo más largo requiere prever unos centímetros extra tras el cajón"
+      ],
+      "analysis": "El Sennheiser e 602-II compite cara a cara con el Audix D6 en el terreno de los graves profundos. Su respuesta ofrece una calidez ligeramente más redonda en la parte baja, sin un recorte de medios tan pronunciado como el del modelo estadounidense. En cajones flamencos de abedul con mucha pegada natural en la tapa, el e 602-II resulta muy agradecido porque no añade un exceso de filo agudo cuando se combina con un micrófono frontal de condensador. Sin embargo, si tocas con un solo micrófono trasero en un bolo rápido, el D6 entrega una presencia más inmediata.",
+      "queryES": "Sennheiser e 602-II microfono",
+      "queryUS": "Sennheiser e 602-II microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo responde la cápsula VLM del Audix D6 en el cajón",
+      "paragraphs": [
+        "El secreto del rendimiento del Audix D6 en percusión reside en su tecnología VLM (Very Low Mass), que utiliza un diafragma extremadamente ligero capaz de reaccionar con rapidez a los transitorios secos de un golpe de palma. A diferencia de los micrófonos dinámicos convencionales diseñados para voz o guitarra, el D6 incorpora un filtrado acústico interno que refuerza de manera natural la zona de subgraves entre 50 y 80 Hz y realiza un recorte profundo en la banda de 250 a 500 Hz.",
+        "En un cajón acústico, esa curva coincide exactamente con lo que el oído humano busca en una mezcla moderna. La mayoría de las cajas de madera generan una resonancia nasal en torno a los 300 Hz que ensucia la voz del cantante o la guitarra acústica. Con el D6, esa frecuencia queda controlada antes incluso de tocar los potenciómetros de la mesa, dejando espacio para que el grave respire con limpieza."
+      ],
+      "callout": {
+        "label": "Consejo de técnico de directo",
+        "text": "Si usas el Audix D6 detrás del cajón y notas que el sonido resulta demasiado ahuecado, no subas los agudos en la mesa: aleja el micrófono 4 centímetros del agujero y apúntalo ligeramente hacia el lateral de la boca trasera."
+      }
+    },
+    {
+      "heading": "Colocación exacta detrás del puerto bass-reflex",
+      "paragraphs": [
+        "Colocar un micrófono de graves directamente en el centro del agujero trasero del cajón es el error más frecuente en directo. En ese punto exacto, el desplazamiento de aire que sale de la caja golpea la cápsula con ráfagas de baja frecuencia que generan turbulencias y un exceso de subgrave incontrolable en los subwoofers de la sala.",
+        "La posición óptima para el Audix D6 consiste en situar la rejilla a una distancia de entre 5 y 10 centímetros del plano trasero del cajón, alineada con el borde inferior o lateral del orificio y apuntando hacia el interior con un ángulo aproximado de 30 grados. De esta forma captas la presión del puerto bass-reflex sin sufrir el golpe directo de la columna de aire, logrando una nota grave firme y definida."
+      ],
+      "bullets": [
+        "A 3-5 cm dentro del borde: máximo subgrave y sensación de bombo electrónico; ideal para pop, rock y fusión.",
+        "A 8-12 cm fuera de la boca y en ángulo: grave más natural y menos bola de aire; ideal para flamenco y acústicos.",
+        "Combinación con micro frontal: añade un condensador de diafragma pequeño (como Shure SM81 o Rode M5) a 25 cm de la tapa superior para el bordón, e invierte la fase en uno de los dos canales si notas pérdida de cuerpo."
+      ]
+    },
+    {
+      "heading": "Comportamiento en directo, rechazo de acoples y mezcla",
+      "paragraphs": [
+        "Uno de los grandes argumentos a favor del Audix D6 frente a micrófonos de condensador o de superficie es su inmunidad a la realimentación acústica. Al ser un transductor dinámico con patrón cardioide bien definido, rechaza de forma muy eficaz el sonido procedente de los monitores de suelo colocados delante del percusionista o del amplificador de bajo situado al lado.",
+        "En pruebas de sonido rápidas donde el tiempo apremia, el D6 permite aplicar un filtro paso alto (HPF) suave en 35-40 Hz para proteger los altavoces de ruidos sub-sónicos provocados por los pies sobre la tarima, y apenas exige retoques adicionales. Si necesitas que el golpe del cajón corte más en una banda ruidosa, basta con dar un pequeño toque de ganancia entre 3 y 4 kHz o usar un compresor suave con ataque lento (25-35 ms) para dejar pasar el impacto inicial."
+      ]
+    },
+    {
+      "heading": "Audix D6 vs AKG D112 MkII vs Shure Beta 91A: cuál conviene más",
+      "paragraphs": [
+        "Elegir entre el Audix D6 y sus principales competidores depende tanto del estilo musical como de la logística del escenario. Si tocas en bandas de pop-rock, música urbana acústica o formatos donde el cajón sustituye literalmente a una batería, el D6 ofrece el sonido más cercano a un bombo producido sin necesidad de procesadores externos.",
+        "Por el contrario, si tocas flamenco tradicional o música de raíz con equipos de sonido modestos sin subwoofers, el AKG D112 MkII puede integrarse mejor gracias a su empuje en los 100 Hz. Y si actúas en escenarios muy reducidos donde colocar un pie de micro detrás del taburete es imposible, el Shure Beta 91A dentro de la caja te ahorrará tropiezos y cableado visible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar el Audix D6 para tu cajón",
+    "paragraphs": [
+      "Antes de decidirte por el Audix D6, ten en cuenta tres factores prácticos. Primero, evalúa si vas a usarlo como micrófono único o en pareja con un condensador frontal: aunque el D6 capta algo de chasquido gracias a su pico en 4,5 kHz, su ubicación trasera prioriza los graves; en estilos donde los matices de los dedos y las escobillas son protagonistas, agradecerás acompañarlo de un micro delante de la tapa.",
+      "Segundo, asegúrate de contar con un pie de micrófono corto y pesado (de base redonda de hierro fundido o trípode bajo con jirafa corta) para que el D6 quede firme a la altura del agujero sin vibrar con la tarima. Por último, recuerda que es un micrófono dinámico pasivo: no necesita alimentación phantom de 48V, lo que lo hace compatible con cualquier mesa analógica básica, amplificador acústico o interfaz portátil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar solo el Audix D6 para sonorizar un cajón en directo?",
+      "answer": "Sí, especialmente en locales pequeños o bandas de pop-rock donde lo prioritario es que el grave empuje como un bombo. Si lo colocas ligeramente inclinado hacia la zona interior de la tapa, recogerá suficiente ataque de agudos, aunque para flamenco rico en matices es recomendable sumar un segundo micro frontal."
+    },
+    {
+      "question": "¿El Audix D6 necesita alimentación phantom de 48V?",
+      "answer": "No. El Audix D6 es un micrófono dinámico de bobina móvil y no requiere alimentación phantom. Si la mesa de mezclas tiene el phantom +48V activado globalmente para otros canales de condensador, no dañará al D6 siempre que uses cables XLR balanceados en buen estado."
+    },
+    {
+      "question": "¿Cuál es la diferencia principal entre el Audix D6 y el Shure Beta 52A?",
+      "answer": "El Audix D6 tiene un recorte más marcado en los medios-bajos y un subgrave más profundo y moderno en torno a 60 Hz, mientras que el Shure Beta 52A ofrece algo más de peso en los 80-100 Hz y un timbre ligeramente más grueso y clásico."
+    },
+    {
+      "question": "¿Sirve el Audix D6 para grabar cajón en estudio?",
+      "answer": "Sí, funciona muy bien en estudio como micrófono de refuerzo en el agujero trasero combinado con un condensador de diafragma pequeño o grande en el frontal. Solo debes alinear la fase entre ambos canales en tu DAW para sumar graves sin cancelaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

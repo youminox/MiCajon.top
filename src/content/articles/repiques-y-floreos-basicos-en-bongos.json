@@ -1,0 +1,189 @@
+{
+  "id": 130,
+  "slug": "repiques-y-floreos-basicos-en-bongos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bongos-percusion-latina",
+  "title": "Repiques, Floreos y Cierres Básicos en Bongós para Salsa",
+  "metaDescription": "Guía práctica sobre repiques basicos de bongo salsa: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de equipo.",
+  "primaryKeyword": "repiques basicos de bongo salsa",
+  "secondaryKeywords": [
+    "repiques basicos de",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre repiques basicos de bongo salsa",
+  "amazonBrandsModels": [
+    "LP Generation II LP201AX-2"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Bongós latinos (Macho 7-1/4\" y Hembra 8-5/8\")",
+    "woodOrMaterial": "Cascos de roble del Siam o fresno con parches de cuero natural de vaca/búfalo",
+    "snareSystem": "Afinación tradicional de 4 tensores por casco (cuarta o quinta justa entre macho y hembra)",
+    "dimensions": "Macho agudo para floreos rápidos; Hembra grave para acentos de cierre",
+    "tuningTip": "Para que los repiques de salsa corten la sección de metales, afina el macho bien agudo y seco; la hembra debe dar un grave redondo en el tiempo 4."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los repiques y floreos en bongós para salsa son frases rítmicas breves que rompen la monotonía del martillo sin perder el pulso de la clave. Se construyen combinando golpes sencillos alternos (D-I-D-I), dobles rápidos y acentos secos en la hembra sobre los tiempos 3, 4 y 1. La regla de oro es salir siempre del compás justo a tiempo para que el cencerro o el siguiente ciclo de martillo entre limpio.",
+  "products": [
+    {
+      "name": "LP Generation II LP201AX-2",
+      "badge": "Estándar profesional para salsa",
+      "bestFor": "Bongoseros de salsa, son y timba que necesitan proyección aguda para floreos limpios",
+      "category": "Bongós profesionales de madera",
+      "woodOrMaterial": "Roble del Siam seleccionado con parches de cuero natural",
+      "snareSystem": "Aros Comfort Curve II con placas de refuerzo y tensores de 5/16\"",
+      "priceRange": "320 € – 380 €",
+      "keySpecs": [
+        "Medidas profesionales de 7-1/4\" (macho) y 8-5/8\" (hembra)",
+        "Aros Comfort Curve II que protegen los nudillos en repiques rápidos",
+        "Parches de cuero natural curtido con respuesta seca y ataque inmediato",
+        "Base de acero fundido en la hembra para máxima resonancia"
+      ],
+      "pros": [
+        "El macho de 7-1/4\" ofrece una definición cristalina en floreos a alta velocidad",
+        "Los aros rebajados permiten tocar rimshots y golpes de dedo sin castigar las manos",
+        "Aguantan afinaciones muy tensas sin deformar los cascos ni perder estabilidad"
+      ],
+      "cons": [
+        "Peso superior a modelos de estudio (alrededor de 5,5 kg)",
+        "Precio elevado si solo estás dando tus primeros pasos con el martillo"
+      ],
+      "analysis": "El LP Generation II LP201AX-2 es el referente indiscutible en escenarios de salsa y son cubano. Cuando pasas del martillo básico a ejecutar repiques y floreos con dinámica, necesitas un macho que responda al mínimo roce de los dedos y una hembra que proyecte un grave sólido sin emborronar la mezcla. Gracias a sus parches de cuero natural y a los aros Comfort Curve II, este par permite articular frases rápidas de tresillos y dobles golpes con total claridad y sin fatiga en la base de los dedos.",
+      "queryES": "LP Generation II LP201AX-2 bongos",
+      "queryUS": "LP Generation II LP201AX-2 bongos"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcion-del-repique-y-clave",
+      "heading": "El papel del repique en la salsa: cuándo improvisar y cuándo callar",
+      "level": 2,
+      "paragraphs": [
+        "En una orquesta de salsa, el bongosero pasa la mayor parte de la estrofa sosteniendo el patrón del martillo sobre los dos tambores y pasa al cencerro cuando arranca el montuno. Sin embargo, entre la entrada de la voz, los cortes de los metales y las transiciones de sección, el martillo pide aire. Ahí es donde entran los floreos y repiques.",
+        "Un error muy frecuente al empezar es llenar cada compás con golpes rápidos en el macho. En la música afrocubana, el floreo funciona como una respuesta conversacional: comenta lo que acaba de cantar el sonero o prepara un cambio de intensidad. Si tapas la voz o cruzas la clave (2-3 o 3-2), el repique resta fuerza al conjunto en lugar de impulsarlo."
+      ],
+      "bullets": [
+        "Respeta siempre la dirección de la clave antes de lanzar un cierre.",
+        "Reserva los floreos más densos para los huecos de la melodía o los finales de frase de cuatro u ocho compases.",
+        "Mantén la mano izquierda trabajando cerca del parche para no perder la referencia del pulso."
+      ]
+    },
+    {
+      "id": "tres-floreos-esenciales-martillo",
+      "heading": "Tres floreos esenciales sobre el patrón de martillo",
+      "level": 2,
+      "paragraphs": [
+        "Para dominar los repiques básicos sin perder el compás, conviene trabajar frases cortas de dos o cuatro tiempos que sustituyan únicamente la segunda mitad del martillo. Así conservas el anclaje del tiempo 1 y del tiempo 4 en la hembra.",
+        "El primer recurso es el floreo de semicorcheas alternas en el macho (D-I-D-I) arrancando en el tiempo 3 y rematando con un golpe abierto en la hembra sobre el tiempo 4 y medio (el contratiempo). El segundo recurso utiliza un tresillo rápido de dedos (índice-anular-pulgar o D-I-D) en el macho para dar sensación de galope antes de volver al golpe seco del tiempo 1. El tercer floreo combina un doble golpe abierto en el macho seguido de un apagado firme con la palma izquierda."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Consejo de percusionista",
+        "text": "Practica cada repique cantando el martillo en voz alta ('un-dos-tres-cuatro, pan-con-queso') y sustituyendo solo los tiempos 3 y 4. Si al volver al tiempo 1 tu mano derecha no cae limpia en el macho, baja el metrónomo 15 BPM."
+      }
+    },
+    {
+      "id": "tabla-patrones-repiques-salsa",
+      "heading": "Tabla de referencia: repiques, digitación y ubicación en el compás",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume cuatro frases fundamentales para salsa en compás de 4/4. En la notación, 'M' indica golpe abierto en el macho, 'H' golpe abierto en la hembra, 't' toque fantasma suave y 'S' slap o galleta seca en el macho."
+      ],
+      "table": {
+        "caption": "Patrones de repiques y cierres básicos en bongós (D = mano derecha, I = mano izquierda)",
+        "headers": [
+          "Nombre del recurso",
+          "Ubicación en 4/4",
+          "Digitación y tambores",
+          "Uso musical recomendado"
+        ],
+        "rows": [
+          [
+            "Floreo en semicorcheas",
+            "Tiempos 3 y 4",
+            "D(M) - I(M) - D(M) - I(M) - D(H)",
+            "Relleno ligero al final de una frase vocal"
+          ],
+          [
+            "Cierre clásico de salsa",
+            "Tiempos 3, 4 y 1",
+            "D(S) - I(t) - D(M) - I(M) - D(H) - I(H)",
+            "Transición de estrofa hacia el coro o mambo"
+          ],
+          [
+            "Tresillo de llamada",
+            "Tiempo 4 y contratiempo",
+            "D(M) - I(M) - D(M) -> D(H) en el 1",
+            "Dar impulso antes de que entre la campana"
+          ],
+          [
+            "Diálogo macho-hembra",
+            "Tiempos 2 y 3",
+            "D(M) - D(M) - I(H) - D(H)",
+            "Acompañamiento activo tras cortes de trompeta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-manos-para-cierres-limpios",
+      "heading": "Técnica de manos: cómo lograr velocidad sin tensión",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes intentan acelerar los repiques golpeando con todo el antebrazo desde muy arriba. Eso genera fatiga en segundos y produce un sonido duro, aplastado contra el aro. La velocidad real en los bongós nace de la rotación de la muñeca y del rebote natural de las yemas sobre el cuero.",
+        "Cuando ejecutes un cierre que termina en la hembra, deja que la mano derecha rebote hacia arriba inmediatamente después del impacto para que el parche vibre libremente. Ese golpe abierto final es el que da cuerpo al cierre y avisa al resto de la banda de que el compás ha terminado."
+      ],
+      "bullets": [
+        "Golpea el macho cerca del borde (a unos 2 o 3 cm del aro) para obtener armónicos agudos y buena definición.",
+        "En la hembra, desplaza la mano ligeramente hacia el centro cuando busques un cierre grave y profundo.",
+        "Mantén los hombros sueltos y las muñecas alineadas; la fuerza debe ser mínima y la articulación precisa."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-repicar",
+      "heading": "Errores habituales al meter floreos en un tema de salsa",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es acelerar el tempo durante el repique. Cuando aparece la emoción de meter una frase rápida, las manos tienden a correr y dejan el tiempo 1 adelantado respecto al bajo y las congas. Grabar tus sesiones con el móvil sobre una pista de salsa con clave marcada te permitirá detectar al instante si tus cierres empujan demasiado.",
+        "Otro error habitual es olvidar los matices de volumen. Un floreo en salsa suena mucho más musical cuando empieza suave con toques fantasmas (ghost notes) y crece progresivamente hasta rematar con un acento claro en la hembra o un slap definido en el macho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un floreo y un cierre en los bongós?",
+      "answer": "El floreo es un adorno rítmico breve que rellena un hueco dentro del compás sin interrumpir la sensación del martillo. El cierre, en cambio, es una frase más contundente y acentuada que marca el final de una sección musical, como el paso de la estrofa al montuno o un corte general de la orquesta."
+    },
+    {
+      "question": "¿A qué velocidad debo practicar los repiques básicos de salsa?",
+      "answer": "Empieza siempre lento, entre 75 y 90 BPM, asegurándote de que cada golpe suena uniforme y relajado. Cuando puedas encadenar ocho compases de martillo seguidos de un repique sin dudar ni tensar las muñecas, sube el metrónomo de 5 en 5 BPM hasta alcanzar tempos reales de salsa (170–200 BPM en negra)."
+    },
+    {
+      "question": "¿Se pueden tocar estos repiques con parches sintéticos o es mejor cuero natural?",
+      "answer": "Se pueden tocar perfectamente en ambos. El cuero natural ofrece un timbre más cálido y orgánico en la hembra, muy buscado en salsa clásica, mientras que los parches sintéticos tipo Evans Tri-Center o Remo Fiberskyn resisten mejor la humedad en exteriores y mantienen una afinación estable para estudiar."
+    },
+    {
+      "question": "¿Cómo evito que me duelan los dedos al hacer redobles rápidos en el macho?",
+      "answer": "Revisa dos cosas: primero, no golpees directamente sobre el canto metálico del aro, sino con la parte plana de las yemas dentro del parche; segundo, utiliza la rotación de la muñeca en lugar de hacer fuerza rígida con los dedos. Si tus bongós tienen aros tradicionales altos, colocar cinta deportiva en los nudillos durante sesiones largas también ayuda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bongos-calidad-precio",
+    "mejores-bongos-profesionales-madera",
+    "lp-aspire-bongos-lpa601",
+    "lp-generation-ii-bongos-lp201ax",
+    "mejores-cajones-electroacusticos-amplificados"
+  ]
+}

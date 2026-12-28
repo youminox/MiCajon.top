@@ -1,0 +1,288 @@
+{
+  "id": 201,
+  "slug": "microfonos-boundary-superficie-cajon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Mejores Micrófonos Boundary de Superficie para Cajón",
+  "metaDescription": "Comparamos los mejores microfonos boundary de superficie para cajon disponibles en Amazon: Shure Beta 91A, Sennheiser e 901 y criterios técnicos para.",
+  "primaryKeyword": "microfonos boundary de superficie para cajon",
+  "secondaryKeywords": [
+    "shure beta 91a",
+    "sennheiser e 901",
+    "guia de compra amazon",
+    "percusion"
+  ],
+  "searchIntentSummary": "Selección comercial de subcategoría específica: microfonos boundary de superficie para cajon",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Sennheiser e 901",
+    "Behringer BA 19A",
+    "Audix ADX60"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófono boundary (PZM) de condensador semicardioide",
+    "woodOrMaterial": "Chasis metálico fundido de perfil bajo con base antideslizante",
+    "snareSystem": "Requiere alimentación Phantom +48V (preamp integrado o externo)",
+    "dimensions": "Perfil plano de 2 a 3 cm de altura; entra por boca trasera estándar",
+    "tuningTip": "Apoya el micrófono sobre una espuma fina dentro del cajón evitando que toque los bordones."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor micrófono boundary de superficie para cajón es el Shure Beta 91A por su respuesta balanceada entre subgrave y ataque de bordonera, seguido muy de cerca por el Sennheiser e 901 para escenarios con alto volumen donde importa el aislamiento. Si buscas la opción más económica para ensayos o bares, el Behringer BA 19A ofrece un rendimiento sorprendente por una fracción del precio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de micrófonos boundary de superficie para cajón",
+    "headers": [
+      "Modelo",
+      "Patrón polar",
+      "Respuesta en frecuencia",
+      "SPL Máximo",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Shure Beta 91A",
+        "Semicardioide",
+        "20 Hz – 20 kHz",
+        "155 dB",
+        "Estudio y directo profesional versátil"
+      ],
+      [
+        "Sennheiser e 901",
+        "Semicardioide",
+        "20 Hz – 20 kHz",
+        "154 dB",
+        "Giras de alto volumen y rechazo a acoples"
+      ],
+      [
+        "Audix ADX60",
+        "Semicardioide",
+        "50 Hz – 18 kHz",
+        "130 dB",
+        "Set acústico compacto y grabación limpia"
+      ],
+      [
+        "Behringer BA 19A",
+        "Semicardioide",
+        "20 Hz – 18 kHz",
+        "135 dB",
+        "Presupuesto ajustado, ensayos y directos pequeños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Mejor Equilibrio Global",
+      "bestFor": "Sonorización profesional en directo y estudio con un solo cable XLR",
+      "woodOrMaterial": "Carcasa de acero con rejilla protectora y base de goma aislante",
+      "snareSystem": "Condensador electret semicardioide con preamplificador integrado y selector de contorno",
+      "priceRange": "280€ – 330€",
+      "keySpecs": [
+        "Patrón polar semicardioide que aprovecha la reflexión de la base del cajón",
+        "Interruptor de contorno de medios (plano o atenuación de -6 dB en 400 Hz)",
+        "Preamp integrado en el cuerpo: conexión directa con cable XLR estándar",
+        "Soporta hasta 155 dB SPL sin distorsión cerca de la tapa"
+      ],
+      "pros": [
+        "Captura graves redondos y chasquido de bordones sin necesidad de pie de micro",
+        "El filtro de -6 dB en 400 Hz limpia al instante la resonancia acartonada de caja",
+        "Construcción blindada prácticamente indestructible para giras y festivales"
+      ],
+      "cons": [
+        "Precio elevado si solo tocas en locales pequeños de forma ocasional",
+        "Su peso exige retirar el micro o fijarlo con velcro si transportas el cajón"
+      ],
+      "analysis": "El Shure Beta 91A se ha convertido en el estándar indiscutible dentro de los cajones flamencos y percusión moderna por una razón práctica: funciona bien incluso sin apenas ecualización previa en mesa. Al colocarlo en el suelo interior del cajón, su cápsula semicardioide aprovecha el efecto de presión de superficie para eliminar cancelaciones de fase entre el sonido directo y el reflejado en la madera. Con el selector de contorno activado, recorta justo esa zona de medios-graves entre 350 y 450 Hz donde muchos cajones suenan encajonados, dejando espacio limpio tanto para el golpe grave alrededor de 70-90 Hz como para la definición aguda de las cuerdas o bordoneras. Además, al integrar el preamplificador dentro del chasis, evitas adaptadores externos frágiles que suelen romperse al pasar por la boca trasera.",
+      "queryES": "Shure Beta 91A",
+      "queryUS": "Shure Beta 91A Boundary Microphone"
+    },
+    {
+      "name": "Sennheiser e 901",
+      "badge": "Máxima Definición y Ataque",
+      "bestFor": "Escenarios ruidosos con banda completa y monitores de suelo cercanos",
+      "woodOrMaterial": "Chasis metálico pesado con almohadilla amortiguadora integrada",
+      "snareSystem": "Condensador pre-polarizado semicardioide con electrónica integrada",
+      "priceRange": "290€ – 350€",
+      "keySpecs": [
+        "Respuesta rápida en transitorios optimizada para golpes secos y slaps",
+        "Rechazo lateral y trasero superior frente a amplis o monitores cercanos",
+        "Base pesada antideslizante que no requiere cinta para quedarse fija",
+        "Alimentación Phantom de 48V con salida XLR directa sin módulos colgantes"
+      ],
+      "pros": [
+        "Ataque extremadamente nítido en agudos y bordoneras rápidas",
+        "Excelente resistencia a la realimentación (feedback) en escenarios pequeños",
+        "No requiere adaptadores externos ni baterías"
+      ],
+      "cons": [
+        "Ligero realce en medios-agudos que puede pedir un toque de compresión suave",
+        "Algo más voluminoso de ancho que otros modelos compactos"
+      ],
+      "analysis": "El Sennheiser e 901 compite cara a cara con el Beta 91A, pero con una personalidad sonora ligeramente más agresiva en el ataque superior. Cuando tocas en una banda con guitarras eléctricas, bajo y monitores de cuña apuntando hacia ti, el e 901 destaca por su estabilidad frente al acople y por mantener intacta la definición de los matices suaves con escobillas o dedos. Su base pesada con goma de alta densidad se asienta con firmeza en el piso del cajón, absorbiendo vibraciones mecánicas del suelo del escenario. Es la elección predilecta de técnicos de directo que buscan que el cajón corte la mezcla sin tener que subir en exceso la ganancia del canal.",
+      "queryES": "Sennheiser e 901",
+      "queryUS": "Sennheiser e 901 Boundary Microphone"
+    },
+    {
+      "name": "Audix ADX60",
+      "badge": "Formato Ultracompacto",
+      "bestFor": "Cajones de viaje, percusionistas acústicos y sets minimalistas",
+      "woodOrMaterial": "Carcasa compacta de aluminio mecanizado",
+      "snareSystem": "Condensador semicardioide con módulo preamplificador externo APS910",
+      "priceRange": "210€ – 250€",
+      "keySpecs": [
+        "Tamaño diminuto fácil de introducir por bocas traseras estrechas",
+        "Incluye cable mini-XLR a módulo de alimentación Phantom APS910",
+        "Respuesta natural y equilibrada entre 50 Hz y 18 kHz",
+        "Muy bajo peso para fijar temporalmente con cinta o espuma"
+      ],
+      "pros": [
+        "Cabe sin esfuerzo en cualquier cajón, incluidos modelos compactos o de viaje",
+        "Sonido muy natural y poco coloreado para estilos acústicos, jazz o folk",
+        "Bajo ruido propio para grabaciones en estudio casero"
+      ],
+      "cons": [
+        "Depende del módulo externo APS910 y cable mini-XLR fino que exige trato cuidadoso",
+        "Menor extensión en subgraves extremos por debajo de 50 Hz frente al Beta 91A"
+      ],
+      "analysis": "El Audix ADX60 ofrece un enfoque distinto al de los boundary pesados tipo bombo. Su cápsula diminuta está pensada para captar percusión acústica con máxima transparencia y mínima intrusión física dentro de la caja. Al pesar muy poco y tener una huella reducida, puedes colocarlo incluso en cajones de viaje o cajas con refuerzos internos estrechos donde un Beta 91A apenas entra. Su sonido es honesto, sin exagerar el extremo grave, lo que funciona de maravilla en tríos acústicos, cantautores y grabaciones donde no quieres que el cajón suene como un bombo electrónico.",
+      "queryES": "Audix ADX60",
+      "queryUS": "Audix ADX60 Boundary Microphone"
+    },
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Presupuestos ajustados, locales de ensayo y bolos en bares pequeños",
+      "woodOrMaterial": "Carcasa metálica robusta con base de espuma densa",
+      "snareSystem": "Condensador semicardioide con filtro de realce/presencia integrado",
+      "priceRange": "55€ – 75€",
+      "keySpecs": [
+        "Inspirado en la arquitectura de los boundary clásicos para bombo y cajón",
+        "Selector deslizante para realce de presencia en medios-agudos",
+        "Salida XLR integrada sin necesidad de adaptadores ni pilas",
+        "Compatible con cualquier mesa con Phantom +48V"
+      ],
+      "pros": [
+        "Precio imbatible para empezar a sonorizar el cajón por dentro",
+        "Montaje instantáneo: lo metes por la boca trasera, enchufas XLR y listo",
+        "Chasis sorprendentemente sólido para su gama económica"
+      ],
+      "cons": [
+        "Nivel de ruido propio algo superior en grabaciones de estudio silenciosas",
+        "Menor control de saturación en golpes muy violentos respecto a Shure o Sennheiser"
+      ],
+      "analysis": "El Behringer BA 19A ha democratizado el acceso a la microfonía boundary para cajoneros que tocan cada fin de semana en salas pequeñas, bodas o ensayos. Aunque no alcanza la finura de transitorios ni el techo de presión sonora de un Shure Beta 91A, cumple con solvencia su función principal: captar cuerpo en graves y suficiente chispa de bordón con un solo cable y sin pies de micrófono que estorben en el escenario. Activando su interruptor de realce cuando tocas con bandas acústicas, el cajón gana presencia inmediata sin requerir procesos complejos en mesa.",
+      "queryES": "Behringer BA 19A",
+      "queryUS": "Behringer BA 19A Boundary Microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Por qué un micrófono boundary funciona tan bien dentro del cajón",
+      "paragraphs": [
+        "Un micrófono boundary o de superficie (también llamado PZM, Pressure Zone Microphone) sitúa su cápsula de condensador a escasos milímetros de una placa reflectante plana. Cuando lo colocas dentro del cajón, esa geometría hace que el sonido directo de la tapa frontal y el sonido reflejado en el suelo del instrumento lleguen en fase a la cápsula, evitando los filtros de peine y el sonido hueco típico de un micrófono convencional metido a ciegas en la caja.",
+        "Además de la limpieza acústica, el formato plano resuelve un problema logístico constante en escenarios pequeños: no necesitas ningún pie de micrófono ni pinza alrededor del cajón. Puedes moverte, inclinar el instrumento o levantarte entre canciones sin golpear soportes, y el escenario queda mucho más despejado y seguro."
+      ]
+    },
+    {
+      "heading": "2. Cómo colocar un micrófono de superficie sin perder graves ni chasquido",
+      "paragraphs": [
+        "La posición dentro del cajón cambia por completo el balance tonal. Si colocas el micrófono demasiado cerca de la boca trasera, captarás un pico exagerado de aire y subgrave retumbante; si lo pegas en exceso a la tapa delantera, recogerás un ataque agresivo de los nudillos y exceso de bordonera. El punto dulce suele encontrarse centrado en el piso del cajón, a unos 10 o 15 centímetros por detrás de la tapa frontal.",
+        "Para aislar el chasis de vibraciones mecánicas transmitidas por el suelo del escenario o por tus propios talones al apoyar el cajón, coloca debajo del micrófono una lámina fina de gomaespuma acústica o una toalla pequeña doblada sin que obstruya la rejilla superior. Evita que el cable XLR quede tirante o golpeando el borde de la boca trasera."
+      ],
+      "callout": {
+        "label": "Truco de técnico de directo",
+        "text": "Gira ligeramente el micrófono boundary unos 15 grados hacia la esquina superior de la tapa si sientes que tu cajón tiene mucho grave pero le falta definición en las cuerdas o cascabeles."
+      }
+    },
+    {
+      "heading": "3. Micro boundary único frente a sistema dual (trasero + delantero)",
+      "paragraphs": [
+        "En la mayoría de conciertos en salas medianas, bares y formaciones acústicas, un único micrófono boundary interior resuelve el 90% de las necesidades con un solo canal de mesa. Su patrón semicardioide recoge todo el cuerpo interior de la caja y la vibración de los bordones que resuenan hacia adentro, manteniendo un aislamiento notable frente a guitarras o voces cercanas.",
+        "Solo en producciones de estudio exigentes o giras grandes con técnico dedicado merece la pena combinar el boundary interior con un micrófono de condensador de diafragma pequeño (como un Shure SM81 o Rode NT5) apuntando desde fuera a la esquina superior de la tapa. En esa configuración, recuerda activar el inversor de fase en uno de los canales si notas pérdida de graves al sumarlos."
+      ],
+      "bullets": [
+        "1 canal (Solo Boundary): máxima rapidez de montaje, cero problemas de fase y gran rechazo al ruido externo.",
+        "2 canales (Boundary + Lápiz externo): control independiente del subgrave interior y del tacto sutil de dedos/escobillas.",
+        "Recuerda siempre comprobar que la mesa tenga activada la alimentación Phantom +48V antes de subir el fader."
+      ]
+    },
+    {
+      "heading": "4. Ecualización base recomendada para cajón con micrófono boundary",
+      "paragraphs": [
+        "Al estar encerrado en una cavidad de madera resonante, cualquier micrófono colocado dentro del cajón tiende a enfatizar ciertas frecuencias medias-graves propias del tamaño de la caja. Un pequeño ajuste quirúrgico en el ecualizador del canal transforma un sonido pesado en una percusión definida y con pegada profesional."
+      ],
+      "table": {
+        "caption": "Puntos de partida orientativos para ecualizar un boundary dentro del cajón",
+        "headers": [
+          "Banda de frecuencia",
+          "Acción sugerida",
+          "Objetivo sonoro"
+        ],
+        "rows": [
+          [
+            "35 – 45 Hz (Filtro paso alto)",
+            "Cortar por debajo de 40 Hz",
+            "Eliminar retumbes de pisadas y aire sin perder el grave útil"
+          ],
+          [
+            "75 – 95 Hz",
+            "Realzar +2 a +3 dB (Q media)",
+            "Dar peso y pegada al golpe grave central"
+          ],
+          [
+            "300 – 450 Hz",
+            "Atenuar -4 a -6 dB",
+            "Quitar el sonido acartonado o de caja de zapatos"
+          ],
+          [
+            "4 – 7 kHz",
+            "Realzar +2 a +4 dB suave",
+            "Destacar el chasquido de bordones y golpes agudos"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu micrófono boundary de superficie en Amazon",
+    "paragraphs": [
+      "Antes de decidirte por un modelo concreto, comprueba el tamaño de la boca trasera de tu cajón. Casi todos los cajones flamencos y peruanos modernos tienen una abertura de 11 a 13 centímetros de diámetro por la que entra cómodamente un Shure Beta 91A o un Sennheiser e 901, pero algunos cajones compactos o de viaje tienen bocas estrechas donde un Audix ADX60 es mucho más práctico.",
+      "Valora también si prefieres un micrófono con salida XLR directa en el cuerpo o con cable mini-XLR hacia un adaptador externo. En directo, los modelos con XLR integrado como el Beta 91A, el e 901 o el Behringer BA 19A son más robustos y rápidos de conectar porque soportan tirones accidentales sin dañar conectores diminutos. Por último, verifica que tu mesa de mezclas o interfaz de audio disponga de alimentación Phantom +48V, ya que todos los micrófonos boundary de condensador la necesitan para funcionar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesita alimentación Phantom +48V un micrófono boundary para cajón?",
+      "answer": "Sí. Todos los modelos analizados en esta guía (Shure Beta 91A, Sennheiser e 901, Audix ADX60 y Behringer BA 19A) utilizan cápsulas de condensador, por lo que requieren activar el botón +48V en tu mesa de mezclas o interfaz de audio."
+    },
+    {
+      "question": "¿Se puede dejar el micrófono boundary fijado de forma permanente dentro del cajón?",
+      "answer": "Sí, muchos percusionistas colocan tiras de velcro adhesivo en la base del micrófono o lo sujetan sobre una base de espuma a medida. Sin embargo, si viajas en avión o transportas el cajón sin funda rígida, es más seguro retirarlo y guardarlo en su estuche acolchado."
+    },
+    {
+      "question": "¿Sirve un micrófono boundary para tocar con escobillas?",
+      "answer": "Recoge bien el cuerpo general de las escobillas, aunque el barrido suave sobre la madera exterior siempre se aprecia con mayor detalle si añades un micrófono de condensador externo o activas un ligero realce en la banda de 5 a 8 kHz."
+    },
+    {
+      "question": "¿Cuál es la diferencia real entre el Shure Beta 91A y el Behringer BA 19A?",
+      "answer": "El Shure ofrece mayor rango dinámico, menor ruido propio, un control de transitorios más limpio a volúmenes altos y mejor rechazo al acople en escenarios grandes. El Behringer funciona muy bien como alternativa económica para ensayos, directos en bares y presupuestos ajustados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

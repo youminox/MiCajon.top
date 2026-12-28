@@ -1,0 +1,224 @@
+{
+  "id": 250,
+  "slug": "alimentacion-phantom-48v-microfonos-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Alimentación Phantom 48V en Micrófonos de Cajón: Guía Práctica",
+  "metaDescription": "Guía práctica sobre phantom power 48v shure beta 91a cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de.",
+  "primaryKeyword": "phantom power 48v shure beta 91a cajon",
+  "secondaryKeywords": [
+    "phantom power 48v",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre phantom power 48v shure beta 91a cajon",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Behringer BA 19A"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Sistema de alimentación eléctrica para micrófonos de condensador en cajón",
+    "woodOrMaterial": "Corriente continua de +48V enviada por cable XLR balanceado (pines 2 y 3 respecto al 1)",
+    "snareSystem": "Obligatoria en micros PZM/superficie (Shure Beta 91A, Behringer BA 19A) y condensadores",
+    "dimensions": "Estándar IEC 61938 · Tolerancia habitual 12V–48V según previo · Consumo típico 2–10 mA",
+    "tuningTip": "Conecta siempre el cable XLR antes de pulsar el botón +48V y silencia el canal (Mute) al conectar o desconectar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La alimentación Phantom +48V es una corriente continua que envía la mesa de mezclas o interfaz de audio a través del cable XLR para alimentar el preamplificador interno de los micrófonos de condensador y de superficie, como el Shure Beta 91A o el Behringer BA 19A usados dentro del cajón. Sin +48V activado, estos micros no emiten señal alguna, mientras que los dinámicos estándar como el AKG D112 MkII o el Shure SM57 no la necesitan ni sufren daños si la mesa es moderna.",
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Estándar Pro para Interior de Cajón",
+      "bestFor": "Directos profesionales y estudio buscando pegada de grave y ataque limpio",
+      "woodOrMaterial": "Chasis metálico de perfil bajo con rejilla de acero y conector XLR integrado en la base",
+      "snareSystem": "Condensador electret semicardioide · Requiere Phantom 11–52V DC · Respuesta 20 Hz – 20 kHz",
+      "priceRange": "280 € – 340 €",
+      "keySpecs": [
+        "Patrón polar semicardioide optimizado para superficies planas",
+        "Conmutador de contorno de medios (recorte en 400 Hz para limpiar sonido a caja)",
+        "Máximo SPL de 155 dB sin distorsión en golpes fuertes de talón",
+        "Alimentación Phantom 11–52V DC con consumo de 5,4 mA"
+      ],
+      "pros": [
+        "No necesita pie de micro: se apoya sobre una toalla dentro del cajón",
+        "Captura graves profundos y chasquido de bordones en un solo canal",
+        "Construcción blindada frente a golpes accidentales y transporte intenso"
+      ],
+      "cons": [
+        "Inutilizable si tu mesa o amplificador portátil carece de +48V real",
+        "Precio elevado frente a dinámicos tradicionales o clones económicos"
+      ],
+      "analysis": "El Shure Beta 91A es el ejemplo perfecto de por qué conviene dominar la alimentación Phantom +48V antes de salir a tocar. Al tratarse de un micrófono de superficie (boundary) con cápsula de condensador electret y circuito preamplificador activo integrado, necesita voltaje continuo en los pines 2 y 3 del cable XLR para polarizar la electrónica y adaptar la impedancia. En cuanto activas los +48V en el canal correspondiente, el Beta 91A entrega una señal potente, con un subgrave definido entre 60 y 90 Hz y un ataque cristalino en los agudos de la tapa. Su interruptor inferior de contorno recorta ligeramente la zona nasal de los 400 Hz, algo muy útil en cajones pequeños de abedul o pino que tienden a sonar encajonados.",
+      "queryES": "Shure Beta 91A microfono superficie",
+      "queryUS": "Shure Beta 91A boundary microphone"
+    },
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Mejor Calidad-Precio con +48V",
+      "bestFor": "Percusionistas que quieren sonido de micro de superficie sin gastar 300 euros",
+      "woodOrMaterial": "Carcasa metálica robusta con base de goma antideslizante y salida XLR macho",
+      "snareSystem": "Condensador de superficie semicardioide · Requiere Phantom +48V · Filtro Presence Boost",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Respuesta de frecuencia de 50 Hz a 18 kHz enfocada en percusión",
+        "Interruptor deslizable para realce de presencia en medios-agudos",
+        "Base amortiguada que reduce vibraciones mecánicas de la tarima",
+        "Alimentación Phantom +48V obligatoria vía cable XLR balanceado"
+      ],
+      "pros": [
+        "Coste muy accesible para ensayos, bares y home studio",
+        "Permite sonorizar el cajón por dentro sin estorbar con pies en el suelo",
+        "Buen aislamiento frente a guitarras y voces cercanas gracias a la caja"
+      ],
+      "cons": [
+        "Menos extensión en subgraves extremos por debajo de 50 Hz que el Shure Beta 91A",
+        "Mayor sensibilidad a caídas de voltaje en fuentes Phantom baratas"
+      ],
+      "analysis": "El Behringer BA 19A democratiza la técnica de microfonía interna en el cajón flamenco y peruano. Al igual que el modelo de Shure, depende al 100% de una alimentación Phantom +48V estable y de un cable XLR de tres conductores en buen estado. Si lo conectas con un adaptador de XLR a Jack TS mono (no balanceado), la tensión de 48 voltios no llegará al circuito y el micrófono permanecerá mudo. Usado correctamente sobre una espuma fina dentro del cajón, ofrece una pegada muy convincente para salas pequeñas, con un realce de ataque conmutable que ayuda a que las notas fantasma y el chasquido de los bordones atraviesen la mezcla acústica.",
+      "queryES": "Behringer BA 19A microfono superficie",
+      "queryUS": "Behringer BA 19A boundary microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es exactamente la alimentación Phantom +48V y cómo viaja hasta tu cajón",
+      "paragraphs": [
+        "Cuando colocas un micrófono de superficie como el Shure Beta 91A dentro del cajón, o un condensador de diafragma pequeño frente a la tapa delantera, estás usando transductores activos. A diferencia de una bobina móvil pasiva, estos micrófonos incorporan un diminuto preamplificador interno que necesita electricidad para funcionar. La alimentación Phantom envía +48 voltios de corriente continua de manera idéntica por los pines 2 (vivo) y 3 (frío) del cable XLR, tomando como referencia negativa el pin 1 (malla o tierra).",
+        "Se llama «fantasma» porque resulta invisible para la señal de audio alterna. Como ambos conductores de señal reciben exactamente el mismo voltaje positivo respecto a la malla, la diferencia de potencial entre el pin 2 y el pin 3 es cero voltios. Un micrófono dinámico balanceado simplemente ignora esa tensión continua, mientras que el circuito del condensador la extrae entre los pines de señal y la tierra para alimentarse."
+      ],
+      "bullets": [
+        "Requiere obligatoriamente cable XLR-XLR balanceado de 3 pines en buen estado.",
+        "Nunca llega si usas cables de XLR a Jack mono (TS) o adaptadores de baja calidad con la malla cortada.",
+        "En mesas pequeñas con un único botón global de +48V, todos los canales XLR reciben tensión a la vez."
+      ]
+    },
+    {
+      "heading": "Qué micrófonos de cajón necesitan +48V y cuáles no",
+      "paragraphs": [
+        "Antes de tocar ningún interruptor en la mesa de sonido de un bar o en tu interfaz de grabación, conviene identificar qué tipo de cápsula llevas en tu mochila de percusión. El error más común en directos rápidos es activar o desactivar el Phantom a ciegas cuando el cajón no suena, o asumir que un micro dinámico necesita corriente para ganar volumen.",
+        "En la práctica habitual de sonorización de cajón trabajamos con cuatro familias de micrófonos. La siguiente tabla resume su comportamiento eléctrico y qué ocurre si activas los +48V por accidente."
+      ],
+      "table": {
+        "caption": "Compatibilidad de Phantom +48V según el tipo de micrófono usado en cajón",
+        "headers": [
+          "Tipo de micrófono",
+          "Ejemplos reales",
+          "¿Necesita +48V?",
+          "Qué ocurre si activas +48V",
+          "Posición típica en cajón"
+        ],
+        "rows": [
+          [
+            "Superficie (Boundary)",
+            "Shure Beta 91A, Behringer BA 19A",
+            "Sí (obligatorio)",
+            "Funciona correctamente",
+            "Dentro del cajón sobre toalla o espuma"
+          ],
+          [
+            "Condensador de pinza / lápiz",
+            "AKG C411 PP, Shure PGA81, Rode M5",
+            "Sí (obligatorio)",
+            "Funciona correctamente",
+            "Tapa delantera o puente interior"
+          ],
+          [
+            "Dinámico de graves",
+            "AKG D112 MkII, Audix D6, Shure Beta 52A",
+            "No",
+            "Inofensivo en cable XLR balanceado",
+            "5–10 cm detrás de la boca trasera"
+          ],
+          [
+            "Dinámico de instrumento",
+            "Shure SM57, Sennheiser e604",
+            "No",
+            "Inofensivo en cable XLR balanceado",
+            "15–25 cm frente a la esquina superior"
+          ],
+          [
+            "Cinta (Ribbon) vintage",
+            "Coles 4038, modelos pasivos antiguos",
+            "No (prohibido)",
+            "Riesgo de dañar el transformador o cinta",
+            "Distancia media en estudio (ambientes)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Protocolo paso a paso para activar y apagar el +48V sin chasquidos ni averías",
+      "paragraphs": [
+        "Aunque los circuitos modernos toleran bien la tensión Phantom, conectar o desconectar un cable XLR con los +48V encendidos y la ganancia abierta provoca un pico transitorio brusco. Ese «pum» eléctrico puede disparar los limitadores de la PA o dañar los tweeters de los monitores de suelo cercanos al cajón.",
+        "Seguir una secuencia ordenada de cinco segundos evita sustos en pruebas de sonido y alarga la vida útil tanto de tu micrófono de superficie como de los previos de la mesa."
+      ],
+      "bullets": [
+        "1. Silencia (Mute) el canal del cajón y baja el fader a cero antes de tocar cables.",
+        "2. Conecta primero el Shure Beta 91A o Behringer BA 19A con el cable XLR hasta oír el clic del pestillo.",
+        "3. Activa el botón +48V en el canal o en la mesa y espera 3 segundos a que se estabilicen los condensadores internos.",
+        "4. Quita el Mute, sube la ganancia (Gain) progresivamente mientras das golpes suaves de grave y agudo en la tapa.",
+        "5. Al terminar el bolo: vuelve a silenciar el canal, apaga el +48V, espera 5 segundos a que se descargue la línea y entonces desenchufa el XLR."
+      ],
+      "callout": {
+        "label": "Consejo de técnico de directo",
+        "text": "Si usas un Shure Beta 91A en locales con mesas antiguas que comparten un solo interruptor +48V para todos los canales, asegúrate de que ningún compañero conecte un receptor inalámbrico barato o un portátil por cable XLR sin caja de inyección (DI) pasiva o activa protegida."
+      }
+    },
+    {
+      "heading": "Problemas reales con la alimentación Phantom en bares y amplificadores portátiles",
+      "paragraphs": [
+        "Muchos percusionistas compran un micrófono de superficie para tocar en formato acústico y se encuentran con que, al enchufarlo en un amplificador callejero a batería o en una mesa autoamplificada antigua, el volumen es ridículo o aparece un zumbido continuo. En el 90% de los casos, el culpable es una fuente Phantom falsa o insuficiente.",
+        "Algunos equipos compactos prometen alimentación Phantom pero solo entregan entre 12V y 15V en lugar de los 48V nominales. Aunque el Shure Beta 91A tolera desde 11V, otros condensadores caen en distorsión temprana o pierden techo dinámico en cuanto golpeas fuerte el grave del cajón. Si tu ampli no tiene +48V real, la solución limpia es intercalar una fuente Phantom externa dedicada (como una caja de 1 canal alimentada por adaptador) entre el micro y el ampli."
+      ],
+      "bullets": [
+        "Zumbido de 50/60 Hz: suele indicar malla rota en el pin 1 del cable XLR, lo que interrumpe el retorno del +48V.",
+        "Sonido entrecortado al golpear fuerte: caída de tensión en fuentes Phantom débiles o pilas bajas en interfaces portátiles.",
+        "Pérdida total de señal: cable convertido a Jack TS o botón +48V apagado en la parte trasera de la mesa."
+      ]
+    },
+    {
+      "heading": "Combinar un micro con +48V y un micro dinámico en el mismo cajón",
+      "paragraphs": [
+        "En grabaciones de estudio o conciertos en salas medianas es muy habitual combinar un micrófono de condensador o superficie en la parte delantera/interior con un dinámico de graves en la boca trasera (por ejemplo, Shure Beta 91A dentro + AKG D112 MkII detrás, o un condensador de lápiz delante + Audix D6 detrás).",
+        "Si la mesa de mezclas tiene Phantom individual por canal, actívalo únicamente en el canal del condensador. Si la mesa solo tiene un interruptor global de +48V, puedes activarlo sin miedo siempre que el micrófono dinámico esté conectado mediante un cable XLR balanceado estándar sin cortocircuitos internos. Además, recuerda revisar el botón de inversión de fase (Ø) en uno de los dos canales para que el grave trasero y el ataque frontal sumen cuerpo en lugar de cancelarse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea un micrófono dinámico como el AKG D112 o el SM57 si activo el +48V?",
+      "answer": "No, siempre que utilices un cable XLR-XLR balanceado en buen estado. Al llegar exactamente el mismo voltaje a los pines 2 y 3, no circula corriente a través de la bobina móvil del micrófono dinámico. El riesgo real existe únicamente con micrófonos de cinta antiguos o cables defectuosos."
+    },
+    {
+      "question": "¿El Shure Beta 91A funciona con pilas si mi mesa no tiene Phantom?",
+      "answer": "No. El Shure Beta 91A no lleva compartimento para pilas; necesita obligatoriamente alimentación Phantom de entre 11V y 52V suministrada por la mesa de mezclas, interfaz de audio o una fuente Phantom externa dedicada."
+    },
+    {
+      "question": "¿Puedo conectar un micro de condensador con un cable de XLR a Jack para recibir +48V?",
+      "answer": "No. La alimentación Phantom solo se transmite a través de entradas XLR balanceadas. Los conectores Jack TRS o TS de las mesas de mezclas están diseñados para señales de línea o instrumento y nunca envían +48V por seguridad."
+    },
+    {
+      "question": "¿Gasta mucha batería el Phantom +48V si grabo con una interfaz portátil?",
+      "answer": "Un micrófono como el Shure Beta 91A consume alrededor de 5,4 mA, una cifra baja, pero elevar el voltaje interno de 5V (USB) o pilas AA hasta 48V exige trabajo al circuito elevador de la grabadora. Si grabas cajón en exteriores con grabadora a pilas, conviene llevar recambio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

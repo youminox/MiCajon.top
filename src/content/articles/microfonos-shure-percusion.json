@@ -1,0 +1,334 @@
+{
+  "id": 34,
+  "slug": "microfonos-shure-percusion",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Micrófonos Shure para Cajón y Percusión: Guía Completa",
+  "metaDescription": "Guía completa de la marca Shure Percusión en Amazon: analizamos Shure Beta 91A, Shure SM57 y diferencias entre sus gamas para acertar.",
+  "primaryKeyword": "mejores modelos shure percusión amazon",
+  "secondaryKeywords": [
+    "shure percusión",
+    "shure beta 91a",
+    "shure sm57",
+    "comparativa gamas"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo completo de la marca Shure Percusión en Amazon",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Shure SM57",
+    "Shure Beta 52A",
+    "Shure PGA52",
+    "Shure SM81"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Catálogo Shure para percusión (dinámicos y condensadores)",
+    "woodOrMaterial": "Chasis metálicos fundidos y rejillas de acero endurecido",
+    "snareSystem": "Cápsulas dinámicas Unidyne III / neodimio y condensadores electret",
+    "dimensions": "Desde formatos boundary ultrabajos (20 mm) hasta lápiz SM81 (212 mm)",
+    "tuningTip": "Combina un dinámico de graves o boundary en la boca/interior del cajón con un SM57 o SM81 en la tapa frontal para tener control independiente de cuerpo y bordón."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "11 min de lectura",
+  "wordCount": 2148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Shure para percusión, el Shure Beta 91A es la solución más rápida y completa para sonorizar un cajón con un solo micrófono desde dentro, mientras que el Shure SM57 sigue siendo el todoterreno imbatible para el golpe frontal, bongós y congas. Si buscas subgrave trasero económico destaca el PGA52, el Beta 52A manda en pegada de graves y el SM81 aporta detalle de estudio en agudos.",
+  "comparisonTable": {
+    "caption": "Mapa completo de gamas Shure para cajón y percusión en Amazon",
+    "headers": [
+      "Modelo Shure",
+      "Tipo",
+      "Patrón polar",
+      "Phantom +48V",
+      "Punto fuerte en percusión",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Shure Beta 91A",
+        "Condensador boundary",
+        "Semi-cardioide",
+        "Sí",
+        "Grave + chasquido en un canal sin pie",
+        "Interior de cajón flamenco/peruano"
+      ],
+      [
+        "Shure SM57",
+        "Dinámico",
+        "Cardioide",
+        "No",
+        "Ataque de medios, resistencia extrema",
+        "Tapa frontal de cajón, bongós y congas"
+      ],
+      [
+        "Shure Beta 52A",
+        "Dinámico membrana grande",
+        "Supercardioide",
+        "No",
+        "Subgrave profundo (20 Hz) y rechazo lateral",
+        "Boca trasera de cajón y bombo de percusión"
+      ],
+      [
+        "Shure PGA52",
+        "Dinámico membrana grande",
+        "Cardioide",
+        "No",
+        "Precio accesible con pinza pivotante",
+        "Boca trasera de cajón en ensayos y bolos"
+      ],
+      [
+        "Shure SM81",
+        "Condensador diafragma pequeño",
+        "Cardioide",
+        "Sí",
+        "Respuesta plana y transitorios cristalinos",
+        "Tapa frontal en estudio, escobillas y platos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Mejor micro único para cajón",
+      "bestFor": "Cajoneros que quieren sonido profesional metiendo el micro dentro sin usar pie",
+      "category": "Condensador de superficie (Boundary)",
+      "woodOrMaterial": "Carcasa metálica fundida de perfil bajo con XLR integrado",
+      "snareSystem": "Switch de contorno (-7 dB a 400 Hz) para eliminar resonancia de caja",
+      "priceRange": "260 € – 310 €",
+      "keySpecs": [
+        "Patrón semi-cardioide que aprovecha la base de madera del cajón",
+        "Soporta hasta 155 dB SPL sin saturar en golpes fuertes",
+        "Respuesta de 20 Hz a 20 kHz con gran definición en bordones",
+        "Alimentación phantom +48 V directa al cuerpo"
+      ],
+      "pros": [
+        "Cero pies de micro en el escenario y montaje en segundos",
+        "Equilibrio listo para mezcla al activar el filtro de 400 Hz",
+        "Construcción blindada prácticamente indestructible"
+      ],
+      "cons": [
+        "Requiere phantom +48 V obligatorio en la mesa",
+        "Inversión inicial superior a un dinámico clásico"
+      ],
+      "analysis": "El Shure Beta 91A se ha convertido en el estándar de facto en tablaos, acústicos y giras con cajón. Su ventaja frente a cualquier otro modelo de la marca es que resuelve con un único cable el eterno dilema del cajón: cómo captar el grave de la boca trasera sin perder el chasquido metálico de los bordones de la tapa frontal. Al apoyarse sobre una espuma fina en el interior del cajón, su cápsula electret recoge ambos mundos con una coherencia de fase envidiable. El selector inferior de recorte a 400 Hz limpia de un plumazo la bola de medios-graves típica de la madera cerrada, ahorrando tiempo de prueba de sonido.",
+      "queryES": "Shure Beta 91A",
+      "queryUS": "Shure Beta 91A"
+    },
+    {
+      "name": "Shure SM57",
+      "badge": "El todoterreno indestructible",
+      "bestFor": "Tapa frontal del cajón, bongós, congas, timbales y percusión menor",
+      "category": "Micrófono dinámico cardioide",
+      "woodOrMaterial": "Cuerpo de acero fundido con rejilla giratoria de plástico duro",
+      "snareSystem": "Cápsula dinámica Unidyne III sin necesidad de alimentación phantom",
+      "priceRange": "105 € – 125 €",
+      "keySpecs": [
+        "Respuesta de 40 Hz a 15 kHz con realce de presencia en medios-agudos",
+        "Patrón cardioide uniforme que aísla muy bien el instrumento cercano",
+        "Soporta golpes accidentales y humedad sin pestañear",
+        "Incluye pinza A25D estándar y funda de transporte"
+      ],
+      "pros": [
+        "Funciona en cualquier mesa o equipo sin phantom +48 V",
+        "Resalta de maravilla el chasquido de dedos, palmas y parches de cuero",
+        "Precio muy contenido para un micrófono que dura décadas"
+      ],
+      "cons": [
+        "No recoge suficiente subgrave si se usa solo detrás del cajón",
+        "Requiere pie de micrófono o pinza de aro para posicionarlo"
+      ],
+      "analysis": "Pocos micrófonos han grabado tanta percusión como el Shure SM57. En el cajón no es el mejor candidato para la boca trasera porque su respuesta cae por debajo de los 80 Hz, pero en la parte frontal —apuntando en ángulo hacia la esquina superior de la tapa golpeadora— captura el golpe de los dedos y las escobillas con una textura cálida y orgánica que nunca resulta estridente. Además, si tocas bongós o congas en directo, un único SM57 centrado entre el macho y la hembra a unos 15 cm entrega un sonido con pegada inmediata y mínima propensión al acople frente a los monitores de suelo.",
+      "queryES": "Shure SM57",
+      "queryUS": "Shure SM57"
+    },
+    {
+      "name": "Shure Beta 52A",
+      "badge": "Especialista en graves traseros",
+      "bestFor": "Boca trasera del cajón, bombos legüeros, surdos y djembe grave",
+      "category": "Micrófono dinámico de membrana grande",
+      "woodOrMaterial": "Carcasa metálica robusta con adaptador de pie bloqueable integrado",
+      "snareSystem": "Imán de neodimio con patrón supercardioide de alto rechazo",
+      "priceRange": "195 € – 230 €",
+      "keySpecs": [
+        "Respuesta de 20 Hz a 10 kHz esculpida para frecuencias graves",
+        "Patrón supercardioide muy cerrado que reduce sangrado de otros músicos",
+        "Soporta niveles extremos de hasta 174 dB SPL",
+        "Montaje articulado con conector XLR integrado para pies cortos"
+      ],
+      "pros": [
+        "Grave potente, limpio y con gran pegada en sistemas de PA",
+        "Su sujeción bloqueable evita que el micro cabecee durante el concierto",
+        "Aguanta niveles de presión sonora altísimos sin distorsionar"
+      ],
+      "cons": [
+        "Voluminoso y pesado (605 g), exige un pie de suelo firme",
+        "No sirve para captar el detalle agudo de los bordones por sí solo"
+      ],
+      "analysis": "El Shure Beta 52A es la pareja natural del SM57 cuando quieres sonorizar un cajón con dos canales independientes. Colocado justo en el plano de la boca trasera (o ligeramente hacia dentro para más peso, y ligeramente fuera para más aire), entrega un grave redondo y firme que llena la sala sin embarrar las frecuencias medias. Su patrón supercardioide aísla mucho mejor que un cardioide convencional cuando compartes escenario reducido con un bajista o un amplificador de guitarra. Es una herramienta de precisión para quienes quieren esculpir por separado el bombo y la caja del cajón desde la mesa.",
+      "queryES": "Shure Beta 52A",
+      "queryUS": "Shure Beta 52A"
+    },
+    {
+      "name": "Shure PGA52",
+      "badge": "Mejor relación calidad-precio en graves",
+      "bestFor": "Percusionistas con presupuesto moderado que buscan micro de graves fiable",
+      "category": "Micrófono dinámico de membrana grande",
+      "woodOrMaterial": "Acabado metálico negro discreto con rejilla negra",
+      "snareSystem": "Cápsula dinámica optimizada para bajas frecuencias con rótula rápida",
+      "priceRange": "120 € – 145 €",
+      "keySpecs": [
+        "Respuesta de 50 Hz a 12 kHz calibrada para bombo y cajón",
+        "Articulación giratoria con pestillo rápido sin necesidad de llave",
+        "Patrón cardioide que reduce ruidos traseros",
+        "Incluye cable XLR de 4,5 metros en muchos packs"
+      ],
+      "pros": [
+        "Ahorro notable frente al Beta 52A manteniendo un cuerpo muy digno",
+        "Sistema de rótula cómodo para ajustar el ángulo detrás del cajón",
+        "Estética negra muy discreta en escenarios iluminados"
+      ],
+      "cons": [
+        "Extensión subgrave menor que en el Beta 52A (corta antes bajo 50 Hz)",
+        "Construcción algo más ligera y menor rechazo lateral"
+      ],
+      "analysis": "La serie PG Alta de Shure nació para ofrecer la fiabilidad de la marca a músicos que no necesitan especificaciones de gira mundial. El PGA52 cumple con soltura en la parte trasera del cajón, en timbales graves o en djembe para ensayos, bares y conciertos de formato medio. No tiene la profundidad subgrave de los 20 Hz del Beta 52A ni su aislamiento supercardioide extremo, pero precisamente por bajar hasta unos 50 Hz controlados resulta muy fácil de mezclar en equipos de sonido pequeños donde un exceso de subgraves hace retumbar las cajas.",
+      "queryES": "Shure PGA52",
+      "queryUS": "Shure PGA52"
+    },
+    {
+      "name": "Shure SM81",
+      "badge": "Detalle de estudio en agudos",
+      "bestFor": "Grabación de cajón, congas, bongós, panderos y percusión menor en estudio",
+      "category": "Micrófono de condensador de diafragma pequeño",
+      "woodOrMaterial": "Cuerpo cilíndrico de acero inoxidable con interruptor de atenuación y paso alto",
+      "snareSystem": "Cápsula electret de respuesta lineal con pad de -10 dB y filtro de graves",
+      "priceRange": "360 € – 420 €",
+      "keySpecs": [
+        "Respuesta plana de 20 Hz a 20 kHz de altísima fidelidad",
+        "Selector de filtro paso alto de 3 posiciones (plano, 6 dB/oct, 18 dB/oct)",
+        "Atenuador conmutable de -10 dB para golpes muy cercanos",
+        "Alimentación phantom +48 V"
+      ],
+      "pros": [
+        "Captura cada matiz de escobillas, uñas y rozamientos sobre la madera",
+        "Filtro paso alto ideal para limpiar graves cuando se usa en la tapa frontal",
+        "Estándar absoluto en estudios de grabación de flamenco y música latina"
+      ],
+      "cons": [
+        "Precio elevado y sensible al viento en directos al aire libre",
+        "Exige un pie de micrófono estable y antipop si hay ráfagas"
+      ],
+      "analysis": "Si grabas en estudio o sonorizas percusión acústica en teatros silenciosos, el Shure SM81 está en otra dimensión respecto a cualquier dinámico. Al colocarlo a 25–35 cm frente a la tapa superior del cajón (o sobre un par de bongós), reproduce el transitorio rápido de las manos sin colorear ni endurecer los agudos. Activando su filtro de graves integrado dejas todo el espacio libre para que un Beta 52A o un Beta 91A trabaje la zona baja, logrando una imagen estéreo o mono con profundidad real de disco.",
+      "queryES": "Shure SM81",
+      "queryUS": "Shure SM81"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias entre gamas Shure: PGA, SM y Beta",
+      "paragraphs": [
+        "Para acertar dentro del catálogo de Shure conviene entender qué separa sus tres familias principales. La serie PGA (PG Alta) está pensada para iniciación, ensayos y directos pequeños, con cápsulas bien calibradas y precios accesibles. La serie SM (Studio Microphone) es el estándar histórico de la marca: respuesta musical, durabilidad legendaria y precio contenido, con el SM57 y el SM81 como pilares.",
+        "Por encima se sitúa la serie Beta, diseñada para escenarios exigentes. Incorpora imanes de neodimio con mayor nivel de salida, patrones supercardioides o semi-cardioides más cerrados para evitar acoples y una respuesta extendida en los extremos del espectro (subgraves más profundos y agudos más aireados)."
+      ]
+    },
+    {
+      "heading": "Qué micrófono Shure elegir según tu instrumento de percusión",
+      "paragraphs": [
+        "No existe un único micrófono perfecto para todo, sino herramientas concretas según lo que toques. En cajón flamenco o peruano, la solución de un solo canal más práctica es el Beta 91A dentro de la caja; si ya tienes un SM57 en tu mochila, puedes empezar usándolo delante y añadir más adelante un PGA52 o Beta 52A en la boca trasera.",
+        "Para bongós, congas y timbales en directo, los dinámicos como el SM57 soportan mucho mejor el volumen del escenario sin acoplarse que los condensadores. En cambio, para grabar en casa o sonorizar panderos, cajones con escobillas y percusión menor en salas acústicas, la velocidad de respuesta del SM81 marca la diferencia."
+      ],
+      "table": {
+        "caption": "Guía rápida de configuración Shure por escenario de uso",
+        "headers": [
+          "Escenario",
+          "Opción 1 micro",
+          "Opción 2 micros (Estudio / FOH)",
+          "Ventaja clave"
+        ],
+        "rows": [
+          [
+            "Tablao o bar pequeño (cajón)",
+            "Shure Beta 91A",
+            "Beta 91A + SM57 frontal",
+            "Sin pies molestando y control rápido"
+          ],
+          [
+            "Directo banda pop/rock (cajón)",
+            "Beta 91A (switch 400 Hz)",
+            "Beta 52A trasero + SM57 frontal",
+            "Máximo rechazo a otros instrumentos"
+          ],
+          [
+            "Grabación en home studio",
+            "Shure SM57 o SM81",
+            "Beta 52A trasero + SM81 frontal",
+            "Naturalidad de madera y bordón"
+          ],
+          [
+            "Bongós y congas en vivo",
+            "Shure SM57 centrado",
+            "2x Shure SM57 (uno por pareja)",
+            "Cero acoples y pegada en medios"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El mito del SM57 detrás del cajón: por qué falla y cómo usarlo bien",
+      "paragraphs": [
+        "Uno de los errores más repetidos en locales de ensayo es colocar un Shure SM57 apuntando directamente al agujero trasero del cajón esperando un sonido de bombo profundo. El SM57 tiene una caída natural de frecuencias por debajo de los 80 Hz y un realce marcado entre 2 y 6 kHz: detrás del cajón sonará delgado y excesivamente resonante.",
+        "El lugar correcto del SM57 es delante del cajón, a unos 15 o 20 cm de la esquina superior de la tapa donde golpeas con los dedos, ligeramente inclinado hacia abajo para recoger parte del golpe grave del centro. Si quieres usar el SM57 como micro único en un bolo improvisado, esa posición frontal a media altura te dará un sonido mucho más equilibrado que meterlo en la boca trasera."
+      ],
+      "callout": {
+        "label": "Regla de oro con dos micrófonos",
+        "text": "Si combinas un Beta 52A detrás del cajón y un SM57 o SM81 delante, pulsa el botón de inversión de polaridad (fase) en uno de los dos canales de la mesa durante la prueba de sonido. Quédate con la posición que entregue el grave más lleno y sólido."
+      }
+    },
+    {
+      "heading": "Cuidados, phantom +48V y accesorios imprescindibles",
+      "paragraphs": [
+        "Antes de comprar modelos de condensador como el Beta 91A o el SM81, asegúrate de que tu interfaz o mesa entrega alimentación phantom de +48 V. Recuerda conectar siempre el cable XLR antes de activar el phantom y desactivarlo antes de desconectar para evitar chasquidos bruscos en los altavoces.",
+        "Por último, no subestimes los soportes: para un Beta 52A o PGA52 en la parte trasera del cajón necesitarás un pie de bombo corto de base pesada (que no vuelque con los 600 gramos del micro), mientras que para un SM57 frontal basta un pie estándar de jirafa o una pinza de percusión firme."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu micrófono Shure en Amazon",
+    "paragraphs": [
+      "Fíjate primero en si tu prioridad es la comodidad logística o la separación en mezcla. Si tocas en sitios diferentes cada fin de semana y no quieres cargar con pies de micro ni depender de técnicos externos, el Shure Beta 91A amortiza su precio en pocos bolos gracias a su consistencia.",
+      "Si prefieres empezar gastando alrededor de 100–130 € y buscas un micrófono versátil que también te sirva para congas, bongós, amplificadores de guitarra o voces de apoyo, el Shure SM57 es la compra más inteligente. Y ten precaución con ofertas sospechosamente baratas de vendedores no autorizados: el SM57 y el Beta 91A son modelos muy imitados, por lo que conviene comprar siempre en la tienda oficial de Shure o distribuidores verificados dentro de Amazon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor micrófono Shure para cajón si solo puedo comprar uno?",
+      "answer": "El Shure Beta 91A es con diferencia la mejor opción de micrófono único. Va apoyado dentro del cajón sin pie y recoge tanto el grave de la caja como el chasquido de los bordones con un balance profesional."
+    },
+    {
+      "question": "¿Sirve el Shure SM57 para grabar bongós y congas?",
+      "answer": "Sí, es uno de los estándares más utilizados tanto en directo como en estudio. Soportar presiones sonoras altísimas, resalta el golpe seco de la mano sobre el cuero y reduce el riesgo de acoples frente a otros instrumentos."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Shure PGA52 y el Beta 52A?",
+      "answer": "El Beta 52A baja hasta los 20 Hz con mayor definición de subgrave, tiene patrón supercardioide (aísla más que el cardioide del PGA52) y un cuerpo más pesado y resistente pensado para giras exigentes."
+    },
+    {
+      "question": "¿Necesito antipop o espuma para el Shure Beta 91A dentro del cajón?",
+      "answer": "No necesitas antipop, pero sí es muy recomendable colocar una lámina fina de goma EVA o espuma debajo del micrófono para aislar las vibraciones mecánicas si tocas sobre tarimas de madera hueca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "como-microfonear-cajon-1-vs-2-microfonos",
+    "mejores-bongos-calidad-precio"
+  ]
+}

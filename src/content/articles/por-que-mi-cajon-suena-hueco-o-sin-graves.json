@@ -1,0 +1,144 @@
+{
+  "id": 74,
+  "slug": "por-que-mi-cajon-suena-hueco-o-sin-graves",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-escobillas-accesorios",
+  "title": "Por Qué mi Cajón Suena Hueco o sin Graves (y Cómo Mejorarlo)",
+  "metaDescription": "Guía práctica sobre por que mi cajon suena hueco sin graves: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "por que mi cajon suena hueco sin graves",
+  "secondaryKeywords": [
+    "por que mi",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre por que mi cajon suena hueco sin graves",
+  "amazonBrandsModels": [
+    "Meinl Jumbo Bass SUBCAJ5WN"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón flamenco / peruano acústico (diagnóstico de graves)",
+    "woodOrMaterial": "Tapa de 2,8–3,5 mm y cuerpo de abedul, MDF o pino",
+    "snareSystem": "Cuerdas en V, bordonera de caja o sin bordón (peruano)",
+    "dimensions": "Boca trasera de 11–13 cm de diámetro",
+    "tuningTip": "Comprueba primero los tornillos de la parte superior e inferior de la tapa: una tapa demasiado apretada en la zona baja ahoga el movimiento del grave."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu cajón suena hueco, acartonado o sin graves, casi siempre se debe a cuatro causas: estás golpeando demasiado abajo o con la mano rígida sin dejar rebotar la tapa, la pared trasera está pegada a una superficie o muy abierta al aire sin rebote, los tornillos inferiores de la tapa están apretados en exceso, o la bordonera vibra suelta robando cuerpo. Ajustar tu postura, separar el cajón a 30–50 cm de una pared y aflojar ligeramente la zona baja de la tapa recupera al instante el grave.",
+  "products": [
+    {
+      "name": "Meinl Jumbo Bass SUBCAJ5WN",
+      "badge": "Referencia en proyección subgrave",
+      "bestFor": "Percusionistas que buscan un grave profundo y envolvente imposible de lograr en cajones estrechos",
+      "category": "Cajón acústico de graves reforzados",
+      "woodOrMaterial": "Cuerpo extragrande de MDF resonante con tapa frontal de nogal americano",
+      "snareSystem": "Bordoneras internas ajustadas para no invadir el registro grave",
+      "priceRange": "175 € – 220 €",
+      "keySpecs": [
+        "Boca de graves orientada hacia delante (Subwoofer port) que proyecta el grave hacia el público",
+        "Caja de resonancia sobredimensionada para bajar la frecuencia fundamental del bombo",
+        "Tapa de nogal de respuesta cálida con esquinas superiores ajustables",
+        "Patas de goma gruesa que aíslan el cajón de vibraciones parásitas del suelo"
+      ],
+      "pros": [
+        "Grave enorme incluso en espacios abiertos donde otros cajones suenan delgados",
+        "La salida frontal evita depender de una pared trasera para tener cuerpo",
+        "Muy buena separación entre el golpe grave y el chasquido agudo"
+      ],
+      "cons": [
+        "Más ancho y pesado que un cajón flamenco tradicional",
+        "Requiere una funda amplia específica para medidas jumbo"
+      ],
+      "analysis": "Cuando un percusionista siente que su cajón suena hueco, muchas veces el problema es acústico y de volumen de aire interno. El Meinl Jumbo Bass SUBCAJ5WN resuelve esa carencia desde el diseño: amplía la cámara de resonancia y sustituye el agujero trasero tradicional por un puerto acústico frontal tipo bass-reflex. Al proyectar el aire hacia delante, el propio músico y el público escuchan un grave mucho más lleno, sin necesidad de arrimarse a una pared ni de forzar la muñeca. Es una referencia excelente si tocas al aire libre o acompañando guitarras acústicas con mucho cuerpo.",
+      "queryES": "Meinl Jumbo Bass SUBCAJ5WN",
+      "queryUS": "Meinl Percussion SUBCAJ5WN Jumbo Bass Subwoofer Cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Causa 1: Técnica de golpeo y punto dulce del grave",
+      "paragraphs": [
+        "Antes de culpar a la madera del cajón, observa dónde y cómo cae tu mano. Muchos principiantes golpean el grave justo en el centro geométrico de la tapa o incluso más abajo, cerca del suelo. En la zona inferior la tapa está atornillada al bastidor y apenas puede flexionarse; golpear ahí produce un sonido duro, seco y sin profundidad.",
+        "El verdadero punto dulce del grave suele estar un poco por encima de la mitad de la tapa (aproximadamente a un palmo del borde superior). Golpea con la palma relajada y los dedos planos, retirando la mano al instante tras el impacto para no frenar la vibración de la madera. Si dejas la mano pegada, ahogas la onda grave y solo escuchas el golpe hueco del plástico o el contrachapado."
+      ]
+    },
+    {
+      "heading": "Causa 2: La acústica de la habitación y la pared trasera",
+      "paragraphs": [
+        "El cajón funciona como un altavoz acústico: la tapa delantera genera el ataque y el agujero trasero expulsa la onda de baja frecuencia. Si tocas en medio de un salón grande, al aire libre o sobre una alfombra gruesa que absorbe el sonido, las ondas graves se dispersan y tu oído solo percibe el sonido seco frontal.",
+        "Haz la prueba ahora mismo: sitúa la espalda del cajón a unos 35–45 centímetros de una pared sólida o una esquina. Al rebotar la onda trasera contra la pared, el grave gana peso y redondez al instante. En cambio, si lo pegas demasiado (a menos de 10 cm), el aire se ahoga y el sonido vuelve a sonar comprimido."
+      ],
+      "callout": {
+        "label": "Diagnóstico rápido en 10 segundos",
+        "text": "Si tu cajón suena hueco en el salón, acércate a una esquina de la habitación manteniendo 40 cm de distancia detrás de la boca. Si de pronto aparecen los graves, tu cajón está sano: el problema era solo la acústica abierta del lugar."
+      }
+    },
+    {
+      "heading": "Causa 3: Tensión excesiva de la tapa o bordonera desajustada",
+      "paragraphs": [
+        "En muchos cajones económicos o recién salidos de fábrica, los tornillos de la mitad inferior y los laterales vienen apretados al máximo. Una tapa demasiado comprimida contra el marco no puede respirar ni mover aire hacia la boca trasera. Aflojar un cuarto o medio giro los tornillos centrales laterales (nunca los de las esquinas hasta que bailen) suele liberar un grave mucho más elástico.",
+        "Por otro lado, si los bordones o cuerdas internas rozan demasiado flojo contra la tapa, cada golpe grave arrastra un zumbido metálico continuo que enmascara la nota fundamental y da sensación de caja vacía. Ajusta la tensión de las cuerdas o pega un pequeño trozo de velcro o espuma suave en la parte media-baja de la bordonera si vibra en exceso."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico: síntomas, causas y solución inmediata",
+      "paragraphs": [
+        "Identifica exactamente qué escuchas al golpear tu cajón para aplicar el ajuste correcto sin desmontar piezas innecesarias."
+      ],
+      "table": {
+        "caption": "Guía de solución rápida para cajones sin graves o con sonido hueco",
+        "headers": ["Síntoma que escuchas", "Causa más probable", "Solución práctica"],
+        "rows": [
+          ["Suena a «caja de cartón» sin peso", "Golpe demasiado bajo o mano que se queda pegada", "Sube el impacto 4–5 cm hacia el centro-alto y rebota la palma al instante"],
+          ["Tiene ataque pero cero subgrave", "Entorno abierto al aire libre o alfombra muy gruesa", "Coloca el cajón sobre suelo duro a 35–45 cm de una pared trasera"],
+          ["Grave ahogado y tapa muy dura", "Tornillos inferiores y medios demasiado apretados", "Afloja media vuelta los tornillos medios-bajos de la tapa"],
+          ["Zumbido hueco que tapa el bombo", "Bordonera suelta o cuerdas mal apoyadas", "Tensa ligeramente las cuerdas internas o coloca un apagador suave"],
+          ["Falta de cuerpo incluso cerca de pared", "Cajón muy estrecho o tapa demasiado gruesa (>4 mm)", "Usa microfonía trasera (ej. Shure Beta 91A) o valora un modelo de cámara amplia"]
+        ]
+      }
+    },
+    {
+      "heading": "Trucos caseros seguros para ganar cuerpo sin dañar el cajón",
+      "paragraphs": [
+        "Si tras mejorar la técnica y la ubicación tu cajón sigue sonando algo fino porque es un modelo económico o compacto de viaje, puedes aplicar pequeños trucos reversibles. Colocar una toalla fina doblada o un pequeño cojín ligero en la base interior del cajón (sin tapar la boca trasera ni tocar la tapa frontal) reduce las reflexiones internas agudas que generan el sonido «a hueco».",
+        "También ayuda revisar las patas de goma: si están desgastadas o el cajón apoya directamente madera contra madera sobre una tarima hueca, el suelo vibra fuera de fase y resta definición al grave. Unas patas de goma blanda nuevas aíslan la caja y devuelven pegada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Poner un cojín o espuma dentro del cajón mejora los graves?",
+      "answer": "Sí, si se coloca en la base sin tocar la tapa ni bloquear el agujero trasero. No añade graves mágicos, pero absorbe resonancias agudas internas («sonido a caja vacía») haciendo que el grave percibido suene más limpio y definido."
+    },
+    {
+      "question": "¿Influye el grosor de la tapa en que el cajón suene sin graves?",
+      "answer": "Mucho. Una tapa de más de 4 mm resulta rígida y necesita golpes muy fuertes para vibrar en bajas frecuencias, mientras que una tapa de abedul de 2,8 a 3,2 mm responde con graves llenos incluso tocando suave."
+    },
+    {
+      "question": "¿Por qué mi cajón suena genial en mi cuarto pero hueco en la calle?",
+      "answer": "En tu cuarto las paredes devuelven las ondas graves que salen por la boca trasera. En la calle no hay paredes donde rebotar, por lo que el grave se disipa. En exteriores ayuda colocar una funda rígida o un panel detrás a 40 cm."
+    },
+    {
+      "question": "¿Puedo agrandar el agujero trasero para sacar más graves?",
+      "answer": "No es recomendable. La boca trasera está calculada en relación al volumen interno de la caja (principio de resonador Helmholtz). Agrandarla sin criterio suele subir la frecuencia de resonancia y dejar el cajón aún más agudo y hueco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-mochilas-para-cajon",
+    "mejores-escobillas-rods-accesorios-cajon",
+    "meinl-mdlx-cjb-funda-deluxe-cajon",
+    "schlagwerk-ta12-mochila-cajon",
+    "mejores-bongos-calidad-precio"
+  ]
+}

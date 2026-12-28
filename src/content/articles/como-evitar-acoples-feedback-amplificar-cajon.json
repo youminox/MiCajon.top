@@ -1,0 +1,200 @@
+{
+  "id": 76,
+  "slug": "como-evitar-acoples-feedback-amplificar-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Evitar Acoples (Feedback) al Amplificar un Cajón en Bares",
+  "metaDescription": "Guía práctica sobre como evitar acoples feedback cajon directo: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "como evitar acoples feedback cajon directo",
+  "secondaryKeywords": [
+    "como evitar acoples",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como evitar acoples feedback cajon directo",
+  "amazonBrandsModels": [
+    "Sennheiser e 901"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Sonorización en directo para cajón acústico y electroacústico",
+    "woodOrMaterial": "Caja resonante de madera con boca trasera (frecuencias críticas entre 80 Hz y 250 Hz)",
+    "snareSystem": "Captación dual (micrófono de superficie/bombo + condensador o piezo) con control de fase",
+    "dimensions": "Distancia recomendada de micro trasero: 5 a 15 cm fuera del plano de la boca",
+    "tuningTip": "Aplica siempre un filtro paso alto (HPF) entre 45 Hz y 60 Hz y evita apuntar el monitor de suelo directamente hacia la boca trasera del cajón."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar acoples (feedback) al amplificar un cajón en bares y salas pequeñas, coloca el micrófono de superficie dentro sobre una espuma o sitúa el dinámico justo al borde de la boca trasera sin apuntar hacia los monitores, activa un filtro paso alto entre 45 y 60 Hz, recorta el pico resonante de la madera entre 110 y 160 Hz con un Q estrecho y mantén los altavoces de PA siempre por delante de tu posición.",
+  "products": [
+    {
+      "name": "Sennheiser e 901",
+      "badge": "Estándar anti-acople para interior de cajón",
+      "bestFor": "Directos en bares y salas con monitores de suelo cercanos donde un micro con pie se acopla con facilidad",
+      "category": "Micrófono de superficie (Boundary) semicardioide",
+      "woodOrMaterial": "Carcasa metálica ultrarresistente con base amortiguada antideslizante",
+      "snareSystem": "Cápsula de condensador semicardioide calibrada para alta presión sonora (SPL)",
+      "priceRange": "240 € – 285 €",
+      "keySpecs": [
+        "Patrón polar semicardioide que rechaza el sonido proveniente de detrás y de los laterales",
+        "No requiere soporte ni pie de micrófono: se apoya directamente dentro del cajón",
+        "Preamplificador integrado (requiere alimentación Phantom 48V, sin adaptadores externos)",
+        "Respuesta en frecuencia de 20 Hz a 20 kHz con realce natural en ataque y grave"
+      ],
+      "pros": [
+        "Aislamiento físico superior frente a monitores de escenario y guitarras acústicas cercanas",
+        "Elimina tropiezos con pies de micro en escenarios estrechos de bar",
+        "Capta tanto el cuerpo del grave como el chasquido interno con una sola señal"
+      ],
+      "cons": [
+        "Requiere mesa de mezclas o previo con Phantom +48V disponible",
+        "Si el suelo del escenario vibra mucho, conviene colocarlo sobre un trozo fino de espuma acústica"
+      ],
+      "analysis": "El Sennheiser e 901 resuelve de raíz el problema más común al microfonear un cajón en locales pequeños: la cercanía de los monitores y la baja ganancia antes de acople de los micros externos. Al ir tumbado dentro de la caja sobre un pequeño cojín o espuma, las propias paredes del cajón actúan como pantalla física frente al ruido ambiente del bar y las cuñas de monitorización. Su patrón semicardioide enfoca la captación hacia la tapa frontal, entregando un grave seco y un ataque definido sin necesidad de ecualizaciones extremas que disparen la realimentación.",
+      "queryES": "Sennheiser e 901",
+      "queryUS": "Sennheiser e 901"
+    },
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Alternativa con selector de contorno",
+      "bestFor": "Técnicos de sonido que alternan entre cajón y bombo y buscan recorte de medios integrado",
+      "category": "Micrófono de superficie de condensador",
+      "woodOrMaterial": "Chasis de metal fundido de perfil bajo",
+      "snareSystem": "Cápsula semicardioide con conmutador de contorno de medios (400 Hz)",
+      "priceRange": "255 € – 305 €",
+      "keySpecs": [
+        "Interruptor integrado que atenúa ligeramente en torno a 400 Hz para limpiar el sonido de caja cerrada",
+        "Soporta niveles de presión sonora altísimos hasta 155 dB SPL",
+        "Conexión XLR directa en el cuerpo del micrófono",
+        "Excelente rechazo fuera de eje para reducir sangrado de otros instrumentos"
+      ],
+      "pros": [
+        "El selector de contorno reduce de inmediato la resonancia acartonada típica de un cajón cerrado",
+        "Construcción prácticamente indestructible para giras y bolos semanales",
+        "Gran consistencia de respuesta incluso si te mueves al tocar"
+      ],
+      "cons": [
+        "Precio ligeramente superior al de un dinámico convencional de bombo",
+        "En cajones con bordonera muy suave puede requerir algo de realce en 5–8 kHz"
+      ],
+      "analysis": "El Shure Beta 91A comparte formato de superficie con el e 901, pero suma un conmutador físico muy práctico cuando tocas en bares con mesas de mezclas sencillas sin ecualizador paramétrico completo. Activar su contorno integrado limpia la zona media-grave donde el cajón suele sonar a cartón, permitiendo subir más el fader de volumen antes de que aparezca el temido zumbido de acople.",
+      "queryES": "Shure Beta 91A",
+      "queryUS": "Shure Beta 91A"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se acopla un cajón en bares y salas pequeñas",
+      "paragraphs": [
+        "El cajón flamenco o peruano no es un instrumento sólido como una guitarra eléctrica: es una caja hueca con una boca trasera de unos 12 centímetros que funciona exactamente como un resonador Helmholtz. Cuando el sonido de los altavoces de PA o del monitor de suelo entra por esa boca o golpea la tapa frontal, hace vibrar el aire interior y la propia madera, devolviendo esa energía al micrófono en un bucle infinito.",
+        "En bares pequeños el problema se agrava por tres factores simultáneos: los altavoces suelen estar muy cerca de los músicos, las paredes duras de ladrillo o cristal rebotan las frecuencias graves hacia el escenario, y muchos percusionistas colocan el micrófono demasiado lejos de la madera, obligando al técnico a subir la ganancia del previo hasta el límite."
+      ]
+    },
+    {
+      "heading": "Colocación del micrófono y ubicación respecto a la PA",
+      "paragraphs": [
+        "La primera línea de defensa contra el feedback es física, no electrónica. Antes de tocar un solo botón de la mesa de mezclas, asegúrate de que los altavoces principales (PA) estén físicamente por delante del plano de tu cajón y orientados hacia el público, nunca apuntando en diagonal hacia tu espalda. Si usas monitor de suelo (cuña), colócalo ligeramente ladeado hacia un costado para que apunte a tus oídos y no directamente a la boca trasera.",
+        "Respecto al micrófono, si utilizas un dinámico de bombo convencional (como un Shure Beta 52A o AKG D112), evita meterlo completamente dentro de la boca trasera salvo que busques un grave muy hinchado y difícil de controlar. Lo ideal es situarlo justo en el plano de salida o unos 5 centímetros por fuera, apuntando ligeramente hacia el interior superior. Si tocas en un local muy reverberante, un micrófono de superficie (boundary) apoyado dentro sobre una gomaespuma fina ofrece mucha mayor estabilidad."
+      ],
+      "callout": {
+        "label": "Regla de oro con el monitor",
+        "text": "Si puedes escuchar el cajón de forma acústica natural en el escenario, pide que retiren por completo tu cajón del monitor de suelo (o déjalo al mínimo). El 80 % de los acoples graves en bares nacen de enviar el cajón por la cuña que apunta directo a su propia tapa."
+      }
+    },
+    {
+      "heading": "Tabla de frecuencias problemáticas de acople en el cajón",
+      "paragraphs": [
+        "Cada cajón y cada sala tienen su propia frecuencia de resonancia, pero el comportamiento acústico de la madera contrachapada suele concentrar los problemas en bandas muy concretas. Identificar qué tipo de acople estás escuchando te permite recortar solo 3 o 4 dB con un filtro estrecho (Q alto) en lugar de destruir todo el cuerpo del instrumento."
+      ],
+      "table": {
+        "caption": "Guía rápida de ecualización anti-feedback para cajón en directo",
+        "headers": [
+          "Banda de frecuencia",
+          "Síntoma en la sala",
+          "Causa habitual",
+          "Acción recomendada en mesa"
+        ],
+        "rows": [
+          [
+            "20 Hz – 50 Hz",
+            "Retumbo sordo continuo (rumble)",
+            "Vibración de tarima y subgraves de sala",
+            "Activar Filtro Paso Alto (HPF) a 50 Hz"
+          ],
+          [
+            "95 Hz – 145 Hz",
+            "Zumbido grave sostenido ('booom')",
+            "Resonancia natural de la boca trasera",
+            "Recorte estrecho (Q 4–6) de -3 a -5 dB"
+          ],
+          [
+            "250 Hz – 400 Hz",
+            "Sonido acartonado o a 'caja de zapatos'",
+            "Reflexión interna y exceso en pastilla piezo",
+            "Atenuación suave de -2 a -4 dB"
+          ],
+          [
+            "2,5 kHz – 5 kHz",
+            "Pitido agudo o chasquido metálico",
+            "Micro de condensador frontal frente a monitor",
+            "Alejar cuña o recortar 2–3 dB en banda"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cajón con micrófono vs. cajón electroacústico con piezo",
+      "paragraphs": [
+        "Si tocas habitualmente en bares estrechos donde el público está a un metro de la banda y no hay técnico de sonido fijo, un cajón electroacústico con pastilla piezoeléctrica integrada reduce drásticamente el riesgo de acople frente a un micrófono de condensador externo. Al captar la vibración directa de la tapa de madera y no el aire de la sala, tolera niveles de volumen muy superiores cerca de los altavoces.",
+        "No obstante, las pastillas piezo también pueden acoplarse en frecuencias medias-graves si la presión sonora del local hace vibrar toda la tapa frontal como un altavoz pasivo. En esos casos, insertar un tapón de espuma acústica parcial en la boca trasera (o invertir la fase con el botón Phase Invert de la caja DI o de la mesa) suele cortar el bucle de realimentación al instante."
+      ],
+      "bullets": [
+        "Prueba siempre el botón de inversión de fase (Ø) durante la prueba de sonido: a veces un simple cambio de polaridad elimina el acople grave.",
+        "Evita comprimir en exceso el canal del cajón en directo: un compresor con mucho gain de salida (makeup gain) reduce el margen antes de feedback.",
+        "Si usas dos micrófonos (trasero + frontal), mantén la regla 3:1 de distancia o alinea sus fases para no perder grave y tener que compensar subiendo volumen."
+      ]
+    },
+    {
+      "heading": "Checklist de prueba de sonido en 3 minutos",
+      "paragraphs": [
+        "Antes de empezar el concierto, sigue un orden lógico para no perder tiempo ni asustar al público con pitidos. Empieza siempre con la ganancia del canal moderada y el ecualizador plano, activa primero el filtro paso alto a 50 Hz y sube el fader poco a poco mientras golpeas el grave con la intensidad real que usarás en el tema más fuerte del repertorio.",
+        "Si notas que la nota grave se queda sonando un segundo después de retirar la mano de la tapa, estás justo al borde del acople. En lugar de bajar todo el volumen general, barre despacio entre 100 Hz y 160 Hz con un filtro estrecho hasta localizar la frecuencia exacta que 'canta' y atenúala 4 dB. Con ese simple ajuste ganarás margen de volumen limpio para toda la noche."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve tapar la boca trasera del cajón con una manta para evitar acoples?",
+      "answer": "Rellenar el interior con demasiada espuma o tela mata el grave natural del cajón. Es mucho mejor colocar únicamente un pequeño trozo de espuma acústica en la base para apoyar un micro de superficie o usar un anillo amortiguador parcial, manteniendo libre la salida de aire."
+    },
+    {
+      "question": "¿Por qué se acopla más el cajón cuando uso un micrófono de condensador?",
+      "answer": "Los micrófonos de condensador tienen mayor sensibilidad y captan un rango de frecuencias más amplio a mayor distancia. En escenarios ruidosos o con monitores cerca, recogen mucha señal ambiental de la sala, lo que reduce el margen de ganancia antes del acople."
+    },
+    {
+      "question": "¿Ayuda usar una puerta de ruido (noise gate) contra el feedback?",
+      "answer": "Una puerta de ruido mantiene el canal cerrado mientras no tocas, evitando zumbidos entre canciones, pero en el instante en que golpeas el cajón y la puerta se abre, el acople volverá a sonar si la frecuencia problemática sigue sin ecualizarse."
+    },
+    {
+      "question": "¿Qué hago si el bar solo tiene una mesa pequeña sin ecualizador paramétrico?",
+      "answer": "Activa el botón Low Cut (HPF) si el canal lo incluye, baja ligeramente el potenciómetro de graves (Low) si hay retumbo, coloca el micro de superficie dentro del cajón y pide que tu canal no vaya al monitor cercano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

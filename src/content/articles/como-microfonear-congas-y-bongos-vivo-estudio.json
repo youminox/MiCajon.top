@@ -1,0 +1,173 @@
+{
+  "id": 124,
+  "slug": "como-microfonear-congas-y-bongos-vivo-estudio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Microfonear Congas y Bongós en Vivo sin Golpear la Cápsula",
+  "metaDescription": "Guía práctica sobre como microfonear congas y bongos correctamente: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "como microfonear congas y bongos correctamente",
+  "secondaryKeywords": [
+    "como microfonear congas",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como microfonear congas y bongos correctamente",
+  "amazonBrandsModels": [
+    "Sennheiser e 604"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Microfonía de percusión afrocaribeña (Quinto, Conga, Tumba y Bongós)",
+    "woodOrMaterial": "Micrófonos dinámicos compactos de pinza o condensadores de diafragma pequeño",
+    "snareSystem": "Patrón cardioide/supercardioide con rechazo fuera de eje",
+    "dimensions": "Distancia segura de 8 a 14 cm sobre el aro en ángulo de 45°",
+    "tuningTip": "Apunta la cápsula hacia el punto medio entre el centro y el borde del parche, nunca perpendicular a la trayectoria de las manos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para microfonear congas y bongós sin golpear la cápsula ni perder pegada, sitúa el micrófono entre 8 y 12 cm por encima del aro superior —fuera del arco de movimiento de las muñecas— e inclínalo en un ángulo de 45° apuntando hacia el centro-borde del parche. En directo, un dinámico compacto con pinza de aro como el Sennheiser e 604 minimiza tropiezos y acoples.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Sennheiser e 604",
+      "badge": "Estándar de Directo con Pinza",
+      "bestFor": "Captar congas y bongós en escenarios con espacio reducido sin riesgo de golpear pies de micro",
+      "woodOrMaterial": "Cuerpo compacto de fibra de vidrio reforzada resistente a impactos",
+      "snareSystem": "Cápsula dinámica cardioide con soporte de clip integrado para el aro",
+      "priceRange": "125 € - 148 € (unidad)",
+      "keySpecs": [
+        "Soporta más de 160 dB SPL sin distorsionar ante slaps intensos",
+        "Respuesta de 40 Hz a 18 kHz con leve realce en presencia",
+        "Pinza integrada que se sujeta directamente al aro o tensor",
+        "Perfil ultracorto de 59 mm y apenas 60 gramos de peso"
+      ],
+      "pros": [
+        "Ahorra pies de micro en escenarios pequeños y evita vibraciones del suelo",
+        "Resiste algún roce accidental sin averiarse gracias a su carcasa reforzada",
+        "Aislamiento cardioide muy limpio respecto a platos o monitores cercanos"
+      ],
+      "cons": [
+        "En algunos aros gruesos de conga tipo comfort curve la pinza entra justa y requiere fijarse en la varilla del tensor",
+        "No ofrece el detalle aéreo de un condensador en grabaciones de estudio"
+      ],
+      "analysis": "El Sennheiser e 604 es el favorito de técnicos de directo para sonorizar congas y bongós cuando el escenario está apretado. Su tamaño diminuto permite dejarlo en el borde posterior del aro sin invadir el espacio donde caen las palmas ni estorbar al cambiar rápido entre el quinto y la conga. Aunque está calibrado originalmente para timbales de batería, su ligero empuje en agudos ayuda a que el slap de las congas y el repique del macho en los bongós atraviesen la mezcla con claridad sin necesidad de forzar la ganancia del previo.",
+      "queryES": "Sennheiser e 604 microfono",
+      "queryUS": "Sennheiser e 604 microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los percusionistas golpean los micrófonos y cómo evitarlo",
+      "paragraphs": [
+        "A diferencia de un timbal de batería donde la baqueta describe un arco vertical predecible, tocar congas y bongós implica movimientos amplios de antebrazo, rotaciones de muñeca para el talón-punta y desplazamientos laterales rápidos entre dos o tres tambores. Cuando un técnico coloca un micrófono demasiado bajo (a 3 o 4 cm del parche) o invadiendo el tercio interior del aro, tarde o temprano los nudillos o la palma terminan impactando contra la rejilla.",
+        "La regla de seguridad ergonómica consiste en ubicar la cápsula siempre en el cuadrante posterior del tambor (a las 12 en punto respecto al percusionista), manteniendo la punta del micrófono por detrás del plano vertical del aro o elevada entre 8 y 12 cm. A esa altura y en ángulo de 45°, la cápsula sigue estando en el eje óptimo de proyección del parche, pero completamente fuera de la zona de barrido de las manos."
+      ],
+      "callout": {
+        "label": "Consejo de seguridad en prueba de sonido",
+        "text": "Antes de fijar los tornillos de la jirafa o la pinza, pide al conguero que haga un par de slaps fuertes y un cambio rápido de conga a tumba. Si su mano pasa a menos de 3 cm del micro, súbelo un par de centímetros."
+      }
+    },
+    {
+      "heading": "Un micrófono compartido vs un micrófono por tambor (Regla 3:1)",
+      "paragraphs": [
+        "En escenarios modestos o cuando faltan canales en la mesa, es habitual microfonear dos congas con un único micrófono situado en el centro entre ambos parches, a unos 18-25 cm de altura. Este método funciona bien para estilos acústicos suaves porque ofrece una imagen natural sin problemas de fase, aunque entrega menos definición individual si el quinto y la tumba tienen volúmenes muy distintos.",
+        "Cuando colocas un micrófono dedicado para cada conga, debes respetar la regla acústica 3:1: la distancia entre un micrófono y el tambor vecino debe ser al menos tres veces mayor que la distancia entre ese micrófono y su propio parche. Si cada cápsula está a 10 cm de su parche, procura que los micrófonos queden separados al menos 30 cm entre sí para evitar cancelaciones de fase que adelgazan el sonido grave."
+      ],
+      "bullets": [
+        "Un solo micro entre dos congas: usa un condensador cardioide o un Shure SM57 centrado a 20 cm de altura.",
+        "Dos micros (uno por conga): apúntalos ligeramente hacia fuera (en divergencia) para maximizar el rechazo entre ambos.",
+        "Tres congas (Quinto, Conga, Tumba): utiliza tres micros iguales (como tres e 604 o tres SM57) para mantener coherencia tímbrica al panearlos."
+      ]
+    },
+    {
+      "heading": "Microfonía específica para bongós: el macho y la hembra",
+      "paragraphs": [
+        "Al ser dos tambores pequeños unidos por un puente central de madera, los bongós casi siempre se captan con un único micrófono, salvo en grabaciones de estudio donde se busque un paneo estéreo extremo. Sitúa el micrófono sobre el puente central, a una altura de 15 a 20 cm por encima de los parches y apuntando hacia abajo con una ligera inclinación hacia el bongó más grande (la hembra) si notas que el macho agudo sobresale demasiado en volumen.",
+        "Ten especial cuidado con los transitorios del bongó: un repique seco con los dedos sobre un parche muy tenso genera picos de presión sonora muy rápidos que pueden saturar el previo de la mesa si ajustas la ganancia con golpes suaves. Realiza siempre el ajuste de ganancia pidiendo al músico que toque su pasaje más fuerte."
+      ]
+    },
+    {
+      "heading": "Tabla de distancias, ángulos y ecualización base (vivo vs estudio)",
+      "paragraphs": [
+        "Usa esta tabla de referencia para partir de una configuración limpia tanto en sonorizaciones en directo como en sesiones de grabación."
+      ],
+      "table": {
+        "caption": "Guía de colocación y ajuste inicial para congas y bongós",
+        "headers": [
+          "Instrumento",
+          "Altura y ángulo",
+          "Filtro Paso Alto (HPF)",
+          "Ajuste EQ orientativo"
+        ],
+        "rows": [
+          [
+            "Quinto / Conga (vivo)",
+            "8-10 cm sobre aro a 45° hacia centro-borde",
+            "80 - 100 Hz",
+            "Recorte suave 300-400 Hz (-3 dB); ligero realce 3-5 kHz"
+          ],
+          [
+            "Tumba (vivo)",
+            "10-12 cm sobre aro a 45° hacia el centro",
+            "60 - 75 Hz",
+            "Realce suave 90-120 Hz (+2 dB); limpiar 250 Hz si emborrona"
+          ],
+          [
+            "Bongós (1 micro central)",
+            "15-20 cm sobre el puente central a 45°",
+            "120 - 150 Hz",
+            "Controlar 1-2 kHz si suenan nasales; aire suave en 8 kHz"
+          ],
+          [
+            "Congas en estudio (par)",
+            "20-30 cm con condensador de diafragma pequeño",
+            "70 - 80 Hz",
+            "Mínima EQ; considerar un dinámico abajo para reforzar subgrave"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Pinzas de aro frente a pies de micro con jirafa",
+      "paragraphs": [
+        "Las pinzas que se acoplan directamente al aro o a los tensores del tambor son la solución más limpia visualmente y eliminan la posibilidad de tropezar con patas de trípode en tarimas pequeñas. Además, si el percusionista toca de pie y mueve ligeramente las congas al bailar o inclinarse, el micrófono acompaña el movimiento manteniendo constante la distancia al parche.",
+        "No obstante, en estudio o en escenarios muy tranquilos, los pies de micrófono independientes con buena suspensión elástica (shockmount) siguen ofreciendo una ventaja acústica: aíslan la cápsula de las vibraciones mecánicas que transmite el propio casco de madera o fibra al recibir golpes fuertes, evitando ruidos graves parásitos en la señal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner un micrófono debajo de la conga en la boca inferior?",
+      "answer": "En congas apoyadas en soportes de cesta elevados, colocar un micrófono dinámico abajo recoge un grave muy potente, pero suele sonar excesivamente hueco y retumbante sin nada de slap. Solo es recomendable como micrófono secundario de refuerzo combinado con uno superior."
+    },
+    {
+      "question": "¿Qué micrófono es mejor para congas en directo: dinámico o condensador?",
+      "answer": "Para directo en salas con monitores y batería cerca, el dinámico cardioide (Sennheiser e 604, Shure SM57 o Beta 56A) es más seguro frente a acoples y golpes. En escenarios grandes bien controlados o en estudio, un condensador de diafragma pequeño aporta mayor naturalidad."
+    },
+    {
+      "question": "¿Cómo evito que los slaps de las congas saturen la mesa de mezclas?",
+      "answer": "Ajusta la ganancia (gain) del previo pidiendo al percusionista que ejecute sus slaps más fuertes hasta que el medidor marque alrededor de -6 dBFS, y añade un compresor rápido con ratio 3:1 o 4:1 solo para domar los picos extremos sin aplastar el tono abierto."
+    },
+    {
+      "question": "¿Puedo usar un solo micrófono para dos bongós?",
+      "answer": "Sí, es la práctica estándar tanto en vivo como en la mayoría de grabaciones. Colócalo centrado sobre el puente de unión a unos 15-20 cm de altura para equilibrar el sonido del macho y la hembra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

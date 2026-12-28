@@ -1,0 +1,175 @@
+{
+  "id": 188,
+  "slug": "como-preparar-prueba-sonido-soundcheck-cajonero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Hacer tu Prueba de Sonido (Soundcheck) como Cajonero",
+  "metaDescription": "Guía práctica sobre prueba de sonido soundcheck cajon consejos: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "prueba de sonido soundcheck cajon consejos",
+  "secondaryKeywords": [
+    "prueba de sonido",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre prueba de sonido soundcheck cajon consejos",
+  "amazonBrandsModels": [
+    "Shure Beta 91A"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Protocolo de prueba de sonido en directo para cajón flamenco y peruano",
+    "woodOrMaterial": "Sonorización con micro de superficie interno, pareja dinámico+condensador o pastilla",
+    "snareSystem": "Separación de frecuencias: subgrave/grave (60–120 Hz) y chasquido de bordón (3–6 kHz)",
+    "dimensions": "Distancia micro trasero: 5–12 cm de la boca · Micro delantero: 15–30 cm en ángulo",
+    "tuningTip": "Toca en el soundcheck con la misma intensidad dinámica real del concierto; si pruebas flojo, el técnico comprimirá de más y luego saturarás."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ],
+  "directAnswer": "Una buena prueba de sonido como cajonero se resuelve en cinco minutos si sigues un orden lógico: revisa primero la estabilidad del suelo y la afinación de los bordones, coloca el micrófono sin invadir el espacio de tus manos o pies, pide al técnico que ajuste la ganancia tocando primero graves y agudos por separado a volumen real de concierto, y solicita en tu monitor únicamente la mezcla limpia que necesitas para ir a tiempo sin realimentar los graves.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Estándar de Soundcheck",
+      "bestFor": "Conseguir un sonido completo y rápido en la prueba con un solo cable XLR y cero pies de micro estorbando",
+      "woodOrMaterial": "Cuerpo metálico fundido con base antideslizante para apoyar dentro del cajón",
+      "snareSystem": "Condensador semicardioide con selector de contorno de medios (flat / low-mid scoop)",
+      "priceRange": "240 - 280 EUR",
+      "keySpecs": [
+        "Se apoya directamente en el suelo interior del cajón sin necesitar pie de jirafa",
+        "Selector de respuesta integrado para recortar medios acartonados al instante",
+        "Soporta hasta 155 dB SPL sin distorsionar golpes graves fuertes",
+        "Capta grave trasero y ataque de bordones simultáneamente en un canal"
+      ],
+      "pros": [
+        "Ahorra muchísimo tiempo en pruebas rápidas y festivales con varios grupos",
+        "Elimina problemas de fase entre dos micrófonos distintos"
+      ],
+      "cons": [
+        "Requiere alimentación Phantom +48V en la mesa del local",
+        "Inversión alta si solo tocas en bares muy pequeños de forma ocasional"
+      ],
+      "analysis": "Llevar tu propio Shure Beta 91A a un bolo cambia por completo la actitud del técnico de sonido durante el soundcheck. En lugar de pelear con dos pies de micro en un escenario estrecho o lidiar con un micro de voz genérico que no baja de 100 Hz, simplemente metes el 91A por la boca trasera apoyado sobre una pequeña toalla o su base de goma, conectas el XLR y en treinta segundos tienes un grave profundo y un chasquido nítido listos para mezclar.",
+      "queryES": "Shure Beta 91A microfono cajon",
+      "queryUS": "Shure Beta 91A boundary microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Preparación previa antes de subir al escenario",
+      "paragraphs": [
+        "El éxito de un soundcheck empieza diez minutos antes de que el técnico abra tu canal. Lo primero es revisar el punto donde vas a sentarte: comprueba si el escenario es de tarima hueca (muy propensa a resonar en graves) o suelo sólido, y verifica que las cuatro patas de goma de tu cajón apoyen firmemente sin cojear.",
+        "Ajusta la tensión de las cuerdas o bordones al sonido de la sala antes de microfonear. En salas muy reverberantes conviene tensar ligeramente más las cuerdas para que el chasquido no se emborrone, y si llevas tu propio micrófono o pastilla de contacto, tenlo ya instalado o listo para conectar."
+      ]
+    },
+    {
+      "heading": "Colocación rápida del micrófono y errores de posición",
+      "paragraphs": [
+        "Cuando el local pone los micrófonos, es habitual ver técnicos de rock colocando un micro de bombo a ras de la boca trasera mirando recto hacia dentro, o un condensador delante apuntando justo donde pegan tus nudillos. Ambas posiciones dan problemas: el micro pegado a la boca trasera recoge un chorro de aire molesto en cada golpe grave, y el delantero demasiado cerca corre peligro de llevarse un golpe con la mano.",
+        "Pide amablemente colocar el micro trasero a unos 5–10 cm de distancia y ligeramente ladeado unos 30 grados respecto al centro del agujero. Si hay un segundo micro frontal para el ataque, ubícalo a 20–25 cm por debajo del borde superior, apuntando en diagonal hacia el tercio alto de la tapa para dejar libre el recorrido de tus manos y rodillas."
+      ],
+      "table": {
+        "caption": "Frecuencias clave en la mesa de mezclas durante el soundcheck de cajón",
+        "headers": [
+          "Banda de frecuencia",
+          "Qué aporta al cajón",
+          "Ajuste habitual en directo",
+          "Objetivo sonoro"
+        ],
+        "rows": [
+          [
+            "40 – 55 Hz (HPF)",
+            "Golpes de pie, tarima hueca y aire de boca",
+            "Filtro paso alto (cortar por debajo)",
+            "Limpiar bola de subgrave y evitar acoples"
+          ],
+          [
+            "80 – 110 Hz",
+            "Cuerpo y pegada del golpe grave central",
+            "Realce suave (+2 a +4 dB) si falta peso",
+            "Grave redondo con definición de bombo"
+          ],
+          [
+            "350 – 600 Hz",
+            "Sonido acartonado o a caja hueca",
+            "Recorte estrecho (-3 a -6 dB)",
+            "Separar el grave del agudo con claridad"
+          ],
+          [
+            "3,5 – 6 kHz",
+            "Chasquido de bordones y ataque de dedos",
+            "Realce suave (+2 dB) en micro frontal",
+            "Presencia sin herir el oído"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El orden exacto para probar dinámica sin volver loco al técnico",
+      "paragraphs": [
+        "Cuando el técnico te diga 'dame cajón', no empieces tocando un solo frenético de tres minutos ni des golpecitos tímidos con la yema de los dedos. El técnico necesita ajustar primero la ganancia de entrada (gain) evitando que la señal clipee en los picos.",
+        "Sigue esta secuencia clara de 30 segundos: da primero 8 o 10 golpes graves fuertes y constantes a volumen real de concierto; después, 8 o 10 golpes agudos en las esquinas superiores; y finalmente, toca un patrón completo alternando graves, agudos y notas fantasma suaves. Con esa muestra ordenada, el ingeniero ajusta ganancia, ecualización y compresión en la mitad de tiempo."
+      ],
+      "callout": {
+        "label": "Error clásico de principiante en directo",
+        "text": "Si pruebas con miedo y tocas al 60% de tu fuerza, el técnico subirá mucho la ganancia del previo. En cuanto empiece el primer tema y te vengas arriba tocando al 100%, el canal distorsionará y el monitor pitará."
+      }
+    },
+    {
+      "heading": "Qué pedir en tu monitor de suelo (cuña) para ir cómodo",
+      "paragraphs": [
+        "Muchos cajoneros piden 'mucho cajón en mi monitor' por inercia, y ese es el camino más rápido hacia el acople en escenarios pequeños. Al estar sentado encima del instrumento, ya escuchas el cuerpo acústico de tu cajón directamente por vibración; si metes demasiados graves de cajón por la cuña, crearás una bola sonora que tapará a la guitarra y a la voz.",
+        "Pide en tu monitor una referencia clara de la armonía y el pulso principal (guitarra acústica, bajo o voz principal) y solo un toque de los agudos de tu propio cajón si el escenario es muy ruidoso para distinguir bien los bordones."
+      ],
+      "bullets": [
+        "Prioridad 1 en cuña: instrumento armónico principal (guitarra/piano) y voz",
+        "Prioridad 2: bajo o contrabajo con los graves limpios para clavar el groove",
+        "Tu propio cajón: solo un punto ligero para oír el chasquido en salas ruidosas",
+        "Si usas in-ears: pide una pizca de ambiente de sala para no sentirte aislado"
+      ]
+    },
+    {
+      "heading": "Qué hacer si el escenario tiene poco tiempo (cambio rápido de banda)",
+      "paragraphs": [
+        "En festivales o noches con varios grupos, a veces no hay soundcheck completo sino un line-check de dos minutos sobre la marcha. En ese caso, lleva una alfombrilla pequeña o trozo de moqueta enrollada para colocar debajo del cajón y evitar que resbale, marca con cinta el punto donde va tu asiento y comunica al técnico si tu micro necesita Phantom +48V antes de subir.",
+        "Si trabajas con dos micrófonos (trasero + delantero) y hay mucha prisa, prioriza siempre el micro interno o el trasero bien posicionado: un solo canal bien ecualizado suena infinitamente mejor que dos micros mal ajustados y fuera de fase."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuánto dura una prueba de sonido normal para un cajonero?",
+      "answer": "En formato individual bien organizado, ajustar la ganancia, ecualizar y pedir monitores lleva entre 3 y 5 minutos antes de pasar a la prueba conjunta con toda la banda."
+    },
+    {
+      "question": "¿Qué hago si mi cajón acopla en graves nada más empezar?",
+      "answer": "Pide al técnico que active el filtro paso alto (HPF) entre 45 y 60 Hz, que recorte un poco en torno a 100–125 Hz en tu monitor de suelo y, si es posible, invierta la polaridad (fase) del canal."
+    },
+    {
+      "question": "¿Es mejor probar con escobillas si las voy a usar en un tema?",
+      "answer": "Sí, avisa siempre al técnico si vas a alternar manos y escobillas o rods. El nivel de salida con escobillas es bastante menor y requiere que el técnico lo tenga en cuenta para no enterrarte en la mezcla."
+    },
+    {
+      "question": "¿Conviene llevar mi propio cable XLR o adaptador?",
+      "answer": "Si usas tu propia pastilla o micrófono interno como el Shure Beta 91A, llevar un cable XLR corto de repuesto y una pequeña toalla o espuma para apoyar el micro te ahorra imprevistos en cualquier sala."
+    }
+  ]
+}

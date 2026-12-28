@@ -1,0 +1,301 @@
+{
+  "id": 257,
+  "slug": "microfonos-sennheiser-audix-percusion",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Micrófonos Sennheiser y Audix para Cajón y Congas",
+  "metaDescription": "Guía completa de la marca Sennheiser y Audix en Amazon: analizamos Sennheiser e 901, Sennheiser e 604 y diferencias entre sus gamas para acertar.",
+  "primaryKeyword": "mejores modelos sennheiser y audix amazon",
+  "secondaryKeywords": [
+    "sennheiser y audix",
+    "sennheiser e 901",
+    "sennheiser e 604",
+    "comparativa gamas"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo completo de la marca Sennheiser y Audix en Amazon",
+  "amazonBrandsModels": [
+    "Sennheiser e 901",
+    "Sennheiser e 604",
+    "Sennheiser e 602-II",
+    "Audix D6",
+    "Audix ADX60"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófonos de superficie (boundary) y dinámicos para percusión",
+    "woodOrMaterial": "Chasis metálico fundido o composite reforzado con rejilla de acero",
+    "snareSystem": "Cápsula de condensador medio-cardioide (e 901 / ADX60) y dinámicos cardioides/hipercardioides",
+    "dimensions": "Desde pinza compacta (e 604) hasta superficie plana para interior de cajón (e 901)",
+    "tuningTip": "Combina un micro de superficie dentro del cajón (para el grave) con un dinámico o condensador delante de la tapa si buscas definición flamenca."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1560,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Sennheiser y Audix en Amazon, el Sennheiser e 901 destaca como el estándar profesional de superficie para colocar dentro del cajón sin pies visibles, mientras que el Sennheiser e 604 es la referencia más práctica y resistente para congas, bongos y timbales gracias a su pinza directa al aro. En la gama Audix, el D6 lidera cuando buscas un grave masivo y moderno en directo.",
+  "comparisonTable": {
+    "caption": "Comparativa de gama Sennheiser y Audix para cajón, congas y percusión",
+    "headers": [
+      "Modelo",
+      "Tipo de cápsula",
+      "Patrón polar",
+      "Alimentación Phantom",
+      "Uso principal recomendado"
+    ],
+    "rows": [
+      [
+        "Sennheiser e 901",
+        "Condensador de superficie (boundary)",
+        "Medio-cardioide",
+        "Sí (+48 V)",
+        "Interior de cajón flamenco/peruano (cero acoples)"
+      ],
+      [
+        "Sennheiser e 604",
+        "Dinámico con pinza integrada",
+        "Cardioide",
+        "No",
+        "Congas, bongos, pailas y golpe frontal de cajón"
+      ],
+      [
+        "Sennheiser e 602-II",
+        "Dinámico de gran diafragma",
+        "Cardioide",
+        "No",
+        "Boca trasera del cajón o surdo con grave cálido"
+      ],
+      [
+        "Audix D6",
+        "Dinámico VLM de gran diafragma",
+        "Cardioide",
+        "No",
+        "Cajón en directos con banda y graves contundentes"
+      ],
+      [
+        "Audix ADX60",
+        "Condensador de superficie compacto",
+        "Medio-cardioide",
+        "Sí (+48 V)",
+        "Interior de cajón o mesa de percusión portátil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sennheiser e 901",
+      "badge": "Referencia pro para interior de cajón",
+      "bestFor": "Percusionistas de gira y tablaos que quieren cero soportes en el suelo",
+      "woodOrMaterial": "Carcasa metálica plana de perfil bajo con base antideslizante",
+      "snareSystem": "Condensador pre-polarizado medio-cardioide (requiere +48 V)",
+      "priceRange": "245 € – 295 €",
+      "keySpecs": [
+        "Respuesta en frecuencia optimizada de 20 Hz a 20.000 Hz",
+        "Soporta altísimos niveles de presión sonora (> 154 dB SPL)",
+        "Preamplificador integrado directamente en el cuerpo (sin caja externa)",
+        "Aislamiento superior frente a realimentación en escenarios ruidosos"
+      ],
+      "pros": [
+        "Se apoya sobre una toalla fina dentro del cajón y desaparece de la vista",
+        "Captura tanto el golpe grave como el chasquido de las cuerdas con enorme fidelidad",
+        "Construcción blindada pensada para soportar pisotones y traslados"
+      ],
+      "cons": [
+        "Precio elevado frente a micrófonos dinámicos de boca trasera",
+        "Requiere alimentación Phantom +48 V en la mesa o previo"
+      ],
+      "analysis": "El Sennheiser e 901 se ha ganado un sitio fijo en los riders de percusión flamenca y pop acústico por una razón muy práctica: elimina el soporte de jirafa del escenario y ofrece un sonido listo para mezclar sin apenas ecualización. Al apoyarse plano en la base interior del cajón, recoge la presión de aire directa del golpe grave sin sufrir el típico efecto de proximidad exagerado que emborrona los micrófonos dinámicos colocados pegados a la boca trasera. Además, su cápsula de condensador captura con naturalidad la vibración de los bordones internos. Su patrón medio-cardioide reduce drásticamente el sangrado de guitarras o monitores cercanos, permitiéndote subir la ganancia en directo antes de que aparezca el temido acople.",
+      "queryES": "Sennheiser e 901",
+      "queryUS": "Sennheiser e 901"
+    },
+    {
+      "name": "Sennheiser e 604",
+      "badge": "Estándar para congas, bongos y pinza",
+      "bestFor": "Sets de congas, bongos y timbales que necesitan montaje rápido al aro",
+      "woodOrMaterial": "Cuerpo de composite reforzado con fibra de vidrio y rejilla metálica",
+      "snareSystem": "Dinámico cardioide compacto sin necesidad de Phantom",
+      "priceRange": "115 € – 140 €",
+      "keySpecs": [
+        "Incluye pinza de montaje directo al aro del tambor",
+        "Soporta más de 160 dB SPL sin distorsionar ataques secos",
+        "Ligero realce en medios-agudos para definir el slap de congas y bongos",
+        "Peso mínimo de 60 gramos que no vence el aro"
+      ],
+      "pros": [
+        "Montaje en segundos sin pies de micro alrededor del set de congas",
+        "Cuerpo prácticamente irrompible ante baquetazos accidentales",
+        "Excelente relación calidad-precio disponible también en packs de 3 unidades"
+      ],
+      "cons": [
+        "Su pinza estándar no encaja en el lateral plano de un cajón sin adaptador",
+        "Recoge menos subgrave que un D6 o un e 602-II en la boca trasera"
+      ],
+      "analysis": "Si tocas congas, bongos o pailas en directo, el Sennheiser e 604 es probablemente la compra más inteligente del mercado. Su cuerpo minúsculo y su pinza elástica te permiten engancharlo directamente al aro de la conga en cinco segundos, ahorrándote cargar con tres pies de micrófono pesados. Acústicamente, ofrece un ataque rápido y un ligero brillo en torno a los 3–5 kHz que hace que el slap y el abierto sobresalgan con claridad en la mezcla sin sonar estridentes. También funciona de maravilla colocado delante de la tapa superior de un cajón cuando se combina con un micro de graves detrás, aportando toda la definición de los dedos.",
+      "queryES": "Sennheiser e 604",
+      "queryUS": "Sennheiser e 604"
+    },
+    {
+      "name": "Sennheiser e 602-II",
+      "badge": "Grave profundo sin Phantom",
+      "bestFor": "Sonorizar la boca trasera del cajón o surdos con pegada cálida",
+      "woodOrMaterial": "Cuerpo de aluminio ligero con rótula integrada",
+      "snareSystem": "Dinámico cardioide de gran diafragma",
+      "priceRange": "145 € – 175 €",
+      "keySpecs": [
+        "Respuesta optimizada para bajas frecuencias desde 20 Hz",
+        "Peso muy reducido para su tamaño gracias al cuerpo de aluminio",
+        "No requiere alimentación Phantom +48 V",
+        "Curva de ecualización musical que evita el sonido acartonado"
+      ],
+      "pros": [
+        "Entrega un grave gordo y controlado sin necesidad de compresión agresiva",
+        "Muy tolerante con distintos ángulos respecto a la boca trasera del cajón",
+        "Más ligero que muchos rivales clásicos de bombo"
+      ],
+      "cons": [
+        "Requiere un pie de micro corto detrás del cajón",
+        "Por sí solo captura poco chasquido agudo de la tapa frontal"
+      ],
+      "analysis": "El Sennheiser e 602-II es la respuesta de la marca alemana para quienes buscan la contundencia de un micro de bombo clásico pero con un cuerpo mucho más ligero y manejable. Colocado a unos 5 o 10 centímetros de la boca trasera del cajón —ligeramente descentrado para no recibir todo el golpe de aire directo—, entrega un fondo grave cálido y musical. A diferencia de otros dinámicos económicos que suenan huecos en los 300 Hz, el e 602-II limpia bastante esa zona media-baja y facilita el trabajo del técnico de sonido en salas pequeñas.",
+      "queryES": "Sennheiser e 602-II",
+      "queryUS": "Sennheiser e 602-II"
+    },
+    {
+      "name": "Audix D6",
+      "badge": "Mejor pegada moderna en directo",
+      "bestFor": "Cajón amplificado junto a bandas de rock, fusión o pop eléctrico",
+      "woodOrMaterial": "Cuerpo mecanizado en aluminio aeroespacial",
+      "snareSystem": "Dinámico con tecnología VLM (Very Low Mass)",
+      "priceRange": "185 € – 225 €",
+      "keySpecs": [
+        "Curva pre-ecualizada en V con realce en subgraves (60 Hz) y ataque (4–5 kHz)",
+        "Cápsula VLM de respuesta ultra rápida a transitorios",
+        "Cuerpo compacto de solo 117 mm de longitud",
+        "Incluye pinza resistente de alta presión"
+      ],
+      "pros": [
+        "Suena 'producido' casi al instante en mesas digitales o analógicas sencillas",
+        "Grave masivo ideal cuando no hay bajo eléctrico en la formación",
+        "Tamaño reducido que facilita su colocación detrás del cajón"
+      ],
+      "cons": [
+        "Su curva en V marcada resulta menos natural para flamenco tradicional puro",
+        "Exige controlar los 60–80 Hz si tocas en salas con mucha bola de graves"
+      ],
+      "analysis": "El Audix D6 es famoso entre baterías y técnicos de directo porque entrega un sonido de estudio prácticamente sin tocar la mesa. Su cápsula de baja masa (VLM) reacciona con rapidez ante cada golpe grave del cajón, mientras su curva interna potencia los subgraves y el chasquido simultáneamente, vaciando las frecuencias medias-bajas que suelen ensuciar la mezcla. Si tocas en grupos acústicos modernos o acompañas guitarra y voz sin bajista, el D6 convierte el cajón en un auténtico bombo con pegada firme y definida.",
+      "queryES": "Audix D6",
+      "queryUS": "Audix D6"
+    },
+    {
+      "name": "Audix ADX60",
+      "badge": "Superficie compacta calidad-precio",
+      "bestFor": "Introducirse en la microfonía interna de cajón con presupuesto contenido",
+      "woodOrMaterial": "Chasis de latón macizo mecanizado con recubrimiento negro",
+      "snareSystem": "Condensador medio-cardioide con módulo previo incluido",
+      "priceRange": "170 € – 210 €",
+      "keySpecs": [
+        "Tamaño muy reducido (más pequeño que el e 901) para cajones compactos",
+        "Cable mini-XLR desmontable con adaptador de impedancia APS910",
+        "Respuesta plana y natural de 50 Hz a 18 kHz",
+        "Excelente rechazo a acoples dentro de la caja"
+      ],
+      "pros": [
+        "Más económico que el Sennheiser e 901 manteniendo gran claridad",
+        "Cabe sin problemas incluso en cajones de viaje o formatos junior",
+        "Sonido equilibrado sin excesos artificiales en agudos"
+      ],
+      "cons": [
+        "El módulo previo externo en línea añade un pequeño cilindro en el cable",
+        "Menos subgrave extremo por debajo de 50 Hz que el e 901"
+      ],
+      "analysis": "El Audix ADX60 es la alternativa más seria al Sennheiser e 901 si quieres la comodidad de un micrófono de superficie dentro del cajón gastando menos. Su carcasa diminuta de latón macizo cabe por la boca trasera de cualquier instrumento y descansa de forma estable sobre una pequeña espuma acústica. Aunque depende de un adaptador previo en línea para convertir el mini-XLR en XLR estándar con Phantom +48 V, su captura es muy fiel y limpia, ideal para percusionistas que alternan estudio casero y bolos acústicos.",
+      "queryES": "Audix ADX60",
+      "queryUS": "Audix ADX60"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-sennheiser-vs-audix",
+      "heading": "Diferencias de filosofía sonora: Sennheiser frente a Audix",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas marcas fabrican herramientas de nivel profesional, Sennheiser y Audix entienden la captura de la percusión de forma distinta. La gama Evolution de Sennheiser (especialmente los e 604, e 602-II y e 901) tiende hacia un sonido natural, equilibrado y con medios presentes, pensado para que el técnico moldee el timbre a su gusto sin que el micrófono imponga una firma agresiva.",
+        "Audix, en cambio, diseña sus cápsulas VLM con una respuesta muy rápida y curvas pre-moldeadas listas para el directo moderno. En modelos como el D6, las frecuencias medias que suelen generar sensación de caja de cartón ya vienen atenuadas de fábrica, lo que ahorra tiempo en pruebas de sonido rápidas."
+      ]
+    },
+    {
+      "id": "micro-superficie-vs-dinamico-boca",
+      "heading": "Micrófono de superficie interno vs dinámico en la boca trasera",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre un boundary mic como el Sennheiser e 901 o Audix ADX60 y un dinámico como el Audix D6 o Sennheiser e 602-II depende de cómo y dónde toques. El micrófono de superficie se introduce dentro del cajón sobre una gamuza o espuma fina; no necesitas pie de micro, nadie tropieza con él y el aislamiento respecto al resto de instrumentos del escenario es altísimo.",
+        "Por el contrario, un dinámico tradicional colocado detrás de la boca trasera no necesita alimentación Phantom +48 V y te permite jugar con la distancia (de 3 a 15 cm) para dosificar la cantidad de grave según la sala. Eso sí, te obliga a llevar un pie de jirafa pequeño y ocupa espacio detrás de tu asiento."
+      ],
+      "callout": {
+        "label": "Truco rápido contra la resonancia de caja",
+        "text": "Si colocas un Sennheiser e 901 o un Audix ADX60 dentro del cajón, apóyalo siempre sobre un paño doblado o una lámina fina de gomaespuma para desacoplarlo de las vibraciones directas de la madera inferior, orientando la cápsula hacia la tapa frontal."
+      }
+    },
+    {
+      "id": "como-combinar-dos-microfonos",
+      "heading": "Combinación ganadora con dos micrófonos para estudio y directo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas calidad de disco o tocas en escenarios grandes, un solo micrófono detrás del cajón suele quedarse corto en definición de dedos y chasquido de bordones. La configuración más utilizada por los profesionales combina un micro de graves atrás o dentro (Audix D6, e 602-II o e 901) con un Sennheiser e 604 apuntando a la esquina superior de la tapa frontal.",
+        "Al usar dos micrófonos en lados opuestos del cajón, recuerda comprobar siempre el botón de inversión de fase (polaridad) en el canal de la mesa para el micro frontal. Si los graves desaparecen de repente al subir ambos faders, pulsa el cambio de fase y recuperarás al instante toda la pegada."
+      ],
+      "bullets": [
+        "Set mínimo de congas/bongos: un Sennheiser e 604 por cada tambor sujeto al aro.",
+        "Set mínimo de cajón sin pies: Sennheiser e 901 o Audix ADX60 en el interior.",
+        "Set de cajón con máxima pegada: Audix D6 en la boca trasera + e 604 en la tapa frontal."
+      ]
+    },
+    {
+      "id": "ecualizacion-y-ganancia-directo",
+      "heading": "Ajuste rápido de ecualización y ganancia en mesa de mezclas",
+      "level": 2,
+      "paragraphs": [
+        "Para sacar el máximo partido a cualquier micrófono Sennheiser o Audix en directo, aplica un filtro paso alto (HPF) en torno a 40–45 Hz en cajón y 80 Hz en congas o bongos. Ese simple corte limpia la vibración del escenario y deja espacio libre para el bajo eléctrico sin restar pegada real.",
+        "Si utilizas el Sennheiser e 901 o el Audix ADX60 dentro del cajón, recorta suavemente entre 250 y 350 Hz (unos -3 dB) para eliminar el timbre encajonado y añade un toque de compresión suave (ratio 3:1) que controle los picos de palma sin aplastar las notas fantasma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra rápida según tu presupuesto y escenario",
+    "paragraphs": [
+      "Si tu prioridad es sonorizar congas o bongos de forma fiable sin llenar el suelo de soportes, el Sennheiser e 604 sigue siendo la compra más práctica y duradera de Amazon. Si tocas cajón flamenco en tablaos o escenarios pequeños con monitores muy cerca, invertir en un micrófono de superficie como el Sennheiser e 901 (o el Audix ADX60 si buscas ahorrar algo) te cambiará la vida en comodidad y limpieza.",
+      "Para quienes tocan cajón en bandas eléctricas de pop o rock y prefieren un micrófono dinámico todoterreno que no dependa de Phantom +48 V, la duda está entre el Audix D6 (si quieres graves potentes y corte moderno inmediato) y el Sennheiser e 602-II (si prefieres un grave más cálido y orgánico)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito alimentación Phantom +48 V para estos micrófonos?",
+      "answer": "Sí para los modelos de superficie (Sennheiser e 901 y Audix ADX60), ya que son micrófonos de condensador. No la necesitan los modelos dinámicos (Sennheiser e 604, Sennheiser e 602-II y Audix D6), que funcionan directamente en cualquier mesa o ampli."
+    },
+    {
+      "question": "¿Puedo usar un Sennheiser e 604 como único micrófono para un cajón?",
+      "answer": "Se puede en una emergencia colocándolo delante o cerca de la boca, pero no es su punto fuerte. Al estar diseñado para toms y congas, le faltará profundidad de subgrave en comparación con un Audix D6 o un e 602-II."
+    },
+    {
+      "question": "¿El Sennheiser e 901 cabe por la boca trasera de cualquier cajón?",
+      "answer": "Mide aproximadamente 12,6 cm de ancho, por lo que entra sin problemas en la mayoría de cajones estándar con boca de 12–13 cm. Si tu cajón tiene una boca estrecha de 10 o 11 cm, conviene medir el diámetro antes o elegir el Audix ADX60 que es más compacto."
+    },
+    {
+      "question": "¿Qué cable necesito para conectar el Audix D6 o el Sennheiser e 901?",
+      "answer": "Todos utilizan conector XLR estándar de 3 pines (Canon). El Audix ADX60 incluye su propio cable mini-XLR hacia el adaptador APS910, desde donde conectas un cable XLR convencional hasta tu mesa de mezclas o interfaz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

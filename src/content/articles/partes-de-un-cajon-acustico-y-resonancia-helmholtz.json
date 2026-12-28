@@ -1,0 +1,178 @@
+{
+  "id": 222,
+  "slug": "partes-de-un-cajon-acustico-y-resonancia-helmholtz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-peruanos-2en1",
+  "title": "Partes de un Cajón Acústico y Física de su Boca Trasera",
+  "metaDescription": "Guía práctica sobre partes de un cajon peruano y flamenco: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de.",
+  "primaryKeyword": "partes de un cajon peruano y flamenco",
+  "secondaryKeywords": [
+    "partes de un",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre partes de un cajon peruano y flamenco",
+  "amazonBrandsModels": [
+    "Schlagwerk 2inOne CP404"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Anatomía acústica del cajón peruano y flamenco (resonador Helmholtz)",
+    "woodOrMaterial": "Tapa frontal de 2,5–3,5 mm + cuerpo resonante de 9–15 mm en abedul, cedro o mohena",
+    "snareSystem": "Cuerdas en V (flamenco), bordonera extraíble (2inOne) o cámara limpia sin bordón (peruano)",
+    "dimensions": "Volumen interno habitual de 35 a 45 litros · boca trasera de 11 a 13 cm de diámetro",
+    "tuningTip": "Nunca pegues la boca trasera a una pared o sofá: necesita al menos 30 cm libres detrás para que el cuello de aire de Helmholtz oscile sin ahogarse"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cajón acústico funciona físicamente como un resonador de Helmholtz: la tapa frontal actúa como membrana que empuja el volumen de aire interior, mientras la boca trasera hace de cuello acústico que sintoniza la frecuencia grave (habitualmente entre 65 y 95 Hz). Sus partes esenciales son la tapa golpeadora, la caja o cuerpo de resonancia, los listones internos de refuerzo, la boca trasera, el sistema de bordonera o cuerdas (en modelos flamencos y 2 en 1) y las patas de goma aislantes.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Schlagwerk 2inOne CP404",
+      "badge": "Referencia Anatómica 2 en 1",
+      "bestFor": "Experimentar en un solo instrumento la diferencia acústica entre cajón con bordón y cajón peruano limpio",
+      "woodOrMaterial": "Cuerpo de abedul de 8 láminas y tapa frontal de abedul seleccionado",
+      "snareSystem": "Alfombrilla extraíble de 40 espirales de acero con montaje en un segundo",
+      "priceRange": "175 € - 210 €",
+      "keySpecs": [
+        "Sistema 2inOne patentado que permite retirar por completo el bordón por la boca trasera",
+        "Medidas estándar de 50 x 30 x 30 cm con gran volumen de cámara grave",
+        "Boca trasera de 12 cm con refuerzo limpio para proyección de subgraves",
+        "Patas de goma de alta densidad que desacoplan la base del suelo"
+      ],
+      "pros": [
+        "Permite comprobar al instante cómo cambia la respuesta de la caja con y sin bordonera",
+        "Grave muy profundo y equilibrado gracias a sus dimensiones completas de 50 cm",
+        "Construcción robusta de abedul ideal tanto para estudio como para clase"
+      ],
+      "cons": [
+        "La bordonera de 40 espirales ofrece un sonido más cercano a caja de batería que al bordón de cuerdas flamenco",
+        "Sin regulación milimétrica independiente por esquina como en cajones flamencos pro"
+      ],
+      "analysis": "El Schlagwerk 2inOne CP404 es el mejor laboratorio práctico para entender la anatomía de un cajón. Con su barra de 40 espirales instalada, la tapa delantera activa ese crujido de caja moderna ideal para pop, rock acústico y funk. Cuando metes la mano por la boca trasera y extraes la barra de un tirón, el instrumento se transforma en una cámara limpia de estilo peruano donde aprecias únicamente la madera, la resonancia de Helmholtz de sus 45 litros internos y la claridad seca de los agudos en las esquinas.",
+      "queryES": "Schlagwerk 2inOne CP404 cajon",
+      "queryUS": "Schlagwerk 2inOne CP404 cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Las seis partes fundamentales de un cajón acústico",
+      "paragraphs": [
+        "Aunque a simple vista parezca un prisma rectangular sencillo, cada pieza del cajón cumple una función mecánica y acústica específica. La tapa frontal (o golpeadora) es la parte más delgada, generalmente entre 2,5 y 3,5 milímetros de grosor. Su parte central vibra libremente para generar el grave, mientras los dos tercios superiores están más sujetos al marco mediante tornillos o cola para producir agudos secos y chasquidos en las esquinas.",
+        "El cuerpo o caja (laterales, base, tapa superior y panel trasero) suele fabricarse en maderas de entre 9 y 15 milímetros para ofrecer rigidez. Si las paredes laterales fueran demasiado finas, absorberían energía de la tapa frontal y el instrumento perdería proyección. Por dentro, unos listones de esquina refuerzan las uniones y redondean ligeramente las aristas internas, mientras en la base cuatro patas de goma evitan que el suelo absorba las vibraciones."
+      ],
+      "bullets": [
+        "Tapa frontal: controla la sensibilidad del tacto, el ataque y el brillo de los agudos.",
+        "Cuerpo y tapa superior: determinan el volumen de aire interno y la rigidez estructural.",
+        "Panel trasero y boca: alojan la abertura circular por donde sale el aire comprimido.",
+        "Sistema de bordón o cuerdas: presente en cajones flamencos y 2 en 1; ausente en el cajón peruano tradicional.",
+        "Patas aislantes: desacoplan el cajón del suelo para que la base no retumbe ni se deslice."
+      ],
+      "callout": null
+    },
+    {
+      "heading": "Cómo funciona la resonancia de Helmholtz en la boca trasera",
+      "paragraphs": [
+        "El fenómeno físico que da ese golpe profundo a un cajón es exactamente el mismo que hace sonar una botella cuando soplas por su cuello: un resonador de Helmholtz. El aire encerrado dentro del cajón actúa como un muelle elástico, mientras la columna de aire situada justo en la boca circular trasera funciona como una masa móvil que oscila hacia dentro y hacia fuera cada vez que golpeas el centro de la tapa.",
+        "Cuanto mayor es el volumen interior de la caja, más grave tiende a ser esa frecuencia de resonancia. A la inversa, cuanto mayor es el diámetro de la boca trasera, más alta sube la frecuencia sintonizada y más rápido escapa el aire. Por eso dos cajones de idéntica madera pueden sonar muy distintos si uno tiene una boca de 10 centímetros y otro una de 13 centímetros."
+      ],
+      "table": {
+        "caption": "Relación entre dimensiones de las partes y comportamiento acústico",
+        "headers": [
+          "Elemento constructivo",
+          "Variación habitual",
+          "Efecto directo en el sonido",
+          "Uso típico"
+        ],
+        "rows": [
+          [
+            "Grosor de tapa frontal",
+            "2,5 mm vs 3,5 mm",
+            "Más fina = mayor sensibilidad y grave fácil; más gruesa = mayor resistencia y pegada",
+            "2,5 mm flamenco / 3,5 mm peruano"
+          ],
+          [
+            "Diámetro de boca trasera",
+            "10 cm vs 13 cm",
+            "Boca pequeña = subgrave más bajo y seco; boca amplia = más aire y proyección rápida",
+            "11–12 cm estándar polivalente"
+          ],
+          [
+            "Anillo o tubo en la boca",
+            "Sin anillo vs con cuello interno",
+            "Un cuello más largo baja la frecuencia de Helmholtz entre 5 y 10 Hz",
+            "Cajones de estudio con grave profundo"
+          ],
+          [
+            "Tornillos superiores de tapa",
+            "Apretados vs ligeramente flojos",
+            "Más sueltos en esquinas producen efecto 'clap' o chasquido percusivo",
+            "Ajuste personal de luthier"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Dato físico clave",
+        "text": "Si tapas parcialmente la boca trasera con un cojín o acercas el cajón a una pared a menos de 15 cm, aumentas la resistencia al paso del aire y cambias la frecuencia de Helmholtz, apagando la pegada natural del bajo."
+      }
+    },
+    {
+      "heading": "Diferencias anatómicas entre cajón peruano y cajón flamenco",
+      "paragraphs": [
+        "El cajón peruano tradicional carece por completo de cuerdas, bordones o cascabeles en su interior. Su construcción suele emplear maderas macizas o contrachapados nobles como cedro, mohena o tornillo, con una tapa ligeramente más gruesa y una boca trasera de corte limpio. Al no tener elementos metálicos rozando la tapa, todo el protagonismo recae en el contraste entre el golpe grave central y el chasquido seco de madera contra madera en las esquinas superiores.",
+        "El cajón flamenco, nacido tras la adaptación impulsada por Paco de Lucía y Rubem Dantas a finales de los años setenta, añade cuerdas de guitarra tensadas contra la cara interna de la tapa o espirales de caja de batería. Eso exige listones internos para sujetar el puente de afinación, tornillos Allen en la base o laterales y tapas frontales más finas para que las cuerdas vibren incluso al rozar la madera con las yemas de los dedos."
+      ],
+      "bullets": [
+        "Cajón peruano: cero metal en el interior, sonido puro de madera, grave cálido y ataque seco.",
+        "Cajón flamenco: cuerdas en V o paralelas apoyadas en la tapa para emular el brillo de una caja.",
+        "Cajón 2 en 1: combina cuerpo de abedul con una bordonera de quita y pon para cubrir ambos mundos."
+      ],
+      "callout": null
+    },
+    {
+      "heading": "Por qué los refuerzos y los tornillos de las esquinas cambian el tacto",
+      "paragraphs": [
+        "Si observas la parte superior de la tapa frontal de un cajón de calidad, verás que los tornillos laterales no suelen llegar hasta el vértice mismo o que en las esquinas hay un pequeño margen sin encolar. Ese detalle constructivo permite que las dos esquinas superiores reboten ligeramente contra el marco al golpearlas, generando un golpe agudo y cortante conocido como 'clap corner'.",
+        "Por su parte, los listones internos de abedul o haya aumentan la superficie de pegado y evitan que la caja vibre como un tambor hueco sin control. En gamas bajas, la ausencia de buenos refuerzos o el uso de paneles traseros demasiado finos provocan resonancias acartonadas que ensucian el sonido tanto al natural como frente a un micrófono."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué la boca del cajón está detrás y no delante?",
+      "answer": "La boca trasera permite que el aire comprimido por la tapa frontal salga sin interferir directamente con el golpe directo de la tapa hacia el oyente, evitando además que la mano del percusionista tape la salida de aire al tocar."
+    },
+    {
+      "question": "¿Qué pasa si meto una toalla o manta dentro del cajón?",
+      "answer": "Reducirás la cola de resonancia y atenuarás frecuencias medias-bajas acartonadas, pero si el bulto es muy grande disminuirás el volumen efectivo de aire y perderás profundidad en el grave de Helmholtz."
+    },
+    {
+      "question": "¿Influye la altura del cajón en su frecuencia grave?",
+      "answer": "Sí. Un cajón estándar de 48 a 50 cm de alto ofrece mayor volumen de cámara que un cajón compacto o de viaje de 38 cm, por lo que su frecuencia fundamental grave desciende con más naturalidad y cuerpo."
+    },
+    {
+      "question": "¿Es mejor un cajón con tapa atornillada o totalmente encolada?",
+      "answer": "La tapa atornillada en la zona superior y encolada en la inferior es el estándar en gamas profesionales porque permite regular la holgura de las esquinas, cambiar la tapa si se daña y ajustar el carácter del chasquido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-peruanos-tradicionales",
+    "mejores-cajones-2-en-1-bordonera-extraible",
+    "schlagwerk-2inone-cp404",
+    "schlagwerk-2inone-cp408-dark-oak",
+    "mejores-bongos-calidad-precio"
+  ]
+}

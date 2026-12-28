@@ -1,0 +1,294 @@
+{
+  "id": 217,
+  "slug": "microfonos-baratos-grabar-cajon-casa",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Mejores Micrófonos Baratos para Cajón (< 80 €/$)",
+  "metaDescription": "Comparamos los mejores microfonos baratos para grabar cajon disponibles en Amazon: Behringer BA 19A, Behringer C-2 Par Estéreo y criterios técnicos.",
+  "primaryKeyword": "microfonos baratos para grabar cajon",
+  "secondaryKeywords": [
+    "behringer ba 19a",
+    "behringer c-2 par estéreo",
+    "guia de compra amazon",
+    "percusion"
+  ],
+  "searchIntentSummary": "Selección comercial de subcategoría específica: microfonos baratos para grabar cajon",
+  "amazonBrandsModels": [
+    "Behringer BA 19A",
+    "Behringer C-2 Par Estéreo",
+    "Shure PGA52",
+    "Audio-Technica ATR2100x"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófonos económicos para grabación y directo de cajón (< 80 €/$)",
+    "woodOrMaterial": "Cápsulas boundary de condensador, dinámicos de gran diafragma y lápices estéreo",
+    "snareSystem": "Captura separada de subgrave interno/trasero y ataque de bordonera frontal",
+    "dimensions": "Distancia recomendada: 10-20 cm en trasera o 30-50 cm en toma frontal",
+    "tuningTip": "Si grabas con un solo micrófono económico en casa, colócalo a 35 cm frente a la tapa apuntando a medio camino entre el centro y la esquina superior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores micrófonos baratos para grabar un cajón en casa por debajo de 80 €/$ son el Behringer BA 19A si buscas un grave contundente colocado dentro del cajón sin pie de micro, y el par estéreo Behringer C-2 si prefieres capturar el ataque natural de las manos y el bordonero por delante. Para quienes buscan un dinámico resistente que sirva también en directos ruidosos, el Shure PGA52 en la boca trasera y el Audio-Technica ATR2100x (XLR/USB) completan las opciones más fiables de Amazon.",
+  "comparisonTable": {
+    "caption": "Comparativa de micrófonos económicos (< 80 €/$) para grabar cajón en casa",
+    "headers": [
+      "Modelo",
+      "Tipo de cápsula",
+      "Patrón polar",
+      "Alimentación",
+      "Posición óptima en cajón"
+    ],
+    "rows": [
+      [
+        "Behringer BA 19A",
+        "Condensador de superficie (boundary)",
+        "Semicardioide",
+        "Phantom +48V",
+        "Dentro del cajón sobre espuma o toalla"
+      ],
+      [
+        "Behringer C-2 Par Estéreo",
+        "Condensador de diafragma pequeño (x2)",
+        "Cardioide",
+        "Phantom +48V",
+        "Frente a la tapa (par XY o uno delante y otro atrás)"
+      ],
+      [
+        "Shure PGA52",
+        "Dinámico para graves",
+        "Cardioide",
+        "Pasivo (sin Phantom)",
+        "Boca trasera a 10-15 cm del borde"
+      ],
+      [
+        "Audio-Technica ATR2100x",
+        "Dinámico híbrido XLR / USB-C",
+        "Cardioide",
+        "Pasivo (XLR) o USB",
+        "Toma frontal a 25 cm para grabar directo al portátil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Mejor Grabación Interna",
+      "bestFor": "Conseguir graves profundos y ataque definido metiendo un solo micrófono dentro del cajón",
+      "woodOrMaterial": "Chasis metálico robusto con base de goma antideslizante y filtro de presencia integrado",
+      "snareSystem": "Cápsula boundary semicardioide con interruptor de realce de agudos (+6 dB)",
+      "priceRange": "55 - 75 EUR",
+      "keySpecs": [
+        "Respuesta en frecuencia de 50 Hz a 18 kHz optimizada para percusión grave",
+        "No necesita pie de micrófono ni pinza; se apoya directamente en el interior",
+        "Interruptor deslizante para enfatizar el chasquido de la bordonera",
+        "Conector XLR estándar que requiere alimentación Phantom +48V de tu interfaz"
+      ],
+      "pros": [
+        "Aísla mucho mejor del ruido ambiental de una habitación sin tratar acústicamente",
+        "Entrega un grave lleno muy difícil de conseguir con micros de mano baratos",
+        "Ahorra el coste y espacio de un soporte de micro"
+      ],
+      "cons": [
+        "Requiere interfaz de audio o mesa con +48V reales",
+        "El sonido dentro de la caja suena más comprimido que una toma abierta de sala"
+      ],
+      "analysis": "El Behringer BA 19A democratizó el concepto del Shure Beta 91A para estudios caseros. Al colocarse en el suelo interior del cajón, sobre un trozo de espuma o una toalla fina para desacoplarlo de las vibraciones mecánicas de la madera, aprovecha el efecto de superficie para capturar graves limpios sin acoplarse ni recoger el eco de las paredes de tu cuarto. Su interruptor de presencia añade claridad en la zona de las cuerdas o bordones, lo que permite grabar demos muy resultonas con una sola pista y un único cable XLR.",
+      "queryES": "Behringer BA 19A",
+      "queryUS": "Behringer BA 19A"
+    },
+    {
+      "name": "Behringer C-2 Par Estéreo",
+      "badge": "Mejor Par Estéreo",
+      "bestFor": "Grabar el timbre natural de las manos, la bordonera y el aire del cajón con dos micrófonos al precio de uno",
+      "woodOrMaterial": "Cuerpo metálico compacto con filtros paso alto y atenuador -10 dB integrados",
+      "snareSystem": "Pareja emparejada de condensadores de diafragma pequeño (lápiz)",
+      "priceRange": "49 - 68 EUR",
+      "keySpecs": [
+        "Incluye dos micrófonos emparejados, barra estéreo, pinzas y antivientos",
+        "Pad atenuador de -10 dB ideal para evitar distorsión en golpes fuertes",
+        "Filtro paso alto seleccionable para controlar retumbes graves excesivos",
+        "Respuesta rápida a transitorios de palmas, dedos y escobillas"
+      ],
+      "pros": [
+        "Dos micrófonos por menos de 70 € te permiten grabar tapa frontal y boca trasera a la vez",
+        "Captura mucho más natural y abierta que un dinámico económico",
+        "Sirven también para grabar guitarra acústica, overheads o coros"
+      ],
+      "cons": [
+        "Al ser condensadores sensibles, recogen más reverberación si la habitación es vacía",
+        "Exigen interfaz con dos entradas XLR y Phantom +48V"
+      ],
+      "analysis": "Si grabas en casa y ya tienes una interfaz de dos canales, el par estéreo Behringer C-2 es probablemente la compra más inteligente por debajo de 70 euros. En lugar de limitarte a una sola perspectiva, puedes colocar uno de los micrófonos en la parte delantera apuntando hacia la zona superior de la tapa para capturar los chasquidos y notas fantasma, y el segundo a unos 25 centímetros de la boca trasera para recoger el cuerpo grave (activando el atenuador -10 dB si tocas muy fuerte). También puedes montarlos en la barra estéreo incluida en configuración XY frente al cajón para obtener una imagen amplia y orgánica en segundos.",
+      "queryES": "Behringer C-2 par estereo",
+      "queryUS": "Behringer C-2 Matched Condenser Microphones"
+    },
+    {
+      "name": "Shure PGA52",
+      "badge": "Dinámico de Graves",
+      "bestFor": "Capturar el bombo del cajón desde el agujero trasero con máxima resistencia en casa y en directo",
+      "woodOrMaterial": "Carcasa metálica negra mate con rótula giratoria integrada",
+      "snareSystem": "Cápsula dinámica cardioide optimizada para bajas frecuencias",
+      "priceRange": "69 - 85 EUR",
+      "keySpecs": [
+        "Rótula con bloqueo rápido que facilita orientar el ángulo sin pinzas frágiles",
+        "No necesita alimentación Phantom +48V para funcionar",
+        "Aguanta niveles de presión sonora altísimos sin saturar la cápsula",
+        "Realce natural en la zona grave que da peso inmediato al golpe central"
+      ],
+      "pros": [
+        "Construcción Shure prácticamente indestructible para ensayos y bolos",
+        "Rechaza muy bien el ruido lateral de otros instrumentos en la habitación",
+        "No depende de alimentación Phantom"
+      ],
+      "cons": [
+        "Por sí solo suena oscuro para la bordonera; agradece un segundo micro frontal",
+        "Necesita un pie de micro bajo o de sobremesa"
+      ],
+      "analysis": "El Shure PGA52 traslada la filosofía del clásico Beta 52A a un rango de precio doméstico. Su especialidad no es el detalle fino de las yemas de los dedos, sino aportar ese peso redondo de bombo cuando lo sitúas justo fuera del agujero trasero de resonancia. Al ser un micrófono dinámico cardioide, ignora gran parte del ruido del ordenador o de la calle, lo que lo hace muy agradecido en habitaciones sin paneles acústicos. Combinado en el futuro con un dinámico frontal económico o un condensador, forma un tándem profesional a prueba de bombas.",
+      "queryES": "Shure PGA52",
+      "queryUS": "Shure PGA52"
+    },
+    {
+      "name": "Audio-Technica ATR2100x",
+      "badge": "Sin Interfaz (USB/XLR)",
+      "bestFor": "Grabar cajón directamente al ordenador por USB-C hoy y pasarlo a interfaz XLR mañana",
+      "woodOrMaterial": "Cuerpo metálico resistente con salida dual USB-C, XLR y toma de auriculares",
+      "snareSystem": "Cápsula dinámica cardioide con conversor digital integrado de hasta 24-bit/192 kHz",
+      "priceRange": "65 - 82 EUR",
+      "keySpecs": [
+        "Doble salida simultánea USB-C y XLR profesional",
+        "Incluye cables USB-C, USB-A y XLR, más trípode básico de escritorio",
+        "Salida de auriculares con control de volumen para monitorización sin latencia",
+        "Patrón cardioide que reduce la acústica no deseada del cuarto"
+      ],
+      "pros": [
+        "Funciona enchufado directo al portátil sin gastar dinero en interfaz externa",
+        "Útil también para voz, podcast, clases online o guitarra acústica",
+        "El trípode incluido permite situarlo a la altura exacta de la tapa del cajón"
+      ],
+      "cons": [
+        "Su respuesta en subgraves por debajo de 60 Hz es más discreta que la del BA 19A",
+        "Si el trípode se apoya muy cerca del cajón, puede transmitir vibraciones del suelo"
+      ],
+      "analysis": "No todo el mundo que quiere grabarse practicando en casa dispone ya de una interfaz de audio con previos XLR. El Audio-Technica ATR2100x resuelve ese obstáculo porque integra un conversor digital limpio en un micrófono dinámico robusto con puerto USB-C y salida XLR tradicional. Colocado a unos 25 o 30 centímetros frente a la tapa frontal, ligeramente inclinado hacia abajo para recoger tanto el golpe grave como el ataque de la bordonera, ofrece grabaciones limpias y sin ecos molestos directamente en Audacity, GarageBand o cualquier DAW.",
+      "queryES": "Audio-Technica ATR2100x",
+      "queryUS": "Audio-Technica ATR2100x-USB"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué grabar un cajón en casa exige cuidar los transitorios",
+      "paragraphs": [
+        "A diferencia de una voz o una guitarra acústica, el cajón genera picos de energía muy rápidos en el ataque (transitorios) seguidos de una onda grave de baja frecuencia que sale disparada por la boca trasera. Muchos micrófonos económicos diseñados para streaming o telefonía colapsan ante ese golpe de aire, produciendo una distorsión seca imposible de arreglar después al mezclar.",
+        "Por debajo de 80 euros es perfectamente posible obtener tomas con pegada y limpieza si eliges cápsulas capaces de soportar altos niveles de presión sonora (SPL) y sabes exactamente a qué distancia colocarlas para aprovechar la física del instrumento."
+      ],
+      "bullets": [
+        "Evita colocar un micrófono dinámico justo pegado al centro de la boca trasera: la ráfaga de aire satura el diafragma.",
+        "Coloca siempre el micro trasero ligeramente descentrado (a 10-15 cm del borde del agujero) y orientado hacia el interior en ángulo.",
+        "En habitaciones pequeñas con eco, prioriza tomas cercanas (20-35 cm) frente a micros de sala alejados."
+      ]
+    },
+    {
+      "heading": "Un micrófono vs dos micrófonos: qué configuración te conviene",
+      "paragraphs": [
+        "Si cuentas con una sola entrada de micrófono, el Behringer BA 19A dentro del cajón o un único lápiz Behringer C-2 colocado a unos 40 centímetros por delante de la tapa son las soluciones más equilibradas. Con el boundary interno priorizas la pegada moderna de bombo pop; con el condensador frontal capturas un sonido más acústico, flamenco y fiel al movimiento de tus manos.",
+        "Cuando dispones de dos canales en tu interfaz, la técnica mixta (un micro atrás para el cuerpo y uno delante para el chasquido) multiplica la calidad final. Al poder equilibrar el volumen y ecualizar por separado el grave de la boca y el agudo de la tapa, el cajón suena automáticamente más grande sin necesidad de plugins caros."
+      ],
+      "callout": {
+        "label": "Truco de fase",
+        "text": "Cuando grabes con un micro delante de la tapa y otro detrás en la boca trasera, invierte la polaridad (botón Phase Ø) de la pista trasera en tu programa de grabación. Casi siempre notarás al instante que el grave gana cuerpo y pegada."
+      }
+    },
+    {
+      "heading": "Cómo colocar cada tipo de micrófono en una habitación sin tratar",
+      "paragraphs": [
+        "En un dormitorio o salón normal, las paredes paralelas y los suelos duros devuelven reflexiones tempranas que hacen sonar el cajón encajonado y metálico. Un truco gratuito y efectivo consiste en sentarse tocando frente a un armario abierto con ropa o colocar una alfombra gruesa debajo del cajón para absorber las primeras reflexiones del suelo.",
+        "Además, ajustar la distancia según la cápsula marca la diferencia entre una maqueta amateur y una pista lista para subir a redes:"
+      ],
+      "table": {
+        "caption": "Guía de colocación y ganancia inicial para grabar cajón en casa",
+        "headers": [
+          "Tipo de micrófono",
+          "Distancia recomendada",
+          "Ángulo de orientación",
+          "Nivel de pico objetivo en DAW"
+        ],
+        "rows": [
+          [
+            "Boundary interno (BA 19A)",
+            "Dentro, a 12-15 cm de la tapa",
+            "Cápsula mirando hacia arriba/tapa",
+            "-12 dBFS a -8 dBFS"
+          ],
+          [
+            "Condensador lápiz frontal (C-2)",
+            "35 a 45 cm delante del cajón",
+            "Apuntando entre centro y esquina superior",
+            "-12 dBFS (activar pad -10 dB si pica)"
+          ],
+          [
+            "Dinámico trasero (PGA52)",
+            "10 a 15 cm fuera de la boca",
+            "45° respecto al eje del agujero",
+            "-10 dBFS a -6 dBFS"
+          ],
+          [
+            "USB/XLR frontal (ATR2100x)",
+            "25 a 30 cm delante de la tapa",
+            "A la altura del tercio superior",
+            "-12 dBFS sin activar refuerzos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ecualización básica para que el cajón suene limpio",
+      "paragraphs": [
+        "Incluso con micrófonos económicos, dos pequeños ajustes de ecualización transforman la grabación. En primer lugar, aplica un filtro paso alto suave alrededor de 35-40 Hz para eliminar vibraciones del suelo o pisadas que no aportan musicalidad y solo consumen margen dinámico.",
+        "En segundo lugar, si notas un sonido acartonado o nasal típico de habitaciones pequeñas, busca con un recorte estrecho de -3 a -4 dB entre los 250 y 400 Hz. Al limpiar esa zona media-baja, el subgrave de 70 Hz y el brillo de la bordonera por encima de 3 kHz salen a la superficie con total claridad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta antes de elegir tu micrófono barato en Amazon",
+    "paragraphs": [
+      "El primer filtro de compra es comprobar qué equipo tienes ya en casa. Tanto el Behringer BA 19A como los Behringer C-2 son micrófonos de condensador que necesitan alimentación Phantom de +48V; si intentas conectarlos mediante un adaptador barato directo a la entrada de micrófono de tu ordenador portátil, no sonarán. En ese escenario sin interfaz previa, el Audio-Technica ATR2100x por USB-C es la única vía directa y fiable.",
+      "Si ya cuentas con una interfaz de audio USB con dos previos (como una Focusrite Scarlett 2i2, Behringer UMC202HD o similar), el dúo Behringer C-2 te da dos micrófonos completos por menos de lo que cuesta un solo dinámico de gama media, mientras que el BA 19A es el ganador absoluto si quieres enchufar un solo cable dentro del cajón y olvidarte de pies de micro en espacios reducidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar el Behringer BA 19A o los C-2 directamente al ordenador sin interfaz?",
+      "answer": "No. Ambos modelos son micrófonos de condensador con conector XLR que requieren alimentación Phantom (+48V) suministrada por una interfaz de audio USB o una mesa de mezclas. Si quieres conectar directo al portátil sin interfaz, elige el Audio-Technica ATR2100x por USB-C."
+    },
+    {
+      "question": "¿El par Behringer C-2 sirve si solo quiero usar un micrófono?",
+      "answer": "Sí, cada micrófono del par funciona de manera completamente independiente. Puedes usar uno solo para grabaciones rápidas en casa y guardar el segundo para cuando quieras grabar en estéreo o añadir una toma trasera."
+    },
+    {
+      "question": "¿Dónde hay que apoyar el Behringer BA 19A dentro del cajón?",
+      "answer": "Apóyalo en la base interior sobre una toalla doblada o un cuadrado de espuma acústica fina, a unos 12-15 centímetros de la tapa frontal y mirando hacia ella. La espuma evita que el chasis metálico vibre contra el suelo de madera del cajón."
+    },
+    {
+      "question": "¿Es mejor un dinámico o un condensador para un cuarto con mucho eco?",
+      "answer": "Un dinámico cardioide colocado cerca (20-30 cm) recoge menos reverberación ambiental de la habitación que un condensador alejado. Sin embargo, un boundary interno como el BA 19A aprovecha el propio cajón como cámara aislante y rinde muy bien en cuartos sin tratar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": 248,
+  "slug": "mantenimiento-cable-resorte-pedal-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-percusion-pie",
+  "title": "Mantenimiento y Ajuste de Cable y Resorte en Pedales de Cajón",
+  "metaDescription": "Guía práctica sobre mantenimiento lubricacion pedal de cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "mantenimiento lubricacion pedal de cajon",
+  "secondaryKeywords": [
+    "mantenimiento lubricacion pedal",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre mantenimiento lubricacion pedal de cajon",
+  "amazonBrandsModels": [
+    "Schlagwerk CAP100"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Pedales de cajón con transmisión por cable (Bowden) y maza invertida",
+    "woodOrMaterial": "Cable trenzado de acero dentro de funda de teflón/PVC y resortes de tracción de acero",
+    "snareSystem": "Ajuste de tensión de muelle, recorrido de leva y curvatura mínima del cable (> 15 cm radio)",
+    "dimensions": "Longitud de cable habitual entre 90 cm y 120 cm",
+    "tuningTip": "Usa lubricante seco de PTFE (teflón) o aceite ligero de máquina; jamás apliques grasa espesa ni 3-en-Uno multiusos dentro de la funda del cable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener un pedal de cajón suave y sin holguras, evita doblar el cable en ángulos cerrados al guardarlo, limpia el polvo de la funda cada tres meses y lubrica los extremos únicamente con PTFE seco (teflón). Ajusta el resorte de retorno a tensión media para que la maza vuelva con rapidez sin endurecer el tobillo, y revisa los prisioneros allen antes de cada concierto.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Schlagwerk CAP100",
+      "badge": "Referencia en Pedales",
+      "bestFor": "Cajoneros que buscan un pedal de cable fiable, silencioso y fácil de mantener en directo",
+      "woodOrMaterial": "Chasis metálico robusto con cable de acero recubierto y maza de goma espuma blanda",
+      "snareSystem": "Transmisión por cable remoto con ajuste de tensión de resorte y placa base para el cajón",
+      "priceRange": "115 - 145 EUR",
+      "keySpecs": [
+        "Placa metálica inferior que fija el cajón mediante su propio peso sin mordazas agresivas",
+        "Maza de espuma blanda diseñada específicamente para proteger tapas de 3 mm",
+        "Cable flexible desmontable con terminales metálicos reforzados",
+        "Apto para pie derecho o izquierdo según cómo coloques la base"
+      ],
+      "pros": [
+        "Respuesta muy silenciosa en directo sin ruidos metálicos de cadena",
+        "La maza cuida el barniz y las láminas finas del cajón sin marcarlas"
+      ],
+      "cons": [
+        "El tacto de un cable siempre tiene un punto más de latencia que una transmisión directa",
+        "Exige enrollar el cable con curva amplia al guardarlo en su funda"
+      ],
+      "analysis": "El Schlagwerk CAP100 es uno de los pedales de cajón más extendidos en escenarios acústicos porque resuelve con sencillez el problema de fijar el mecanismo sin dañar la madera: el cajón descansa sobre una placa plana conectada a la torre de la maza, mientras tu pie acciona el pedal cómodamente desde el lateral. Su cable remoto ofrece un tacto limpio y progresivo siempre que respetes su radio de curvatura al enrollarlo tras cada ensayo y mantengas limpios los puntos de giro del resorte. Es un diseño muy agradecido si buscas fiabilidad mecánica y repuestos fáciles de encontrar.",
+      "queryES": "Schlagwerk CAP100 pedal cajon",
+      "queryUS": "Schlagwerk CAP100 Cajon Pedal"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona un pedal de cajón y por qué se vuelve lento",
+      "paragraphs": [
+        "A diferencia de un pedal de bombo convencional donde la plataforma y la maza comparten un mismo eje rígido, la inmensa mayoría de pedales de cajón utilizan un cable tipo Bowden (similar al freno de una bicicleta) para que puedas sentarte cómodamente sobre el instrumento y colocar el pie en un ángulo natural.",
+        "Con el paso de los meses, el polvo de los escenarios, la pelusa de las alfombras y la humedad se cuelan por los extremos de la funda del cable. Al mezclarse con restos de grasa antigua, forman una pasta pegajosa que aumenta la fricción interna. El resultado es inmediato: sientes el pedal pesado al pisar, la maza tarda en regresar atrás y pierdes precisión en los golpes dobles."
+      ]
+    },
+    {
+      "heading": "Lubricación correcta del cable: qué producto usar y cuál evitar",
+      "paragraphs": [
+        "El error número uno al notar un pedal duro es rociar aerosoles multiusos penetrantes (tipo WD-40 clásico) o aplicar grasa densa de litio dentro de la funda. Los sprays limpiadores disuelven la lubricación original de fábrica y dejan el metal seco a los pocos días, mientras que las grasas espesas atrapan arena y frenan el deslizamiento del acero.",
+        "Lo correcto es desconectar el cable de ambos extremos cuando el pedal permita desmontarlo, limpiar la varilla expuesta con un paño seco de microfibra y aplicar un lubricante seco de teflón (PTFE) o unas gotas de aceite sintético muy fino específico para cables de cambio de bicicleta."
+      ],
+      "table": {
+        "caption": "Calendario de mantenimiento preventivo para pedales de cajón",
+        "headers": [
+          "Componente",
+          "Frecuencia",
+          "Acción recomendada",
+          "Producto adecuado",
+          "Síntoma de alerta"
+        ],
+        "rows": [
+          [
+            "Cable interno (Bowden)",
+            "Cada 3 - 6 meses",
+            "Limpiar extremos y aplicar lubricación ligera",
+            "Lubricante seco PTFE (teflón)",
+            "Tacto gomoso o retorno lento de la maza"
+          ],
+          [
+            "Resorte de retorno",
+            "Cada 6 meses",
+            "Revisar ganchos, limpiar polvo y lubricar pivote",
+            "1 gota de aceite sintético fino en el eje",
+            "Chirrido metálico agudo al pisar"
+          ],
+          [
+            "Tornillos prisioneros allen",
+            "Antes de cada bolo",
+            "Comprobar apriete en leva y soporte de maza",
+            "Llave allen de la medida exacta (sin forzar)",
+            "Juego muerto al inicio del recorrido del pie"
+          ],
+          [
+            "Maza de espuma o fieltro",
+            "Cada mes",
+            "Limpiar superficie y girar si hay desgaste",
+            "Paño ligeramente húmedo (solo en goma/espuma)",
+            "Marca negra o golpe duro contra la madera"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ajuste del resorte de tensión y ángulo de la maza",
+      "paragraphs": [
+        "El resorte lateral controla la fuerza con la que la maza regresa a su posición de reposo tras golpear la tapa del cajón. Muchos percusionistas lo aprietan al máximo buscando velocidad, pero un muelle demasiado tenso obliga a trabajar en exceso al músculo tibial anterior y provoca calambres en canciones largas.",
+        "El punto óptimo se encuentra ajustando el resorte en una tensión media y regulando el ángulo de reposo de la maza a unos 10 o 12 centímetros de la tapa frontal. Esa distancia ofrece suficiente impulso para sacar un grave profundo sin obligar a recorrer un trayecto interminable con el pie."
+      ],
+      "callout": {
+        "label": "Regla de oro al guardar el pedal",
+        "text": "Nunca dobles el cable formando un círculo pequeño para meterlo en la mochila. Un pliegue inferior a 15 centímetros de radio marca permanentemente la funda interior de teflón y arruina la suavidad del pedal para siempre."
+      }
+    },
+    {
+      "heading": "Cómo eliminar holguras y ruidos metálicos en la base",
+      "paragraphs": [
+        "Si escuchas un clic metálico cada vez que pisas o sueltas el pedal, el problema suele estar en la unión entre el eje de la plataforma y los rodamientos, o en un tornillo prisionero flojo en la leva superior. Aprieta suavemente los prisioneros con llave allen asegurando que asienten sobre la cara plana del eje.",
+        "Por último, comprueba el estado de las tiras de velcro o goma de la base del pedal: si resbala sobre tarimas barnizadas, el cable trabajará estirado en diagonal y aumentará el roce interno en la salida de la funda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite 3-en-Uno normal para lubricar el cable del pedal?",
+      "answer": "No es recomendable. Aunque al principio parece suavizar el movimiento, atrae polvo con rapidez y termina formando una pasta espesa dentro de la funda. Es mucho mejor usar lubricante seco con PTFE (teflón)."
+    },
+    {
+      "question": "¿Cómo sé si ha llegado el momento de cambiar el cable de mi pedal?",
+      "answer": "Debes sustituirlo en cuanto veas algún hilo de acero deshilachado cerca de los topes metálicos, si la funda exterior está aplastada por un golpe o si sigue atascándose tras limpiarlo."
+    },
+    {
+      "question": "¿La maza del pedal puede dañar la tapa de madera del cajón?",
+      "answer": "Las mazas específicas de espuma blanda o goma suave están pensadas para proteger tapas de 3 mm. Nunca uses una maza de plástico duro de pedal de batería directamente sobre la madera del cajón."
+    },
+    {
+      "question": "¿Qué hago si la maza rebota dos veces involuntariamente sobre la tapa?",
+      "answer": "Prueba a aumentar ligeramente la tensión del resorte de retorno o acerca un par de centímetros la posición de reposo de la maza para controlar mejor el golpe con la punta del pie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pedales-para-cajon",
+    "mejores-stompboxes-panderetas-pie",
+    "schlagwerk-cap100-pedal-cajon",
+    "cajones-stompbox-ortega",
+    "mejores-bongos-calidad-precio"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": 57,
+  "slug": "como-ecualizar-y-comprimir-cajon-en-vivo-daw",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Ecualizar (EQ) y Comprimir un Cajón en Vivo y en DAW",
+  "metaDescription": "Guía práctica sobre como ecualizar y comprimir un cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de.",
+  "primaryKeyword": "como ecualizar y comprimir un cajon",
+  "secondaryKeywords": [
+    "como ecualizar y",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como ecualizar y comprimir un cajon",
+  "amazonBrandsModels": [
+    "Shure Beta 91A"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Procesamiento dinámico y ecualización de cajón en directo (FOH) y mezcla en DAW",
+    "woodOrMaterial": "Cadena típica: Filtro paso alto (45–55 Hz) → EQ sustractiva (250–400 Hz) → Compresor (3:1 / 4:1)",
+    "snareSystem": "Control independiente de transitorio frontal (chasquido 3–6 kHz) y cuerpo trasero (80–110 Hz)",
+    "dimensions": "Ataque compresor: 15–30 ms (deja pasar el golpe) | Release: 60–120 ms (recupera antes del siguiente pulso)",
+    "tuningTip": "Recorta primero con campana estrecha entre 250 Hz y 400 Hz antes de intentar subir graves o agudos; el sonido se abrirá al instante."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ecualizar un cajón con pegada, aplica un filtro paso alto entre 45 y 55 Hz, recorta de 4 a 6 dB en la zona acartonada de 250–400 Hz y realza ligeramente 80–100 Hz (cuerpo) y 3–5 kHz (chasquido). En compresión, usa un ratio de 3:1 a 4:1 con ataque medio-lento (15–30 ms) para no aplastar el golpe inicial y liberación rápida (60–100 ms) para mantener vivo el groove.",
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Base limpia para EQ y compresión",
+      "bestFor": "Técnicos y productores que quieren una señal con grave definido y medios ya controlados desde la fuente",
+      "category": "Micrófono de superficie (Boundary) semicardioide",
+      "woodOrMaterial": "Carcasa metálica con previo integrado y conmutador de contorno",
+      "snareSystem": "Selector de recorte de medios integrado (400 Hz)",
+      "priceRange": "280 € – 330 €",
+      "keySpecs": [
+        "Conmutador de contorno que atenúa automáticamente la resonancia de caja de madera",
+        "Transitorios rápidos ideales para comprimir sin perder definición en el ataque",
+        "Respuesta sólida desde 20 Hz hasta 20 kHz",
+        "Aislamiento superior frente a otros instrumentos en directo"
+      ],
+      "pros": [
+        "Reduce drásticamente la necesidad de ecualización agresiva en la mesa",
+        "Mantiene una respuesta dinámica muy estable frente a golpes fuertes",
+        "Funciona igual de bien en un DAW de estudio que en mesas digitales de directo"
+      ],
+      "cons": [
+        "Requiere alimentación Phantom +48V",
+        "Inversión superior a la de un dinámico básico"
+      ],
+      "analysis": "La mejor ecualización empieza siempre antes de tocar ningún potenciómetro. El Shure Beta 91A entrega al previo o a la mesa una señal muy agradecida para procesar: gracias a su filtro interno de contorno en medios-graves, elimina gran parte del timbre a caja de madera cerrada que obliga a recortar con Q estrecha. Al pasarlo por un compresor con ataque de 20 ms, su cápsula de condensador conserva intacta la chispa de las notas fantasma mientras el subgrave se compacta como un bombo acústico.",
+      "queryES": "Shure Beta 91A microfono",
+      "queryUS": "Shure Beta 91A microphone"
+    },
+    {
+      "name": "Audix D6",
+      "badge": "Pegada moderna lista para mezclar",
+      "bestFor": "Cajones en bandas de pop, rock acústico o directo donde se busca un grave profundo tipo batería",
+      "category": "Micrófono dinámico de gran diafragma para graves",
+      "woodOrMaterial": "Cuerpo de aluminio mecanizado con cápsula VLM (Very Low Mass)",
+      "snareSystem": "Patrón cardioide con curva en V pre-ecualizada",
+      "priceRange": "195 € – 235 €",
+      "keySpecs": [
+        "Curva diseñada con realce natural en 60 Hz y 4–5 kHz, y recorte en medios",
+        "Cápsula de baja masa que responde rápido a los transitorios",
+        "Soporta más de 144 dB SPL sin distorsión",
+        "Tamaño compacto fácil de ubicar en pies cortos detrás de la boca"
+      ],
+      "pros": [
+        "Ofrece un sonido 'producido' casi sin tocar la EQ en mesas analógicas sencillas",
+        "Muy resistente a la realimentación en escenarios pequeños",
+        "Excelente separación cuando se toca junto a bajo eléctrico"
+      ],
+      "cons": [
+        "Su carácter en V puede resultar demasiado moderno para flamenco tradicional puro",
+        "Requiere pie de micro en la parte trasera"
+      ],
+      "analysis": "Si mezclas directos en locales sin procesador paramétrico completo o buscas que el cajón compita con un bajo eléctrico en un DAW sin pasarte horas ecualizando, el Audix D6 te da la mitad del trabajo hecho. Su cápsula atenúa de serie la franja problemática entre 300 y 600 Hz mientras empuja el subgrave y el clic de ataque. Con una compresión suave de 3:1 ya queda perfectamente asentado en la mezcla.",
+      "queryES": "Audix D6 microfono",
+      "queryUS": "Audix D6 microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anatomía frecuencial del cajón: qué ocurre en cada banda",
+      "paragraphs": [
+        "A diferencia de un bombo o una caja de batería, un cajón concentra en una única caja de madera dos mundos opuestos: la resonancia grave del recinto (entre 70 Hz y 120 Hz) y el chasquido metálico de los bordones o cuerdas (entre 2,5 kHz y 7 kHz). Entre ambos extremos existe una zona crítica, entre 200 Hz y 450 Hz, donde la madera vibra generando ese sonido hueco y nasal que solemos llamar 'cartón'.",
+        "El primer paso en cualquier mesa de directo o DAW (Logic, Cubase, Ableton, Reaper o Pro Tools) consiste en limpiar por abajo y por el centro antes de realzar nada. Si subes graves sin haber limpiado primero los 300 Hz, lo único que consigues es una mezcla borrosa que se come la claridad de las guitarras y las voces."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de ecualización (EQ) para cajón",
+      "paragraphs": [
+        "Utiliza estos puntos de partida y ajústalos siempre escuchando el contexto de la banda completa, nunca en solo durante más de diez segundos."
+      ],
+      "table": {
+        "caption": "Guía de frecuencias clave para ecualizar un cajón en vivo y estudio",
+        "headers": [
+          "Banda (Hz / kHz)",
+          "Función sonora",
+          "Acción recomendada",
+          "Notas prácticas"
+        ],
+        "rows": [
+          [
+            "Subgraves (< 45–55 Hz)",
+            "Rumble del suelo y golpes de aire",
+            "Filtro Paso Alto (HPF) 18–24 dB/oct",
+            "Limpia energía inútil que dispara el compresor"
+          ],
+          [
+            "80 – 110 Hz",
+            "Cuerpo y pegada del grave (bombo)",
+            "Realce suave (+2 a +4 dB)",
+            "Si hay bajo eléctrico, hazle hueco en 90 Hz"
+          ],
+          [
+            "250 – 400 Hz",
+            "Sonido acartonado / caja cerrada",
+            "Recorte (-4 a -8 dB) Q media",
+            "El ajuste más importante para abrir el sonido"
+          ],
+          [
+            "800 Hz – 1,5 kHz",
+            "Timbre de madera y ataque medio",
+            "Recorte leve (-2 dB) si suena duro",
+            "Déjalo neutro si tocas con escobillas"
+          ],
+          [
+            "3 – 6 kHz",
+            "Chasquido de dedos y bordonera",
+            "Realce (+2 a +4 dB) campana ancha",
+            "En directo, cuidado con acoples si pasas de +4 dB"
+          ],
+          [
+            "> 10 kHz",
+            "Aire y roce de manos / escobillas",
+            "Shelf suave (+2 dB) en estudio",
+            "En directo suele convenir un paso bajo en 12 kHz"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo comprimir un cajón sin matar el groove",
+      "paragraphs": [
+        "El percusionista trabaja con una dinámica enorme: alterna notas fantasma muy suaves con golpes de slap que pueden superar por 15 o 20 dB al resto del patrón. Sin compresión, en cuanto subes el fader para oír los matices, los golpes fuertes saturan la mezcla; pero si comprimes con un ataque demasiado rápido, aplastas el golpe inicial y el cajón pierde toda su pegada.",
+        "La configuración más musical parte de un ratio de 3:1 o 4:1, ajustando el umbral (Threshold) para obtener entre 3 y 6 dB de reducción de ganancia únicamente en los picos más altos. El secreto está en el ataque (Attack): mantenlo entre 15 ms y 30 ms para que la madera y la bordonera disparen su transitorio inicial antes de que el compresor actúe, y ajusta la liberación (Release) entre 60 ms y 120 ms para que el compresor recupere antes del siguiente golpe."
+      ],
+      "bullets": [
+        "Compresión en directo: sé conservador (3:1, máximo 4 dB de reducción) porque comprimir en exceso reduce el margen antes del acople (feedback).",
+        "Compresión paralela en DAW: duplica la pista o usa un envío hacia un bus con un compresor agresivo (ratio 8:1, ataque rápido, release rápido) y mézclalo muy sutilmente por debajo de la pista natural para ganar cuerpo sin perder transitorios.",
+        "En configuraciones de 2 micrófonos, aplica un filtro paso alto en 160 Hz en el canal frontal antes de comprimir ambos juntos en un bus de percusión."
+      ],
+      "callout": {
+        "label": "Truco de mezcla en DAW",
+        "text": "Si el chasquido suena bien pero el grave se queda corto frente a la batería o el bajo, inserta un ecualizador dinámico en 90 Hz o un saturador de cinta sutil solo en el bus del cajón para añadir armónicos audibles en altavoces pequeños."
+      }
+    },
+    {
+      "heading": "Diferencias clave entre mezclar en vivo y en estudio",
+      "paragraphs": [
+        "En un escenario real, el mayor enemigo del técnico es la realimentación acústica. Por eso, en directo conviene ser más agresivo con el filtro paso alto (subiendo hasta 55–60 Hz si el recinto retumba) y evitar realces exagerados por encima de 5 kHz si el músico tiene un monitor de cuña cerca.",
+        "En el DAW, en cambio, tienes control absoluto sobre la reverb y la imagen estéreo. Un truco muy efectivo consiste en enviar únicamente el micrófono frontal (o la banda por encima de 1,5 kHz) a una reverb de tipo Plate o Room corta (0,6 a 0,9 segundos), dejando el grave completamente seco y centrado en mono para que mantenga toda su fuerza."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes al procesar un cajón",
+      "paragraphs": [
+        "El error número uno es aplicar una puerta de ruido (Noise Gate) mal calibrada en directo. Como el cajón tiene muchísimas notas fantasma suaves entre los golpes principales, un Gate con umbral alto cortará la mitad del ritmo y hará que el instrumento suene robótico. Si necesitas limpiar ruido de fondo, es preferible mejorar la posición del micro antes que cerrar una puerta.",
+        "Otro fallo habitual consiste en ecualizar en V de forma extrema (+8 dB en 60 Hz y +8 dB en 6 kHz). En solitario puede sonar espectacular, pero dentro de una canción real ese cajón desaparecerá en cuanto entren la voz y las guitarras porque habrá perdido su presencia en los medios."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo usar compresor si el cajón va conectado por pastilla piezoeléctrica?",
+      "answer": "Sí, incluso más que con micrófono, porque las pastillas piezoeléctricas generan picos de transitorio muy agudos y punzantes. Un compresor suave (3:1) con ataque de 10–15 ms y un recorte previo en 300 Hz y 2,5 kHz redondea muchísimo el sonido."
+    },
+    {
+      "question": "¿Qué reverb funciona mejor con el cajón en un DAW?",
+      "answer": "Una reverb tipo Room pequeña o Plate corta (entre 0,5 y 0,9 segundos de cola) con filtro paso alto en el retorno de reverb a 350 Hz para que los graves nunca se emborronen."
+    },
+    {
+      "question": "¿Cómo evito que el cajón tape al bajo eléctrico en la mezcla?",
+      "answer": "Decide quién manda en los subgraves: normalmente el bajo eléctrico ocupa 50–80 Hz y el cajón puede centrar su golpe en 90–110 Hz, o viceversa. También puedes usar un ecualizador dinámico suave en sidechain."
+    },
+    {
+      "question": "¿Qué hago si el cajón suena demasiado metálico por los bordones?",
+      "answer": "Busca la frecuencia exacta del zumbido (suele estar entre 1,8 kHz y 3,5 kHz) barriendo con una campana estrecha y atenúa de 2 a 4 dB, o bien utiliza un De-esser suave ajustado en esa banda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

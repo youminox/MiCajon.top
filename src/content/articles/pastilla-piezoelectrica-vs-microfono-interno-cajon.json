@@ -1,0 +1,194 @@
+{
+  "id": 156,
+  "slug": "pastilla-piezoelectrica-vs-microfono-interno-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Pastilla Piezoeléctrica vs Micrófono Interno en Cajón: Pros",
+  "metaDescription": "Guía práctica sobre pastilla piezo vs microfono interno cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "pastilla piezo vs microfono interno cajon",
+  "secondaryKeywords": [
+    "pastilla piezo vs",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre pastilla piezo vs microfono interno cajon",
+  "amazonBrandsModels": [
+    "Meinl PA-CAJ",
+    "AKG C411 PP"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Sistemas de captación internos y de contacto para cajón",
+    "woodOrMaterial": "Cápsula piezoeléctrica / transductor de contacto / condensador de superficie",
+    "snareSystem": "Captación directa de vibración mecánica en tapa o acústica interna",
+    "dimensions": "Instalación oculta dentro del casco o adherida tras la tapa frontal",
+    "tuningTip": "Si usas pastilla piezo pasiva, conéctala a una caja DI activa o previo de alta impedancia para evitar un sonido metálico y sin cuerpo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pastilla piezoeléctrica gana por goleada en resistencia a los acoples en escenarios ruidosos y permite moverse sin pies de micro, pero entrega un timbre más seco y percusivo. El micrófono interno de superficie (boundary) captura el aire real del cajón con graves profundos y chasquido natural, aunque exige alimentación Phantom +48V y algo más de control en monitores.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Meinl PA-CAJ",
+      "badge": "Piezo Plug & Play",
+      "bestFor": "Bares pequeños, charangas acústicas y directos donde el acople es un problema constante",
+      "woodOrMaterial": "Transductor piezoeléctrico pasivo con placa metálica de control y jack de 6,3 mm",
+      "snareSystem": "Capta de forma directa la vibración de las cuerdas y la madera de la tapa",
+      "priceRange": "45 - 65 EUR",
+      "keySpecs": [
+        "Control de volumen y tono integrados en la propia placa",
+        "Salida jack estándar de 1/4 de pulgada sin necesidad de alimentación Phantom",
+        "Adhesivo de montaje reversible que no daña la madera interna",
+        "Instalación rápida en menos de cinco minutos"
+      ],
+      "pros": [
+        "Inmunidad altísima frente a acoples incluso junto a guitarras y amplificadores",
+        "No requiere pilas ni Phantom +48V en la mesa de mezclas"
+      ],
+      "cons": [
+        "Sin una caja DI adecuada puede sonar algo nasal en medios-altos",
+        "No recoge la profundidad de aire del puerto trasero como un micrófono"
+      ],
+      "analysis": "El Meinl PA-CAJ es la solución más directa para electrificar cualquier cajón acústico en minutos. Al pegarse por dentro cerca de la esquina superior o junto al bordonero, traduce la vibración física de la tapa en señal eléctrica sin captar el ruido ambiental de otros instrumentos. Su potenciómetro de tono permite recortar el brillo excesivo típico de los piezos pasivos antes de llegar a la mesa, aunque su rendimiento mejora notablemente cuando lo conectas a una caja de inyección activa.",
+      "queryES": "Meinl PA-CAJ pastilla piezo cajon",
+      "queryUS": "Meinl PA-CAJ Cajon Pickup"
+    },
+    {
+      "name": "AKG C411 PP",
+      "badge": "Transductor de Estudio",
+      "bestFor": "Percusionistas exigentes que buscan fidelidad acústica con cero interferencia externa",
+      "woodOrMaterial": "Cápsula condensadora de vibración ultraligera (18 g) en carcasa sellada",
+      "snareSystem": "Reproduce con precisión tanto el golpe grave como los matices finos del bordón",
+      "priceRange": "135 - 165 EUR",
+      "keySpecs": [
+        "Transductor de condensador por contacto con respuesta de 10 Hz a 18 kHz",
+        "Conector XLR estándar con alimentación Phantom (9 a 52V)",
+        "Incluye masilla adhesiva reutilizable que no daña el barniz",
+        "Aislamiento total frente al sonido de otros músicos en el escenario"
+      ],
+      "pros": [
+        "Respuesta mucho más natural y equilibrada que un piezo cerámico barato",
+        "Pesa solo 18 gramos, por lo que no frena la vibración de la tapa de 3 mm"
+      ],
+      "cons": [
+        "Requiere alimentación Phantom +48V desde la mesa o previo",
+        "Precio notablemente superior al de una pastilla pasiva básica"
+      ],
+      "analysis": "El AKG C411 PP ocupa un terreno intermedio brillante entre la pastilla piezoeléctrica tradicional y el micrófono de aire. Aunque se adhiere directamente a la madera como un piezo, utiliza tecnología de condensador para captar la vibración de la tapa con una linealidad sorprendente desde los 10 Hz. Eso se traduce en un grave firme y unos agudos detallados sin el carácter metálico de las pastillas económicas, manteniendo un rechazo casi absoluto al feedback en escenarios con monitores potentes.",
+      "queryES": "AKG C411 PP microfono contacto",
+      "queryUS": "AKG C411 PP Contact Microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo capta el sonido cada sistema dentro del cajón",
+      "paragraphs": [
+        "Una pastilla piezoeléctrica es un transductor de contacto: convierte la deformación mecánica de la madera en señal eléctrica. Al ir pegada en la cara interna de la tapa frontal o en un lateral, solo escucha lo que vibra físicamente en ese punto exacto. No capta el aire que sale por el agujero trasero ni el sonido de los amplificadores cercanos.",
+        "Por el contrario, un micrófono interno —habitualmente un condensador de superficie o boundary colocado sobre una espuma en la base del cajón— recoge la presión acústica del interior de la caja de resonancia. Escucha tanto el golpe de la tapa como el rebote de las ondas graves dentro del mueble, ofreciendo una imagen mucho más fiel a lo que oye el público en acústico."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: Piezo pasivo vs Transductor de contacto vs Micrófono interno",
+        "headers": [
+          "Criterio técnico",
+          "Piezo pasivo (ej. Meinl PA-CAJ)",
+          "Transductor condensador (ej. AKG C411 PP)",
+          "Micrófono interno de superficie (Boundary)"
+        ],
+        "rows": [
+          [
+            "Principio de captación",
+            "Vibración mecánica de la madera",
+            "Vibración mecánica con cápsula condensadora",
+            "Presión acústica del aire interno"
+          ],
+          [
+            "Resistencia al acople (Feedback)",
+            "Muy alta (casi inmune)",
+            "Muy alta",
+            "Media (requiere corte de resonancias)"
+          ],
+          [
+            "Naturalidad en graves (50-90 Hz)",
+            "Seca, requiere EQ y caja DI",
+            "Firme y equilibrada",
+            "Profunda, orgánica y envolvente"
+          ],
+          [
+            "Alimentación Phantom +48V",
+            "No necesita",
+            "Sí (9V a 52V)",
+            "Sí (+48V estándar)"
+          ],
+          [
+            "Derrame de otros instrumentos",
+            "Nulo",
+            "Prácticamente nulo",
+            "Bajo, aunque capta bombos o bajos cercanos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ventajas y límites reales de la pastilla piezoeléctrica",
+      "paragraphs": [
+        "La gran baza de la pastilla piezoeléctrica es su fiabilidad en directo cuando no controlas el equipo de sonido. Si tocas en terrazas, salas pequeñas con el monitor pegado al cajón o pasacalles amplificados, un micrófono de aire tiende a acoplarse en torno a los 120-200 Hz en cuanto subes la ganancia. El piezo aguanta volúmenes de escenario altísimos sin silbar.",
+        "Su punto débil está en el timbre bruto y la impedancia. Una pastilla cerámica pasiva conectada directamente a una entrada de línea normal pierde graves y suena artificialmente nasal. Para domarla hace falta conectarla a una caja de inyección activa (DI) o a un previo acústico de alta impedancia, y recortar ligeramente entre 1,5 y 3 kHz en la mesa de mezclas."
+      ],
+      "bullets": [
+        "Ideal para bandas con batería, guitarras eléctricas o vientos que generan mucho volumen en escenario.",
+        "Permite mover el cajón o inclinarlo libremente sin perder el eje de captación.",
+        "El punto donde pegues la pastilla cambia por completo el balance entre grave y bordón."
+      ]
+    },
+    {
+      "heading": "Por qué muchos técnicos prefieren el micrófono interno",
+      "paragraphs": [
+        "Cuando el objetivo es grabar en estudio o tocar en teatros y auditorios con un buen técnico de sonido, el micrófono interno de superficie sigue siendo el estándar profesional. Al captar el volumen de aire de la caja, conserva la madera cálida del abedul o del caoba y reproduce con naturalidad las notas fantasma y el roce de las escobillas.",
+        "El inconveniente práctico radica en la gestión de las resonancias internas. Un cajón cerrado actúa como una cavidad resonante con un pico pronunciado entre 100 y 160 Hz. Si metes un micrófono dentro sin ecualizar, ese pico puede sonar encajonado, por lo que suele requerir un recorte de 3 a 5 dB en esa zona y una base de espuma para aislarlo de golpes en el suelo."
+      ],
+      "callout": {
+        "label": "Truco de directo híbrido",
+        "text": "Si tienes un bolo exigente con monitores altos, coloca la pastilla piezoeléctrica para enviarla a tus monitores de suelo (cero acoples) y usa un micrófono interno o trasero solo para la mezcla principal hacia el público (PA)."
+      }
+    },
+    {
+      "heading": "Dónde colocar una pastilla o un micro interno sin perder graves",
+      "paragraphs": [
+        "Si optas por una pastilla de contacto como el Meinl PA-CAJ o el AKG C411 PP, nunca la pegues justo en el centro de la tapa frontal: recibirás demasiada energía de golpe directo y correrás el riesgo de saturar el previo con los picos del bombo. El punto dulce suele estar en el interior de la tapa, a unos 6-10 cm de la esquina superior derecha o izquierda, o bien en el panel lateral superior cerca de la unión con la tapa.",
+        "Para un micrófono interno de superficie, apóyalo sobre una toalla doblada o espuma acústica en el suelo del cajón, apuntando hacia el tercio inferior de la tapa frontal. Si lo acercas demasiado al agujero trasero aumentarás el grave subgrave, mientras que si lo orientas ligeramente hacia arriba ganarás definición en el chasquido de las cuerdas."
+      ]
+    },
+    {
+      "heading": "Cuál elegir según tu tipo de bolos y presupuesto",
+      "paragraphs": [
+        "Tu decisión debe partir del entorno en el que tocas el 80% de las veces. Si tocas en grupos de rumba, pop acústico en bares o escenarios sin prueba de sonido larga, una pastilla piezoeléctrica con control de volumen te ahorrará dolores de cabeza y te permitirá enchufarte en treinta segundos.",
+        "Si trabajas con técnico propio, grabas maquetas en casa o buscas la máxima fidelidad de madera y bordón para flamenco tradicional o música criolla, invierte en un micrófono interno de condensador o en un transductor de contacto de gama alta como el AKG C411 PP."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una pastilla piezoeléctrica de guitarra en un cajón?",
+      "answer": "Técnicamente funciona porque ambos sistemas captan vibración de madera, pero las pastillas específicas de cajón o transductores como el AKG C411 soportan mejor los picos de presión de un golpe de mano y suelen incorporar control de volumen o mejor respuesta en subgraves."
+    },
+    {
+      "question": "¿El micrófono interno dentro del cajón necesita pie de micro?",
+      "answer": "Si utilizas un micrófono de superficie (boundary), no necesita pie: reposa directamente sobre una espuma en la base interior del cajón. Solo los micrófonos de pinza o dinámicos externos requieren soporte o pinza en el puerto trasero."
+    },
+    {
+      "question": "¿Por qué mi pastilla piezoeléctrica suena a lata al conectarla a la mesa?",
+      "answer": "Ocurre por un desajuste de impedancia al enchufar un piezo pasivo en una entrada de línea estándar. Conectarlo a través de una caja de inyección activa (DI) y atenuar ligeramente los medios-agudos devuelve el cuerpo natural."
+    }
+  ]
+}

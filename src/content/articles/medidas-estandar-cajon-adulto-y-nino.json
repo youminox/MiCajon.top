@@ -1,0 +1,185 @@
+{
+  "id": 256,
+  "slug": "medidas-estandar-cajon-adulto-y-nino",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-peruanos-2en1",
+  "title": "Medidas Estándar de un Cajón según tu Estatura y Edad",
+  "metaDescription": "Guía práctica sobre medidas estandar de un cajon peruano y flamenco: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "medidas estandar de un cajon peruano y flamenco",
+  "secondaryKeywords": [
+    "medidas estandar de",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre medidas estandar de un cajon peruano y flamenco",
+  "amazonBrandsModels": [
+    "Schlagwerk 2inOne CP403"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón peruano y flamenco (talla adulto, medio y junior)",
+    "woodOrMaterial": "Abedul báltico o haya de 7–9 capas y tapa de 2,5–3 mm",
+    "snareSystem": "Sin bordón (peruano), cuerdas en V o bordonera extraíble (2inOne)",
+    "dimensions": "Estándar adulto: 48–50 × 30 × 30 cm | Junior: 38–42 × 24 × 24 cm",
+    "tuningTip": "Comprueba que al sentarte tus rodillas queden a 90° y tus dedos alcancen la zona media de la tapa sin encorvar la zona lumbar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las medidas estándar de un cajón flamenco o peruano para adulto son 48 a 50 cm de alto, 30 cm de ancho y 30 cm de profundidad. Para niños de 4 a 8 años conviene un cajón infantil de 33 a 38 cm de alto, mientras que para jóvenes o adultos de menos de 1,60 m resulta más ergonómico un modelo medio (Medium) de 42 a 45 cm de altura.",
+  "products": [
+    {
+      "name": "Schlagwerk 2inOne CP403 (Tamaño Medio / Juvenil)",
+      "badge": "Referencia ergonómica talla media",
+      "bestFor": "Jóvenes de 8 a 14 años, escuelas de música y adultos de estatura baja",
+      "woodOrMaterial": "Cuerpo de abedul de 8 capas con tapa de haya de 3 mm",
+      "snareSystem": "Bordonera desmontable 2inOne de 40 espirales",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Altura reducida de 45 cm (5 cm menos que el CP404 estándar)",
+        "Base de 30 × 30 cm que mantiene una buena proyección de graves",
+        "Bordonera extraíble para alternar cajón flamenco y peruano tradicional",
+        "Fabricado en Alemania con acabados suaves en los cantos"
+      ],
+      "pros": [
+        "Permite apoyar los pies planos en el suelo a percusionistas de 1,40 a 1,62 m",
+        "Misma calidad sonora y construcción profesional que su hermano mayor CP404",
+        "Muy cómodo para transportar en sesiones largas"
+      ],
+      "cons": [
+        "Resulta algo bajo para personas que superen el 1,75 m de estatura",
+        "Tiene un punto menos de subgrave que la versión de 50 cm"
+      ],
+      "analysis": "El Schlagwerk 2inOne CP403 demuestra que reducir la altura de un cajón no significa perder calidad acústica. Con sus 45 × 30 × 30 cm, conserva exactamente la misma anchura y profundidad de un cajón profesional de adulto, pero rebaja cinco centímetros el asiento para evitar que jóvenes de entre 9 y 14 años o adultos de estatura menor tengan que forzar los tobillos o encorvar la espalda para golpear el centro de la tapa. Además, su sistema de bordonera extraíble permite estudiar tanto patrones peruanos limpios como ritmos flamencos y pop con chasquido.",
+      "queryES": "Schlagwerk 2inOne CP403",
+      "queryUS": "Schlagwerk 2inOne CP403"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-medidas-estandar",
+      "heading": "Por qué el estándar de adulto es 48–50 × 30 × 30 cm",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cajón nació en Perú con proporciones variables heredadas de cajas de embalaje y fruta, la lutería moderna convergió hacia un estándar muy preciso de 48 a 50 centímetros de alto por 30 centímetros de ancho y 30 centímetros de fondo. Estas dimensiones no son caprichosas: buscan el equilibrio entre volumen interno de aire para generar graves por debajo de los 90 Hz y ergonomía para un adulto de entre 1,65 m y 1,88 m.",
+        "La altura de 48 a 50 cm permite que las piernas formen un ángulo cercano a los 90 grados con las plantas de los pies apoyadas en el suelo. Al mismo tiempo, la anchura de 30 cm ofrece espacio suficiente para separar cómodamente las rodillas sin que golpeen los antebrazos al atacar los bordes superiores."
+      ]
+    },
+    {
+      "id": "diferencias-peruano-vs-flamenco",
+      "heading": "Diferencias dimensionales entre cajón peruano y cajón flamenco",
+      "level": 2,
+      "paragraphs": [
+        "El cajón peruano tradicional suele tener una base ligeramente más rectangular o profunda (por ejemplo, 48 × 32 × 34 cm) y una boca trasera algo más amplia para enfatizar la resonancia grave de la madera sin bordones metálicos. Algunos constructores peruanos también emplean tapas algo más gruesas (3,5 a 4 mm) para resistir golpes secos de palma en landó o festejo.",
+        "El cajón flamenco moderno, en cambio, tiende a estabilizarse en 48–49 × 30 × 30 cm con tapas finas de 2,5 a 3 mm. Al ser un poco más estrecho y llevar tapas más delgadas, responde con mayor velocidad a los dedos (galopes, redobles y notas fantasma) y favorece el contacto nítido con las cuerdas en V."
+      ]
+    },
+    {
+      "id": "tabla-medidas-estatura-edad",
+      "heading": "Tabla de referencia: medidas recomendadas según estatura y edad",
+      "level": 2,
+      "paragraphs": [
+        "Elegir un cajón demasiado alto obliga al alumno a tocar de puntillas y sobrecarga los lumbares al inclinarse hacia delante. Por el contrario, un cajón excesivamente bajo comprime las caderas y limita la fuerza del golpe grave. Utiliza esta tabla como guía práctica antes de comprar:"
+      ],
+      "table": {
+        "caption": "Guía de tallas de cajón según edad y estatura del percusionista",
+        "headers": [
+          "Perfil / Edad",
+          "Estatura aproximada",
+          "Altura ideal del cajón",
+          "Base recomendada (An × Pr)",
+          "Observación técnica"
+        ],
+        "rows": [
+          [
+            "Niños pequeños (4–7 años)",
+            "1,00 m – 1,25 m",
+            "33 – 38 cm",
+            "24 × 24 cm",
+            "Formato Mini o Kinder; ligero (< 2,8 kg) para moverlo sin ayuda"
+          ],
+          [
+            "Niños y preadolescentes (8–12 años)",
+            "1,25 m – 1,50 m",
+            "40 – 45 cm",
+            "26–30 × 26–30 cm",
+            "Talla Junior o Medium (ej. Schlagwerk CP403)"
+          ],
+          [
+            "Adultos de talla baja o jóvenes",
+            "1,50 m – 1,64 m",
+            "45 – 47 cm",
+            "30 × 30 cm",
+            "Cajones de 47 cm (como La Rosa Blackie) o modelos Medium"
+          ],
+          [
+            "Adulto estándar",
+            "1,65 m – 1,88 m",
+            "48 – 50 cm",
+            "30 × 30 cm",
+            "Medida universal con mayor oferta de fundas y accesorios"
+          ],
+          [
+            "Personas muy altas (> 1,90 m)",
+            "Más de 1,90 m",
+            "50 – 52 cm (+ cojín)",
+            "30 × 32 cm",
+            "Usar un cojín de 2–3 cm sobre un cajón de 50 cm evita dolor lumbar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ergonomia-y-errores-habituales",
+      "heading": "Errores posturales habituales por usar una medida incorrecta",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en escuelas de música y clases particulares es sentar a un niño de siete años en un cajón estándar de 50 cm. Al no llegar con los talones al suelo, el niño pierde estabilidad cuando inclina el cajón o golpea el grave, y acaba arqueando la espalda hacia atrás para compensar el equilibrio.",
+        "El segundo error habitual en adultos altos (más de 1,88 m) es tocar durante horas en un cajón de 46 o 47 cm con las rodillas elevadas por encima de la cadera. Esa postura bloquea el movimiento natural de los brazos al bajar hacia el centro de la tapa y genera fatiga en los hombros. Si ya tienes un cajón algo bajo, un pad de goma EVA de 3 centímetros soluciona el problema al instante."
+      ],
+      "bullets": [
+        "Prueba del ángulo de 90°: sentado en el centro del cajón, muslos y pantorrillas deben formar un ángulo recto.",
+        "Prueba del alcance: con la espalda recta, las yemas de los dedos deben llegar cómodamente al tercio central de la tapa para el grave.",
+        "Prueba de inclinación: al bascular el cajón hacia atrás entre las piernas, los pies deben frenar el peso sin esfuerzo."
+      ],
+      "callout": {
+        "label": "Cómo medir el tamaño de funda compatible",
+        "text": "Si compras un cajón estándar de 48–50 × 30 × 30 cm, casi cualquier funda acolchada estándar del mercado te servirá. Sin embargo, si eliges un cajón ancho (32 cm) o alto (52 cm), mide siempre el contorno exterior incluyendo las patas de goma antes de pedir la funda."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cajón infantil de 38 cm suena bien o es un juguete?",
+      "answer": "Los modelos infantiles de marcas serias como Schlagwerk, Meinl o La Rosa están fabricados con abedul real y bordones de verdad. Tienen menos subgrave por su menor volumen interno, pero su timbre agudo es muy musical y perfecto para que los niños desarrollen oído y técnica."
+    },
+    {
+      "question": "¿Qué medida de cajón es mejor si lo van a compartir un adulto y un niño?",
+      "answer": "Un modelo de talla media de 45 × 30 × 30 cm (como el Schlagwerk CP403) es el mejor compromiso. El adulto puede añadir un cojín de goma grueso para ganar 3 cm de altura cuando toque, y el niño podrá apoyar los pies con mucha más comodidad que en uno de 50 cm."
+    },
+    {
+      "question": "¿Influye la profundidad del cajón en el sonido grave?",
+      "answer": "Sí. Aumentar la profundidad de 30 a 32 o 34 cm amplía el volumen interno de aire y baja ligeramente la frecuencia de resonancia fundamental, ofreciendo un grave más profundo y redondo, aunque hace el cajón algo más voluminoso de transportar."
+    },
+    {
+      "question": "¿Cuál es la medida estándar de la boca trasera del cajón?",
+      "answer": "La mayoría de cajones flamencos y peruanos cuentan con una boca trasera circular de entre 11,5 y 13 cm de diámetro, situada en el tercio superior o central de la tapa trasera para equilibrar la salida de aire y evitar que el grave suene hueco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-peruanos-tradicionales",
+    "mejores-cajones-2-en-1-bordonera-extraible",
+    "schlagwerk-2inone-cp404",
+    "schlagwerk-2inone-cp408-dark-oak",
+    "mejores-bongos-calidad-precio"
+  ]
+}

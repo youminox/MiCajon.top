@@ -1,0 +1,173 @@
+{
+  "id": 126,
+  "slug": "cajon-peruano-quijada-cajita-ensamble-criollo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-peruanos-2en1",
+  "title": "Cajón, Quijada de Burro y Cajita: El Ensamble Afroperuano",
+  "metaDescription": "Guía práctica sobre instrumentos percusion afroperuana cajon quijada cajita: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "instrumentos percusion afroperuana cajon quijada cajita",
+  "secondaryKeywords": [
+    "instrumentos percusion afroperuana",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre instrumentos percusion afroperuana cajon quijada cajita",
+  "amazonBrandsModels": [
+    "Schlagwerk La Perú CP4005"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Trío base del ensamble de percusión afroperuana (cajón, quijada y cajita)",
+    "woodOrMaterial": "Cajón de madera pura sin bordones (cedro, mohena o abedul), hueso curado y cajita de madera",
+    "snareSystem": "Sin bordonera metálica; tapa fina atornillada arriba para el efecto natural de madera",
+    "dimensions": "Cajón ~48x30x32 cm; Cajita colgada ~20x16x14 cm; Quijada natural o fibra",
+    "tuningTip": "En el ensamble criollo, deja los tornillos superiores de la tapa del cajón ligeramente flojos para conseguir el zumbido de madera sin usar espirales de acero."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ensamble tradicional afroperuano se apoya en tres instrumentos complementarios que no se pisan en frecuencias: el cajón peruano sostiene el grave y la base armónica sin bordonera metálica; la quijada de burro aporta el ataque seco y el zumbido rasgado en los tiempos agudos; y la cajita afroperuana marca la síncopa y los cortes melódicos con un golpe de baqueta y tapa abatible.",
+  "products": [
+    {
+      "name": "Schlagwerk La Perú CP4005",
+      "badge": "Referencia versátil",
+      "bestFor": "Percusionistas que buscan el grave profundo peruano con opción de madera pura o cuerdas ajustables",
+      "woodOrMaterial": "Cuerpo de abedul y tapa frontal de haya (Beechwood)",
+      "snareSystem": "Cuerdas internas ajustables individualmente (pueden destensarse por completo)",
+      "priceRange": "220 € - 260 €",
+      "keySpecs": [
+        "Inspirado en la tradición del cajón criollo peruano",
+        "Tornillos inferiores para aflojar las cuerdas hasta lograr toque 100 % madera",
+        "Grave profundo de gran proyección para festejo, landó y vals",
+        "Fabricación artesanal alemana con acabado natural"
+      ],
+      "pros": [
+        "Permite pasar de sonido criollo puro sin cuerdas a un matiz más moderno en segundos",
+        "Grave cálido y redondo que dialoga sin saturar con guitarra criolla",
+        "Excelente respuesta en el borde superior para golpes secos de madera"
+      ],
+      "cons": [
+        "Precio de gama media-alta frente a cajones de iniciación",
+        "Requiere llave Allen incluida si quieres reajustar la tensión de las cuerdas"
+      ],
+      "analysis": "Aunque nació en un taller alemán, el Schlagwerk La Perú CP4005 rinde homenaje directo al cajón peruano clásico. Su principal ventaja para quienes tocan música criolla y afroperuana es que las cuerdas internas pueden destensarse por completo desde la base, dejando la tapa de haya libre para sonar con la pureza de la madera tradicional en landó o festejo. Además, su caja de resonancia ofrece un grave ancho y terroso que empasta de maravilla con la guitarra acústica, la quijada y la cajita sin invadir el rango agudo de estos últimos.",
+      "queryES": "Schlagwerk La Peru CP4005 cajon",
+      "queryUS": "Schlagwerk La Peru CP4005 cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Arquitectura sonora del ensamble criollo y afroperuano",
+      "paragraphs": [
+        "Cuando escuchas un festejo, un landó o una zamacueca bien tocados, da la impresión de que una sección rítmica enorme está sonando al mismo tiempo. En realidad, esa riqueza nace de la separación quirúrgica de frecuencias entre tres instrumentos humildes pero complementarios: el cajón peruano ocupa el territorio grave-medio, la quijada de burro limpia el espectro con un chasquido granular y la cajita afroperuana dibuja acentos agudos en madera.",
+        "A diferencia de un conjunto flamenco moderno donde el cajón lleva bordonera metálica y abarca todo el rango, en la tradición peruana el cajón no necesita espirales de acero porque ese brillo agudo ya lo proporcionan la quijada y la cajita. Respetar ese espacio evita que el grupo suene embarrado en salas pequeñas."
+      ],
+      "table": {
+        "caption": "Reparto de frecuencias y función rítmica en el trío afroperuano",
+        "headers": [
+          "Instrumento",
+          "Rango de frecuencia",
+          "Función en el compás",
+          "Géneros principales"
+        ],
+        "rows": [
+          [
+            "Cajón peruano",
+            "Graves (70-180 Hz) y madera media",
+            "Pulso base, diálogo con el bajo y cortes",
+            "Festejo, landó, vals peruano, marinera"
+          ],
+          [
+            "Quijada de burro",
+            "Medios-agudos y brillo (1,5-6 kHz)",
+            "Zumbido rítmico y rasqueteo en contratiempo",
+            "Festejo, zamacueca, panalivio, son de los diablos"
+          ],
+          [
+            "Cajita afroperuana",
+            "Agudos definidos de madera (800 Hz-3 kHz)",
+            "Síncopa, contrapunto y llamadas de baile",
+            "Son de los diablos, festejo, agua'e nieve"
+          ],
+          [
+            "Cencerro / campana (apoyo)",
+            "Agudos metálicos penetrantes",
+            "Clave o cáscara en secciones de clímax",
+            "Festejo rápido y arreglos contemporáneos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El cajón peruano tradicional: madera pura y falso bordón",
+      "paragraphs": [
+        "El cajón peruano clásico se construye sin cuerdas ni bordoneras internas. Todo su carácter proviene del grosor de la tapa (habitualmente entre 3 y 3,5 mm en maderas como lupuna, cedro o abedul) y de la forma en que se clava o atornilla al marco. En la parte superior, los tornillos o clavos se dejan intencionadamente más sueltos para que la tapa golpee sutilmente contra el bastidor, creando un chasquido amaderado llamado falso bordón.",
+        "En géneros como el landó (en compás de 12/8 o 6/4 lento y cadencioso), el percusionista busca un grave profundo con la palma relajada en el centro, alternado con golpes secos de dedos en el borde superior. En el festejo, el tempo sube y la mano derecha alterna rápidamente entre el grave y el agudo mientras la izquierda rellena los contratiempos con toques fantasma casi imperceptibles."
+      ],
+      "callout": {
+        "label": "Consejo de técnica tradicional",
+        "text": "Si tocas música criolla con un cajón 2 en 1 moderno, retira por completo la bordonera. Un bordón metálico activo choca directamente con el zumbido natural de la quijada de burro y resta autenticidad al vals y al landó."
+      }
+    },
+    {
+      "heading": "Cómo se toca la quijada de burro sin dañar el instrumento",
+      "paragraphs": [
+        "La quijada de burro (o su versión contemporánea de fibra sintética fabricada por marcas como LP o Meinl) funciona por vibración simpática: al curar el hueso maxilar, los molares quedan ligeramente flojos dentro de sus alvéolos. Al golpear la parte ancha del hueso con la base de la palma o el puño, los dientes chocan entre sí produciendo un trémolo vibrante imposible de imitar con otro instrumento.",
+        "Además del golpe seco, el músico sostiene la quijada por la parte estrecha del mentón y desliza una baqueta o asta de madera sobre la hilera de dientes (rasqueteo) para crear frases ascendentes y descendentes. En el festejo, la combinación clásica alterna un golpe de palma en el tiempo fuerte seguido de un rasqueteo corto en el contratiempo."
+      ],
+      "bullets": [
+        "Sujeta la quijada con firmeza por la punta delantera sin apretar la zona de los molares para no apagar el zumbido.",
+        "Golpea siempre con la parte carnosa de la palma (zona hipotenar), nunca con los nudillos duros si usas hueso natural.",
+        "Si tocas en lugares muy húmedos, guarda la quijada en una funda ventilada con bolsitas de sílice para evitar que la humedad hinche el hueso y bloquee los dientes."
+      ]
+    },
+    {
+      "heading": "La cajita afroperuana: técnica de baqueta y tapa abatible",
+      "paragraphs": [
+        "Nacida de las antiguas cajas de limosna de madera, la cajita afroperuana se cuelga al cuello mediante una correa de cuero o tela, quedando apoyada a la altura del abdomen. Tiene una tapa superior sujeta con una bisagra que el músico abre y cierra con la mano izquierda mientras percute el lateral o el borde superior con una baqueta de madera en la mano derecha.",
+        "Su magia reside en el juego tímbrico de la mano izquierda: al abrir la tapa y golpear el costado, la caja resuena abierta con un tono hueco; al cerrarla de golpe contra el cuerpo o acompañarla con la baqueta, produce un clack agudo muy cortante. En el Son de los Diablos y el festejo, la cajita actúa como un diálogo melódico que responde a los cortes del cajón y empuja al bailarín."
+      ]
+    },
+    {
+      "heading": "Errores habituales al montar un ensamble afroperuano",
+      "paragraphs": [
+        "El fallo más común en agrupaciones que empiezan a explorar la música criolla es trasladar la dinámica del rock o del flamenco moderno al repertorio peruano. Si el cajonero toca con demasiada fuerza y con bordón activado, obliga al músico de la quijada y al de la cajita a golpear al límite, perdiendo la cadencia elástica y el fraseo sutil que definen al género.",
+        "Otro error frecuente es doblar exactamente los mismos acentos entre el cajón y la cajita. Mientras el cajón marca la base rítmica estable (por ejemplo, el patrón característico del festejo o la síncopa del landó), la cajita debe respirar en los huecos que deja el cajón, alternando golpes de tapa cerrada con acentos de baqueta en los silencios."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un cajón flamenco para tocar música afroperuana?",
+      "answer": "Sí, siempre que sea un modelo 2 en 1 con bordonera extraíble o cuerdas que puedas destensar por completo. Si tocas con las espirales pegadas a la tapa, el sonido perderá el carácter seco y amaderado del cajón peruano y competirá con la quijada."
+    },
+    {
+      "question": "¿Es mejor una quijada de burro natural o una vibraslap / quijada de fibra?",
+      "answer": "La quijada de hueso natural ofrece un timbre orgánico, complejo y con rasqueteo auténtico sobre los dientes. Las versiones de fibra o el vibraslap son mucho más resistentes a golpes y cambios de clima, ideales para giras o uso escolar intensivo."
+    },
+    {
+      "question": "¿Qué madera es la más tradicional en el cajón peruano?",
+      "answer": "Históricamente en Perú se emplean maderas locales como el cedro, la mohena o la lupuna para la tapa. En modelos comerciales disponibles en Europa y Norteamérica, el abedul y la haya de tapa fina ofrecen la respuesta más cercana en calidez y pegada."
+    },
+    {
+      "question": "¿Cómo se afina el falso bordón en un cajón sin cuerdas?",
+      "answer": "Se ajusta aflojando ligeramente los dos o cuatro tornillos de las esquinas superiores de la tapa frontal. Basta con girarlos un cuarto o medio giro hacia la izquierda hasta que la madera vibre levemente contra el marco al tocar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-peruanos-tradicionales",
+    "mejores-cajones-2-en-1-bordonera-extraible",
+    "schlagwerk-2inone-cp404",
+    "schlagwerk-2inone-cp408-dark-oak",
+    "mejores-bongos-calidad-precio"
+  ]
+}

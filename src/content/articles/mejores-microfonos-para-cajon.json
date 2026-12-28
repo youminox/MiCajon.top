@@ -1,0 +1,334 @@
+{
+  "id": 17,
+  "slug": "mejores-microfonos-para-cajon",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Mejores Micrófonos para Cajón en Directo y Estudio",
+  "metaDescription": "Ranking actualizado de mejores microfonos para cajon: comparamos Shure Beta 91A, Sennheiser e 901 y rivales en Amazon España y USA/Latam.",
+  "primaryKeyword": "mejores microfonos para cajon",
+  "secondaryKeywords": [
+    "shure beta 91a",
+    "sennheiser e 901",
+    "comparativa amazon",
+    "cajon percusion"
+  ],
+  "searchIntentSummary": "Ranking pilar de mejores microfonos para cajon con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Sennheiser e 901",
+    "Behringer BA 19A",
+    "Shure SM57",
+    "Audix D6"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Microfonía para cajón flamenco y peruano",
+    "woodOrMaterial": "Cápsulas de condensador de superficie (PZM) y dinámicas de bobina móvil",
+    "snareSystem": "Captura dual de puerto trasero (50–120 Hz) y tapa delantera (2–6 kHz)",
+    "dimensions": "Micrófonos de perfil bajo (13–20 mm) o cuerpo dinámico estándar",
+    "tuningTip": "Coloca un micrófono de superficie sobre espuma dentro del cajón y, si necesitas más ataque de bordón, suma un dinámico frontal a 15 cm invertido de fase."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "13 min de lectura",
+  "wordCount": 2569,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-microfonos-para-cajon.webp",
+  "imageAlt": "Micrófono de superficie negro mate semicardioide junto al puerto acústico trasero de un cajón artesanal de madera con cable XLR en estudio",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Shure Beta 91A encabeza nuestro ranking de mejores micrófonos para cajón por su respuesta de superficie semicardioide, su interruptor de contorno de medios y su capacidad para capturar grave profundo y chasquido de bordón con una sola cápsula dentro de la caja. Como alternativa de gama alta con mayor resistencia mecánica destaca el Sennheiser e 901, mientras que el Behringer BA 19A cubre presupuestos ajustados con solvencia.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores micrófonos para cajón en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo / Patrón",
+      "Respuesta en frecuencia",
+      "SPL máx.",
+      "Colocación ideal",
+      "Perfil de uso"
+    ],
+    "rows": [
+      [
+        "Shure Beta 91A",
+        "Condensador superficie / Semicardioide",
+        "20 Hz – 20 kHz",
+        "155 dB",
+        "Interior sobre toalla o puerto trasero",
+        "Estudio, gira y directo profesional"
+      ],
+      [
+        "Sennheiser e 901",
+        "Condensador superficie / Semicardioide",
+        "20 Hz – 20 kHz",
+        "154 dB",
+        "Interior plano sin soporte adicional",
+        "Directo exigente y escenarios ruidosos"
+      ],
+      [
+        "Behringer BA 19A",
+        "Condensador superficie / Semicardioide",
+        "50 Hz – 18 kHz",
+        "150 dB",
+        "Interior sobre base antideslizante",
+        "Ensayos, bolos locales y home studio"
+      ],
+      [
+        "Shure SM57",
+        "Dinámico / Cardioide",
+        "40 Hz – 15 kHz",
+        "Muy alto (sin clip)",
+        "Frontal a 12–20 cm de la tapa",
+        "Ataque de bordones o refuerzo frontal"
+      ],
+      [
+        "Audix D6",
+        "Dinámico / Cardioide",
+        "30 Hz – 15 kHz",
+        "144 dB",
+        "Al ras del puerto acústico trasero",
+        "Subgrave potente en bandas con batería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Mejor en general",
+      "bestFor": "Sonorizar cajón con un solo micrófono en directo y estudio sin soportes",
+      "woodOrMaterial": "Chasis metálico fundido con rejilla de acero reforzado",
+      "snareSystem": "Cápsula de condensador electret con preamplificador integrado y selector de contorno",
+      "priceRange": "280 € – 330 €",
+      "keySpecs": [
+        "Patrón polar semicardioide (hemisférico)",
+        "Respuesta de 20 Hz a 20 kHz con SPL máximo de 155 dB",
+        "Interruptor de recorte en 400 Hz (-7 dB) para limpiar sonido encajonado",
+        "Alimentación Phantom 11–52 V y conector XLR integrado en el cuerpo"
+      ],
+      "pros": [
+        "Captura grave firme y definición de bordón en una sola toma interna",
+        "El filtro de medios-graves elimina al instante la resonancia de caja",
+        "Elimina pies de micro en escenarios pequeños o tablaos"
+      ],
+      "cons": [
+        "Requiere alimentación Phantom +48 V en mesa o interfaz",
+        "Si el percusionista mueve mucho el cajón conviene fijarlo con espuma fina"
+      ],
+      "analysis": "El Shure Beta 91A se ha convertido en el estándar de facto entre técnicos de sonido directo y percusionistas de gira porque resuelve el problema principal del cajón: reproducir la patada grave de 60 a 90 Hz sin perder el brillo de las cuerdas o bordones delanteros. Al apoyarse en el fondo interior sobre una lámina fina de gomaespuma o un paño doblado, su patrón semicardioide aprovecha el límite acústico de la madera para ganar sensibilidad y rechazar acoples de monitores cercanos. Su conmutador plano o de atenuación en medios resulta decisivo en salas pequeñas: en posición de recorte, atenúa la banda de 400 Hz donde la mayoría de cajones de abedul generan sonido hueco, dejando espacio limpio para guitarras flamencas y voces. Soporta presiones de 155 dB sin distorsión, de modo que tolera golpes fuertes con maza de pedal sin comprimir el transitorio inicial.",
+      "queryES": "Shure Beta 91A",
+      "queryUS": "Shure Beta 91A"
+    },
+    {
+      "name": "Sennheiser e 901",
+      "badge": "Alternativa pro",
+      "bestFor": "Escenarios con alto volumen de escenario y máxima pegada natural",
+      "woodOrMaterial": "Carcasa metálica robusta con base de goma amortiguada",
+      "snareSystem": "Condensador polarizado de superficie sin necesidad de adaptador externo",
+      "priceRange": "290 € – 350 €",
+      "keySpecs": [
+        "Patrón semicardioide de alta directividad frontal",
+        "Respuesta plana de 20 Hz a 20 kHz sin curva preecualizada agresiva",
+        "Preamplificador integrado con salida XLR estándar de 3 pines",
+        "Base antideslizante que aísla vibraciones mecánicas del suelo"
+      ],
+      "pros": [
+        "Transitorio rapidísimo y timbre muy fiel a la madera real del cajón",
+        "Excelente aislamiento frente a vibraciones cuando se toca en tarimas huecas",
+        "Construcción alemana pensada para maltrato en carretera"
+      ],
+      "cons": [
+        "No incluye interruptor físico de recorte de medios como el Beta 91A",
+        "Necesita algo más de ecualización en mesa en cajones muy resonantes"
+      ],
+      "analysis": "Mientras el Beta 91A ofrece un sonido ligeramente moldeado de fábrica para destacar en mezclas densas, el Sennheiser e 901 apuesta por una respuesta mucho más lineal y orgánica. Cuando lo colocas en el interior de un cajón artesanal de tapa fina, respeta el carácter del abedul o del nogal sin añadir brillo artificial en los 8 kHz. Su base de goma absorbe muy bien los golpes de tacón sobre tablaos de madera, reduciendo ruidos subsónicos por debajo de 40 Hz que suelen ensuciar los subgraves de la PA. Es la elección predilecta de técnicos que prefieren esculpir el canal directamente desde el ecualizador paramétrico de la consola digital, logrando una separación muy natural entre el golpe grave central y el chasquido seco de las esquinas superiores.",
+      "queryES": "Sennheiser e 901",
+      "queryUS": "Sennheiser e 901"
+    },
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Presupuestos ajustados, acústicos en bares y primeras grabaciones",
+      "woodOrMaterial": "Cuerpo compacto de aleación metálica negra",
+      "snareSystem": "Condensador de superficie semicardioide con filtro de presencia",
+      "priceRange": "55 € – 80 €",
+      "keySpecs": [
+        "Patrón semicardioide orientado a fuentes de percusión grave",
+        "Interruptor deslizante para realce de presencia y ataque",
+        "Salida XLR directa con alimentación Phantom +48 V",
+        "Incluye estuche rígido acolchado de transporte"
+      ],
+      "pros": [
+        "Cuesta menos de una cuarta parte que los modelos de referencia",
+        "Entrega grave utilizable y buen rechazo de realimentación en salas pequeñas",
+        "Muy sencillo de colocar y retirar tras el bolo"
+      ],
+      "cons": [
+        "Algo más de ruido propio en grabaciones de estudio muy silenciosas",
+        "Los agudos son más ásperos si se toca con escobillas metálicas"
+      ],
+      "analysis": "El Behringer BA 19A demuestra que no hace falta invertir trescientos euros para abandonar los micrófonos de voz improvisados detrás del cajón. Su arquitectura copia el concepto de micrófono de superficie con selector de presencia, ofreciendo un rendimiento sorprendentemente sólido en locales pequeños, ensayos amplificados y sesiones acústicas. Al colocarlo en el tercio delantero interior del cajón, captura un grave cálido y un chasquido de bordón bien definido sin pedir ganancias extremas al previo de la mesa. Sus limitaciones aparecen únicamente cuando lo comparas en estudio frente a un Shure Beta 91A o un Sennheiser e 901: el rango dinámico es algo menor y la zona alta de 6 a 10 kHz resulta un punto más metálica. Con un ligero recorte en 350 Hz y un paso alto en 45 Hz, cumple con nota en directo.",
+      "queryES": "Behringer BA 19A",
+      "queryUS": "Behringer BA 19A"
+    },
+    {
+      "name": "Shure SM57",
+      "badge": "Rey del ataque frontal",
+      "bestFor": "Capturar bordones frontales o combinar con un micro de grave trasero",
+      "woodOrMaterial": "Cuerpo metálico con cápsula neumática antichoque",
+      "snareSystem": "Dinámico cardioide con transformador de salida clásico",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Patrón cardioide estricto con alto rechazo lateral",
+        "Realce natural en medios-altos (3 a 6 kHz) ideal para bordonera",
+        "No necesita alimentación Phantom",
+        "Soporta presiones acústicas extremas sin saturar"
+      ],
+      "pros": [
+        "Indestructible y disponible en cualquier sala o estudio del mundo",
+        "Realza con nitidez el rasgueo de dedos, escobillas y cuerdas de guitarra internas",
+        "Combina de maravilla en configuración dual con un micro trasero de bombo"
+      ],
+      "cons": [
+        "Por sí solo frente a la tapa entrega poco subgrave profundo",
+        "Requiere un pie de micro bajo frente al percusionista"
+      ],
+      "analysis": "Ningún técnico coloca un Shure SM57 esperando un subgrave abismal, pero en cuanto lo sitúas a 15 centímetros de la esquina superior derecha de la tapa, entiendes por qué sigue presente en tantos riders profesionales. Su realce característico entre 3 y 6 kHz traduce con fidelidad cada matiz de los dedos, las notas fantasma y la vibración de los bordones sin sonar estridente. En configuraciones de dos micrófonos —donde un dinámico de gran diafragma recoge el puerto trasero—, el SM57 aporta la definición y el aire frontal que mantienen al cajón inteligible por encima de guitarras eléctricas y bajos. Como único inconveniente, exige un pie corto delante de las piernas del músico y vigilar la polaridad si se mezcla con otra cápsula trasera.",
+      "queryES": "Shure SM57",
+      "queryUS": "Shure SM57"
+    },
+    {
+      "name": "Audix D6",
+      "badge": "Máximo subgrave trasero",
+      "bestFor": "Bandas de pop, rock o fusión donde el cajón sustituye a la batería",
+      "woodOrMaterial": "Aluminio mecanizado anodizado en negro",
+      "snareSystem": "Dinámico hipercardioide con cápsula VLM de baja masa",
+      "priceRange": "195 € – 240 €",
+      "keySpecs": [
+        "Respuesta preecualizada en V (realce en 60 Hz y 4–5 kHz)",
+        "Patrón cardioide muy cerrado para evitar acoples",
+        "SPL máximo de 144 dB sin distorsión",
+        "Tamaño ultracompacto fácil de posicionar en pie corto"
+      ],
+      "pros": [
+        "Entrega una pegada de bombo inmediata sin tocar apenas el ecualizador",
+        "Aísla muy bien frente a amplificadores cercanos en escenario",
+        "Ligero y extremadamente resistente a golpes"
+      ],
+      "cons": [
+        "Su curva en V no es adecuada si buscas un sonido acústico tradicional muy natural",
+        "En cajones con tapa muy gruesa conviene acompañarlo de un micro frontal"
+      ],
+      "analysis": "Si tocas en una banda con bajo eléctrico, teclado y guitarras amplificadas, un micrófono plano puede dejar el cajón enterrado en la mezcla. El Audix D6 resuelve esa situación de raíz gracias a su cápsula VLM y a una ecualización acústica interna diseñada para enfatizar el subgrave alrededor de 60 Hz y el clic de ataque en 4,5 kHz, mientras atenúa de forma natural la zona embarrada de 250 a 400 Hz. Colocado justo en el borde del agujero trasero, ligeramente angulado hacia un lateral del puerto para esquivar el chorro de aire directo, produce una base grave contundente que recuerda a un bombo de batería acústica. Para música flamenca pura puede sonar demasiado moderno, pero en acústicos pop y rock ofrece resultados inmediatos.",
+      "queryES": "Audix D6",
+      "queryUS": "Audix D6"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el cajón es difícil de microfonear en directo",
+      "paragraphs": [
+        "A diferencia de un tambor convencional con un único parche resonante, el cajón emite dos fuentes sonoras separadas físicamente y con comportamientos acústicos opuestos. Por la parte frontal, la tapa de madera y los bordones internos proyectan el ataque rápido, las notas fantasma y las frecuencias medias-agudas entre 1,5 y 8 kHz. Por el puerto acústico trasero, en cambio, se concentra la presión de aire de baja frecuencia entre 55 y 120 Hz.",
+        "Cuando intentas capturar todo con un micrófono vocal estándar detrás del agujero, obtienes un sonido boomy y retumbante donde desaparece la articulación de los dedos. Si lo colocas solo delante de la tapa, pierdes la profundidad del grave y recoges demasiado sonido ambiente del escenario. Por eso los micrófonos de superficie internos y las combinaciones de doble cápsula dominan los escenarios profesionales."
+      ],
+      "bullets": [
+        "El puerto trasero expulsa ráfagas de aire que saturan cápsulas sensibles si se colocan justo en el centro.",
+        "La madera del cajón resuena con fuerza entre 250 y 450 Hz, frecuencia que conviene controlar para evitar efecto caja.",
+        "En tablaos y tarimas huecas, las vibraciones del suelo se transmiten al micrófono si no lleva base amortiguada."
+      ],
+      "callout": {
+        "label": "Consejo de técnico de directo",
+        "text": "Nunca metas un micrófono de superficie directamente sobre la madera desnuda del cajón: apóyalo sobre una lámina fina de gomaespuma o un paño doblado para desacoplar golpes de tacón y evitar que el chasis patine."
+      }
+    },
+    {
+      "heading": "Micrófono de superficie interno vs. configuración de dos micrófonos",
+      "paragraphs": [
+        "La decisión práctica más importante antes de comprar es elegir entre un único micrófono de superficie dentro del cajón —como el Shure Beta 91A, el Sennheiser e 901 o el Behringer BA 19A— o un esquema clásico de dos micrófonos en pie corto: uno dinámico de bombo detrás y un dinámico o condensador de lápiz delante.",
+        "En giras de formato acústico, bodas, bares o tablaos con cambios rápidos de escenario, el micrófono interno gana por goleada: entra en la funda junto al cajón, no requiere pies adicionales que estorben al músico y mantiene una relación constante entre grave y agudo aunque el percusionista incline el instrumento al tocar. La técnica de dos micrófonos sigue siendo superior en estudio de grabación, donde dispones de tiempo para alinear fases y mezclar con precisión el grave trasero con el chasquido frontal."
+      ],
+      "table": {
+        "caption": "Comparativa de configuraciones según contexto de uso",
+        "headers": [
+          "Configuración",
+          "Nº de canales",
+          "Ventaja principal",
+          "Riesgo técnico a vigilar"
+        ],
+        "rows": [
+          [
+            "1 micro de superficie interno (PZM)",
+            "1 canal (Phantom +48 V)",
+            "Cero pies de micro y sonido consistente si inclinas el cajón",
+            "Exceso de medios-graves si queda pegado al puerto trasero"
+          ],
+          [
+            "1 micro dinámico trasero (D6 / Beta 52A)",
+            "1 canal",
+            "Grave enorme para bandas pop/rock",
+            "Falta de brillo y chasquido de bordones frontales"
+          ],
+          [
+            "2 micros (trasero + SM57 frontal)",
+            "2 canales",
+            "Control total de grave vs. ataque en mezcla",
+            "Cancelación de fase si no inviertes polaridad de un canal"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Frecuencias clave y ecualización base para cajón",
+      "paragraphs": [
+        "Incluso con el mejor micrófono del mercado, el cajón agradece cuatro ajustes básicos de ecualización para encajar con guitarras, bajos y voces. El primer paso obligatorio es activar un filtro paso alto (HPF) entre 40 y 50 Hz para eliminar vibraciones mecánicas del escenario y ráfagas de aire que consumen potencia de los subwoofers sin aportar nota musical.",
+        "A partir de ahí, el cuerpo del golpe grave se sitúa entre 65 y 95 Hz. Si notas sonido acartonado o nasal, realiza un recorte estrecho de 3 a 6 dB entre 280 y 420 Hz. Para que las cuerdas o bordones destaquen sin sonar agresivos, añade un toque suave entre 3,5 y 5,5 kHz, reservando la zona de 8 a 10 kHz solo si tocas con escobillas o manos muy suaves."
+      ],
+      "bullets": [
+        "40–50 Hz (HPF): limpia golpes de tacón y aire del puerto trasero.",
+        "65–95 Hz: peso fundamental del golpe grave central.",
+        "280–420 Hz: banda de resonancia hueca; recortar para ganar claridad.",
+        "3,5–5,5 kHz: definición de bordones, slapy notas fantasma."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes al microfonear un cajón",
+      "paragraphs": [
+        "El fallo más habitual en salas pequeñas es introducir un micrófono de bombo convencional apuntando directamente al centro del puerto acústico a pocos centímetros. El desplazamiento de aire de cada golpe grave empuja la membrana hasta el límite mecánico, generando distorsión y un pico artificial en 100 Hz que tapa el resto del instrumento. Colocar la cápsula ligeramente desplazada hacia el borde del agujero y en ángulo de 45 grados corrige ese efecto de inmediato.",
+        "Otro error común en configuraciones duales es olvidar comprobar la polaridad. Al estar un micrófono mirando la parte trasera de la tapa y otro la parte delantera, ambos reciben ondas en oposición de fase. Si al sumar ambos canales notas que el grave desaparece de golpe, activa el botón de inversión de fase (Ø) en el canal del micrófono frontal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el micrófono ideal según tu cajón y tu presupuesto",
+    "paragraphs": [
+      "Antes de decidirte por un modelo, evalúa dónde tocas el 80 % del tiempo. Si haces directos frecuentes en bares, tablaos o eventos acústicos donde montas tu propio equipo en cinco minutos, un micrófono de superficie semicardioide como el Shure Beta 91A o el Sennheiser e 901 te ahorrará pies de micro, cables cruzados y pruebas de sonido interminables. Si tu presupuesto es más contenido y estás empezando a amplificar tu cajón, el Behringer BA 19A ofrece la misma comodidad de colocación interna por una fracción del precio.",
+      "En cambio, si ya tienes un pequeño home studio o compartes escenario con batería y bajo eléctrico, piensa en la combinación de cápsulas. Un Audix D6 en el puerto trasero aporta el músculo que exige una banda moderna, mientras que un Shure SM57 frente a la tapa captura el detalle flamenco y permite mezclar ambos mundos con precisión. Asegúrate siempre de comprobar si tu mesa de mezclas o interfaz dispone de alimentación Phantom +48 V antes de comprar un condensador de superficie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde se coloca exactamente un Shure Beta 91A dentro del cajón?",
+      "answer": "Se apoya plano sobre la base interior del cajón, sobre una espuma fina o un paño doblado, apuntando hacia la tapa delantera aproximadamente a un tercio de distancia desde el frontal. Así recoge el golpe grave sin recibir el chorro de aire directo del puerto trasero."
+    },
+    {
+      "question": "¿Se puede usar un micrófono dinámico normal como el Shure SM57 para un cajón?",
+      "answer": "Sí, especialmente para captar el ataque frontal de los bordones y los dedos. No obstante, por sí solo frente a la tapa entrega menos subgrave profundo que un micrófono de superficie interno o que un micro específico de bombo colocado en el puerto trasero."
+    },
+    {
+      "question": "¿Todos los micrófonos de superficie para cajón necesitan alimentación Phantom +48 V?",
+      "answer": "Sí. Modelos como el Shure Beta 91A, el Sennheiser e 901 y el Behringer BA 19A son condensadores electret con preamplificador integrado y requieren alimentación Phantom activa desde la mesa de mezclas, caja DI activa o interfaz de audio."
+    },
+    {
+      "question": "¿Es mejor un solo micrófono interno o dos micrófonos para grabar en estudio?",
+      "answer": "En estudio resulta superior usar dos micrófonos —uno en el puerto trasero para el subgrave y otro frente a la tapa para los bordones— siempre que alinees la fase entre ambos. Para directo rápido y escenarios pequeños, un micrófono de superficie interno es mucho más práctico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "como-microfonear-cajon-1-vs-2-microfonos",
+    "mejores-bongos-calidad-precio"
+  ]
+}

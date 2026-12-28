@@ -1,0 +1,195 @@
+{
+  "id": 62,
+  "slug": "como-tocar-lando-afroperuano-en-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-peruanos-2en1",
+  "title": "Cómo Tocar Landó Afroperuano en Cajón: Cadencia y Síncopa",
+  "metaDescription": "Guía práctica sobre como tocar lando peruano en cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de equipo.",
+  "primaryKeyword": "como tocar lando peruano en cajon",
+  "secondaryKeywords": [
+    "como tocar lando",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como tocar lando peruano en cajon",
+  "amazonBrandsModels": [
+    "Schlagwerk La Perú CP4005"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón peruano tradicional (sin bordones)",
+    "woodOrMaterial": "Caja de madera sólida o abedul y tapa limpia sin cuerdas metálicas",
+    "snareSystem": "Sin bordonera o con sistema 2 en 1 desmontado",
+    "dimensions": "48–50 × 30 × 30 cm aprox.",
+    "tuningTip": "Para el landó, retira la bordonera o afloja las cuerdas al mínimo para priorizar un grave profundo y un agudo amaderado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1091,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El landó afroperuano se toca sobre una base ternaria de 6/8 o 12/8 con sensación cadenciosa y arrastrada, evitando la rigidez del compás binario. La clave está en acentuar el grave redondo en el centro de la tapa sin bordones y dibujar la síncopa aguda en el borde superior con dedos relajados, respirando entre cada frase.",
+  "products": [
+    {
+      "name": "Schlagwerk La Perú CP4005",
+      "badge": "Referencia para música afroperuana",
+      "bestFor": "Percusionistas que alternan landó, festejo y cajón moderno",
+      "category": "Cajón estilo peruano de alta sensibilidad",
+      "woodOrMaterial": "Cuerpo de abedul de 7 capas y tapa de haya de 3 capas",
+      "snareSystem": "4 cuerdas ajustables con sonido grave muy abierto",
+      "priceRange": "195 € – 240 €",
+      "keySpecs": [
+        "Respuesta en graves muy profunda y amaderada",
+        "Tensión individual de cuerdas desde la base inferior",
+        "Tapa tratada para tacto cálido con manos desnudas",
+        "Altura estándar de 50 cm cómoda para inclinación"
+      ],
+      "pros": [
+        "Grave redondo y con cuerpo ideal para sostener la cadencia del landó",
+        "Transición muy orgánica entre centro y borde superior",
+        "Construcción alemana resistente para giras y estudio"
+      ],
+      "cons": [
+        "Si buscas sonido 100 % seco tradicional, tendrás que destensar las cuerdas",
+        "Precio superior al de cajones peruanos artesanales básicos"
+      ],
+      "analysis": "Aunque nació en la costa peruana sin ningún tipo de cuerda metálica, hoy muchos músicos buscan un instrumento versátil que brille en el repertorio afroperuano sin renunciar a otros estilos. El Schlagwerk La Perú CP4005 destaca precisamente por su grave ancho y aterciopelado, inspirado en el cajón criollo tradicional. Al destensar sus cuatro cuerdas inferiores o amortiguarlas ligeramente, obtienes ese golpe de madera hueca y cálida que pide el landó, manteniendo una definición excelente en las esquinas superiores para dibujar los repiques y las respuestas al canto.",
+      "queryES": "Schlagwerk La Peru CP4005 cajon",
+      "queryUS": "Schlagwerk La Peru CP4005"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-lando-afroperuano",
+      "heading": "Qué define el pulso del landó y por qué no suena como un 6/8 europeo",
+      "level": 2,
+      "paragraphs": [
+        "El landó es uno de los géneros más expresivos y sensuales de la música afroperuana. Aunque suele escribirse en 6/8 o 12/8, tocarlo leyendo las corcheas de forma cuadrada destruye su esencia. Su cadencia tiene un ligero empuje hacia delante seguido de una caída relajada, como un paso de baile pausado.",
+        "A diferencia del festejo —mucho más rápido y enérgico—, el landó vive en tempos medios (aproximadamente entre 68 y 88 BPM pensando en negra con puntillo) y exige paciencia: los silencios pesan tanto como los golpes."
+      ],
+      "bullets": [
+        "Sonoridad seca: tradicionalmente se toca en cajón peruano sin bordones ni cuerdas de guitarra.",
+        "Grave protagonista: el bajo en el centro-bajo de la tapa sostiene la armonía del bajo y la guitarra criolla.",
+        "Dinámica ondulante: evita golpear todos los agudos al mismo volumen; usa golpes fantasma muy suaves."
+      ]
+    },
+    {
+      "id": "timbres-cajon-peruano",
+      "heading": "Preparación del cajón y zonas de golpeo para el landó",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de un cajón peruano tradicional sin bordonera, ya tienes el timbre exacto: madera pura, grave profundo y agudo seco de palma y dedos. Si usas un cajón flamenco o 2 en 1 en casa, retira la bordonera o afloja las cuerdas al máximo para que el grave no arrastre zumbido metálico.",
+        "Para sacar el grave característico del landó, inclina ligeramente el cajón hacia atrás apoyándote sobre las patas traseras si el suelo es firme, o golpea un palmo por debajo del borde superior con la palma ahuecada dejando que la mano rebote al instante."
+      ],
+      "callout": {
+        "label": "Consejo de percusionista",
+        "text": "Antes de tocar una sola nota de landó, canta la melodía del tema o tararea la frase clásica 'ta-ka-ta, tum-pa-tum' caminando despacio por la habitación. El landó entra primero por el cuerpo y luego baja a las manos."
+      }
+    },
+    {
+      "id": "patron-base-lando-paso-a-paso",
+      "heading": "Patrón base de landó en 6/8 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Una forma clara de interiorizar el patrón fundamental del landó es contar un compás de seis pulsos (1 – 2 – 3 – 4 – 5 – 6) con subdivisión fluida. En la siguiente tabla tienes la distribución clásica para diestros (D = mano derecha, I = mano izquierda), diferenciando entre grave en el centro, agudo en el borde superior y toque fantasma suave."
+      ],
+      "table": {
+        "caption": "Patrón base de landó en 6 pulsos (versión didáctica)",
+        "headers": [
+          "Pulso (1–6)",
+          "Mano",
+          "Tipo de golpe",
+          "Intención musical"
+        ],
+        "rows": [
+          [
+            "1",
+            "D",
+            "Grave profundo (centro)",
+            "Base de inicio, redondo y sin tensión"
+          ],
+          [
+            "2",
+            "I",
+            "Agudo suave (fantasma)",
+            "Relleno ligero que mantiene el flujo"
+          ],
+          [
+            "3",
+            "D",
+            "Agudo acentuado (borde)",
+            "Síncopa característica antes del segundo bloque"
+          ],
+          [
+            "4",
+            "I",
+            "Grave medio (centro)",
+            "Apoyo cadencioso de mitad de frase"
+          ],
+          [
+            "5",
+            "D",
+            "Grave profundo (centro)",
+            "Empuje hacia el cierre del compás"
+          ],
+          [
+            "6",
+            "I",
+            "Agudo definido (borde)",
+            "Resolución amaderada que enlaza con el 1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "variaciones-y-sabor",
+      "heading": "Cómo dar cadencia real y evitar que suene robótico",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que el patrón de 6 pulsos sale automático, el siguiente paso es trabajar la microdinámica. En el landó, los golpes agudos de los pulsos 3 y 6 no deben sonar cortantes como un latigazo flamenco; busca un contacto más amplio con las falanges de los dedos para obtener un tono de madera cálida.",
+        "También puedes variar el segundo compás de una frase de dos compases (12/8) sustituyendo el grave del pulso 1 por un silencio respirado o añadiendo un doble toque suave de dedos entre el 3 y el 4. Escucha grabaciones de referencia de Caitro Soto, Eusebio Sirio 'Pititi' o Susana Baca para educar el oído en el fraseo original."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-lando",
+      "heading": "Errores comunes al tocar landó por primera vez",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es correr el tempo. Cuando no dominas los silencios intermedios, el impulso natural es acelerar los pulsos 2 y 5 hasta convertir el landó en una especie de vals acelerado o festejo lento. Practica con metrónomo marcando solo dos pulsos por compás (en 1 y en 4) para obligarte a sentir el espacio amplio entre cada apoyo.",
+        "El segundo error habitual es dejar el bordón flamenco puesto a máxima tensión: ese siseo metálico tapa la calidez del grave y rompe la estética afroperuana tradicional."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué compás se escribe el landó afroperuano?",
+      "answer": "Se suele escribir en 6/8 o en 12/8 (agrupando dos compases de 6/8 en una frase larga). Lo más importante es sentirlo a dos pulsos amplios por compás de 6/8, con un balanceo cadencioso y sincopado."
+    },
+    {
+      "question": "¿Puedo tocar landó en un cajón flamenco?",
+      "answer": "Sí, especialmente si tu cajón es de tipo 2 en 1 con bordonera extraíble (como el Schlagwerk CP404) o si puedes destensar por completo las cuerdas. Si los bordones son fijos, notarás un ligero zumbido metálico que no corresponde al sonido criollo original."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el landó y el festejo?",
+      "answer": "El festejo es mucho más rápido, brillante y festivo, con gran densidad de golpes agudos y repiques constantes. El landó es más lento, profundo, introspectivo y cadencioso, dando mucho más protagonismo al grave y a los silencios."
+    },
+    {
+      "question": "¿A qué velocidad practicar el patrón base de landó?",
+      "answer": "Empieza marcando la negra con puntillo entre 60 y 68 BPM. Cuando los graves y las síncopas suenen relajados y sin acelerarse, sube gradualmente hasta 76–84 BPM, que es el rango habitual de muchos temas clásicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-peruanos-tradicionales",
+    "mejores-cajones-2-en-1-bordonera-extraible",
+    "schlagwerk-2inone-cp404",
+    "schlagwerk-2inone-cp408-dark-oak",
+    "mejores-bongos-calidad-precio"
+  ]
+}

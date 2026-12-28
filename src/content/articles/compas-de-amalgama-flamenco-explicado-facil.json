@@ -1,0 +1,180 @@
+{
+  "id": 286,
+  "slug": "compas-de-amalgama-flamenco-explicado-facil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-flamencos",
+  "title": "Compás de Amalgama Flamenco (6/8 + 3/4) Explicado Fácil",
+  "metaDescription": "Guía práctica sobre compas de amalgama flamenco cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de equipo.",
+  "primaryKeyword": "compas de amalgama flamenco cajon",
+  "secondaryKeywords": [
+    "compas de amalgama",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre compas de amalgama flamenco cajon",
+  "amazonBrandsModels": [
+    "La Rosa Blackie"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón flamenco de 12 tiempos (patrón rítmico de amalgama)",
+    "woodOrMaterial": "Tapa de abedul de 3 mm recomendada para respuesta rápida en contratiempos",
+    "snareSystem": "Cuerdas paralelas o en V con tensión media-alta para definir acentos",
+    "dimensions": "47-48 x 30 x 30 cm (postura firme para alternar grave y agudo)",
+    "tuningTip": "Mantén las cuerdas tensas sin exceso para que los acentos en el 3, 6, 8, 10 y 12 suenen limpios y no emborronen las notas fantasma."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El compás de amalgama flamenco combina un compás de 6/8 (dos pulsos ternarios) seguido de un 3/4 (tres pulsos binarios), sumando 12 tiempos en total. En el cajón flamenco se siente acentuando los tiempos 3, 6, 8, 10 y 12 (o empezando desde el 12 según el reloj flamenco: 12, 3, 6, 8, 10). Esta estructura asimétrica es la base de palos fundamentales como la soleá, las alegrías y las bulerías.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "La Rosa Blackie",
+      "badge": "Cajón Recomendado",
+      "bestFor": "Practicar compases flamencos de 12 tiempos con separación nítida entre grave y agudo",
+      "woodOrMaterial": "Cuerpo de abedul seleccionado con tapa frontal de abedul fenólico de respuesta rápida",
+      "snareSystem": "Sistema de afinación fácil ETS con cuerdas paralelas en contacto directo con la tapa",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Sistema de afinación exterior sin herramientas (rueda inferior ETS)",
+        "Tapa de abedul de 3 mm muy sensible a notas fantasma en 12 tiempos",
+        "Anillo de refuerzo en boca trasera para potenciar la proyección del grave",
+        "Fabricado en España con estética negra mate sobria"
+      ],
+      "pros": [
+        "Acentuación de graves y agudos muy equilibrada para soleá y bulerías",
+        "Regulación de cuerdas rápida sin necesidad de llave Allen",
+        "Precio muy competitivo para estudiar técnica flamenca seria"
+      ],
+      "cons": [
+        "Acabado negro mate propenso a marcar huellas tras horas de estudio",
+        "Menor volumen bruto que modelos de gama alta de concierto"
+      ],
+      "analysis": "Para interiorizar el compás de amalgama en el cajón necesitas un instrumento que responda con claridad tanto en los golpes suaves de relleno como en los acentos marcados del 10 y el 12. El La Rosa Blackie destaca precisamente por esa limpieza de articulación: sus cuerdas paralelas tensadas mediante el sistema ETS permiten ajustar la mordida en segundos para que las semicorcheas intermedias no suenen sucias ni tapen el pulso. Además, su tapa de abedul entrega un grave seco que ayuda a distinguir sin esfuerzo la transición del 6/8 inicial hacia el 3/4 final, facilitando el estudio con metrónomo a distintas velocidades.",
+      "queryES": "cajon flamenco La Rosa Blackie",
+      "queryUS": "La Rosa Blackie flamenco cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significa realmente 'amalgama' (6/8 + 3/4) y por qué suma 12 tiempos",
+      "paragraphs": [
+        "En teoría musical, un compás de amalgama es la unión de dos compases con distinta subdivisión interna que se tocan seguidos de forma cíclica. En el flamenco, esa fusión une un compás de 6/8 (seis corcheas agrupadas de tres en tres: UN-dos-tres, CUATRO-cinco-seis) con un compás de 3/4 (seis corcheas agrupadas de dos en dos: SIETE-ocho, NUEVE-diez, ONCE-doce). Aunque la suma total siempre da 12 pulsos iguales en duración, el secreto está en cómo cambia el peso rítmico a mitad del ciclo.",
+        "Durante la primera mitad (tiempos 1 al 6), el ritmo se balancea en dos grandes bloques ternarios, similar a un vals rápido o a unas sevillanas. En la segunda mitad (tiempos 7 al 12), el acento pasa a saltar cada dos tiempos, creando una sensación de avance y tensión que resuelve con fuerza en el tiempo 12. Esa alternancia entre dos bloques de tres y tres bloques de dos es lo que da al flamenco su característico balanceo imposible de encajar en un 4/4 convencional."
+      ],
+      "bullets": [
+        "Primera mitad (6/8): 2 pulsos fuertes divididos en grupos de 3 (1-2-3 | 4-5-6).",
+        "Segunda mitad (3/4): 3 pulsos fuertes divididos en grupos de 2 (7-8 | 9-10 | 11-12).",
+        "Acentos tradicionales resultantes: 3, 6, 8, 10 y 12 (contando del 1 al 12).",
+        "En el reloj flamenco tradicional se suele contar empezando en el 12: 12-1-2-3-4-5-6-7-8-9-10-11."
+      ]
+    },
+    {
+      "heading": "El mapa de acentos sobre el cajón flamenco paso a paso",
+      "paragraphs": [
+        "Para llevar esta estructura al cajón sin perderte, divide la superficie en dos zonas claras: el grave (palma relajada en el centro-alto de la tapa) y el agudo o galleta (punta de los dedos cerca del borde superior). Una forma infalible de empezar en soleá o alegrías es colocar los acentos principales con golpes firmes y rellenar los tiempos débiles con toques fantasma muy suaves apenas rozando la madera.",
+        "Prueba primero a marcar únicamente los cinco acentos clave con metrónomo lento a 70 BPM (cada clic equivale a un tiempo del 1 al 12). Cuando sientas el dibujo melódico de los acentos en el cuerpo, empieza a rellenar los huecos con alternancia constante de mano derecha e izquierda (D-I-D-I). Verás que en los tiempos 3, 6, 8, 10 y 12 la mano cae de forma natural en los puntos de apoyo."
+      ],
+      "table": {
+        "caption": "Distribución práctica de los 12 tiempos en el cajón (patrón base de soleá / alegrías)",
+        "headers": [
+          "Tiempo",
+          "Subdivisión",
+          "Acento",
+          "Golpe recomendado en el cajón"
+        ],
+        "rows": [
+          [
+            "1 - 2 - 3",
+            "6/8 (primer grupo)",
+            "Fuerte en el 3",
+            "Grave suave (1), fantasma (2), Grave o Agudo fuerte (3)"
+          ],
+          [
+            "4 - 5 - 6",
+            "6/8 (segundo grupo)",
+            "Fuerte en el 6",
+            "Fantasma (4), fantasma (5), Agudo marcado (6)"
+          ],
+          [
+            "7 - 8",
+            "3/4 (primer par)",
+            "Fuerte en el 8",
+            "Grave de apoyo (7), Agudo seco (8)"
+          ],
+          [
+            "9 - 10",
+            "3/4 (segundo par)",
+            "Fuerte en el 10",
+            "Fantasma o grave (9), Agudo fuerte (10)"
+          ],
+          [
+            "11 - 12",
+            "3/4 (cierre)",
+            "Fuerte en el 12",
+            "Fantasma (11), Grave profundo o cierre en 12"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencia entre contar desde el 1 y contar desde el 12",
+      "paragraphs": [
+        "Quienes vienen de la música moderna o de leer partituras suelen contar del 1 al 12, colocando el 12 al final como resolución. Sin embargo, si tocas con guitarristas y cantaores flamencos escucharás casi siempre la cuenta empezando en el 12: '12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'. Esto ocurre porque el golpe fuerte del 12 actúa como el punto de partida y llegada del ciclo, exactamente igual que el tiempo 1 en otros géneros.",
+        "No te agobies intentando cambiar tu mente de golpe. Aprende primero el patrón sonoro contando del 1 al 12 para comprender la matemática del 6/8 + 3/4, y una vez que tus manos lo ejecuten sin pensar, acostúmbrate a escuchar el tiempo 12 como el inicio de la frase musical."
+      ],
+      "callout": {
+        "label": "Truco de estudio",
+        "text": "Pon palmas flamencas grabadas de soleá o bulerías a velocidad lenta y limita tu mano derecha a golpear solo en los tiempos 3, 6, 8, 10 y 12. Tu oído memorizará la melodía rítmica en diez minutos."
+      }
+    },
+    {
+      "heading": "Tres errores habituales al tocar la amalgama en el cajón",
+      "paragraphs": [
+        "El fallo más frecuente entre percusionistas acostumbrados al pop o al rock es igualar todos los tiempos en volumen, convirtiendo el compás de 12 en un tresillo infinito sin dirección. Sin contraste dinámico entre las notas fantasma y los cinco acentos estructurales, el guitarrista pierde la referencia del cierre.",
+        "El segundo error consiste en correr en los tiempos 7 al 11 porque el cambio de 6/8 a 3/4 da sensación de aceleración. El pulso de cada tiempo dura exactamente lo mismo del 1 al 12; lo único que cambia es dónde caen los acentos. Por último, evita golpear siempre con la mano rígida: el compás flamenco exige muñeca suelta para que el relleno suene fluido y el aire del cajón respire."
+      ],
+      "bullets": [
+        "Estudia con un metrónomo plano (sin acento en el 1) para no confundir el cambio de 6/8 a 3/4.",
+        "Mantén las notas de relleno al 20% de volumen y los acentos clave al 80%.",
+        "Grábate con el móvil durante un minuto y comprueba si el tiempo 12 cae sólido y a tiempo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Qué palos flamencos usan este compás de amalgama de 12 tiempos?",
+      "answer": "La estructura de 12 tiempos (6/8 + 3/4) es la columna vertebral de la soleá, las alegrías, las bulerías, las cantiñas, la soleá por bulerías, la guajira y la petenera. Cambiará la velocidad y la intención de los graves, pero el esqueleto de acentos es el mismo."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el compás de soleá y el de bulerías?",
+      "answer": "Ambos comparten el compás de amalgama de 12 tiempos, pero la soleá se interpreta a un tempo lento y solemne (entre 60 y 90 BPM), mientras que la bulería se toca mucho más rápida y festera (a menudo por encima de 180-220 BPM), agrupando los acentos con mayor empuje hacia el 12 y el 10."
+    },
+    {
+      "question": "¿Cómo configuro el metrónomo para practicar el compás de amalgama?",
+      "answer": "Configura tu metrónomo en 1/4 (todos los clics iguales, sin acento automático en el tiempo 1) o utiliza una aplicación específica de compás flamenco. Así evitarás que el pitido acentuado del metrónomo choque contra los acentos reales en el 3, 6, 8, 10 y 12."
+    },
+    {
+      "question": "¿Hace falta un cajón caro para aprender el compás de 12 tiempos?",
+      "answer": "No hace falta un modelo de concierto, pero sí un cajón con buena definición entre el grave y el agudo, como un abedul básico con cuerdas paralelas. Si el cajón tiene un sonido borroso o demasiado eco metálico, te costará distinguir las notas fantasma de los acentos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-flamencos-calidad-precio",
+    "mejores-cajones-flamencos-principiantes",
+    "meinl-mcaj100bk-ma",
+    "meinl-hcaj1nt-headliner",
+    "mejores-bongos-calidad-precio"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": 53,
+  "slug": "trucos-apagado-damping-cuerdas-internas-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-escobillas-accesorios",
+  "title": "Trucos de Apagado (Damping) con Cinta o Velcro en tu Cajón",
+  "metaDescription": "Aprende los mejores trucos de apagado o damping para eliminar armónicos metálicos y zumbidos de las cuerdas internas de tu cajón usando cinta, velcro o espuma.",
+  "primaryKeyword": "como apagar armonicos cuerdas cajon velcro espuma",
+  "secondaryKeywords": [
+    "como apagar armonicos",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como apagar armonicos cuerdas cajon velcro espuma",
+  "amazonBrandsModels": [
+    "Schlagwerk 2inOne CP404"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón con Sistema de Cuerdas o Bordonera",
+    "woodOrMaterial": "Tapa de abedul/haya con cuerdas de guitarra (II/IV) o bordón metálico",
+    "snareSystem": "Sistema interno de cuerdas en V o bordonera desmontable (2inOne)",
+    "dimensions": "Estándar ~50 x 30 x 30 cm",
+    "tuningTip": "Coloca el punto de apagado a 5–8 cm del punto de anclaje superior o inferior; nunca en el centro exacto o matarás todo el chasquido."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1333,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para apagar los armónicos molestos y zumbidos metálicos de las cuerdas internas de tu cajón sin perder el chasquido agudo, pega tiras pequeñas de cinta de pintor (carrocero), velcro de cara suave o espuma de baja densidad sobre las cuerdas a 5–8 cm del borde superior o inferior. Así reduces la vibración por simpatía y limpias la separación entre grave y agudo.",
+  "products": [
+    {
+      "name": "Schlagwerk CP404 2inOne Cajon (40 Espirales Desmontables)",
+      "badge": "Referencia en control de bordón",
+      "bestFor": "Percusionistas que alternan sonido moderno con bordón y cajón peruano seco",
+      "category": "Cajones y Accesorios",
+      "woodOrMaterial": "Casco de abedul de 8 capas y tapa frontal de haya",
+      "snareSystem": "Sistema 2inOne con 40 espirales de bordón extraíbles en segundos",
+      "priceRange": "155 € – 185 €",
+      "keySpecs": [
+        "Medidas: 50 x 30 x 30 cm (altura estándar cómoda)",
+        "40 espirales de bordón con contacto directo y uniforme contra la tapa",
+        "Sistema de extracción rápida para convertirlo en cajón peruano tradicional",
+        "Superficie de asiento rugosa antideslizante"
+      ],
+      "pros": [
+        "Control limpio del zumbido de bordonera sin necesidad de abrir llaves Allen",
+        "Separación muy definida entre el grave profundo y el agudo seco",
+        "Construcción alemana robusta con respuesta consistente en estudio y directo"
+      ],
+      "cons": [
+        "No permite ajustar la tensión individual de cada cuerda como un sistema flamenco tradicional",
+        "El sonido de las espirales es más cercano a una caja de batería que a un bordón flamenco clásico"
+      ],
+      "analysis": "Muchos problemas de armónicos indeseados aparecen porque las cuerdas vibran libremente incluso cuando golpeas el grave en el centro del cajón. El Schlagwerk 2inOne CP404 aborda este reto con un diseño de bordonera fija de 40 espirales montada sobre una barra de presión calibrada, lo que reduce drásticamente el zumbido metálico residual tras el golpe. Además, si grabas acústico o tocas música criolla peruana y necesitas cero vibración metálica, basta con meter la mano por el agujero trasero y retirar el módulo de bordón en dos segundos, convirtiéndolo en un cajón peruano puro.",
+      "queryES": "Schlagwerk CP404 2inOne cajon",
+      "queryUS": "Schlagwerk CP404 2inOne cajon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-zumban-las-cuerdas-internas",
+      "heading": "Por qué aparecen zumbidos metálicos y armónicos parásitos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando golpeas el centro del cajón buscando un grave profundo y limpio, esperas escuchar únicamente madera y aire. Sin embargo, en muchos cajones de cuerdas o bordoneras se cuela un siseo metálico desagradable conocido como 'vibración por simpatía'. Esto ocurre porque las cuerdas internas permanecen apoyadas contra la cara interior de la tapa frontal y entran en resonancia con la frecuencia del grave o incluso con el volumen del bajo eléctrico del compañero de banda.",
+        "El segundo culpable habitual es la falta de contacto uniforme: si una cuerda está ligeramente floja o despegada por un milímetro de la tapa, al golpear la madera rebota repetidamente contra ella generando un 'buzz' largo y sucio. Antes de aplicar cualquier truco de apagado (damping), comprueba siempre que las clavijas o tornillos de tensión estén equilibrados y sin holguras mecánicas."
+      ]
+    },
+    {
+      "id": "tecnicas-de-apagado-cinta-velcro-espuma",
+      "heading": "4 trucos efectivos de damping: cinta, velcro, espuma y moongel",
+      "level": 2,
+      "paragraphs": [
+        "Los luthiers y técnicos de estudio utilizan materiales sencillos y totalmente reversibles para domar las cuerdas internas sin dañar la madera. La regla de oro es trabajar poco a poco: empieza con una tira pequeña, golpea el grave y el agudo para escuchar el cambio, y añade más material solo si el zumbido persiste.",
+        "El método más rápido y barato es la cinta de pintor o carrocero (cinta de papel azul o beige). Corta una tira de unos 4 centímetros de largo y pégala transversalmente atrapando las cuerdas contra la cara interna de la tapa, a unos 6 centímetros del borde superior o inferior. Su adhesivo suave no deja residuos en la madera y absorbe justo la cola de vibración sobrante.",
+        "Si buscas una solución más elegante y duradera, utiliza la parte suave (felpa) del velcro autoadhesivo o pequeños bloques de espuma acústica encajados con suavidad entre la cuerda y el listón interior. La felpa amortigua el rebote de la cuerda contra la madera al instante, logrando un grave más seco y un chasquido corto ideal para micrófonos de estudio."
+      ],
+      "table": {
+        "caption": "Comparativa de materiales para apagar armónicos en el cajón",
+        "headers": [
+          "Material de damping",
+          "Nivel de apagado",
+          "Dónde colocarlo",
+          "Ventaja principal",
+          "Precaución"
+        ],
+        "rows": [
+          [
+            "Cinta de pintor / carrocero",
+            "Suave – Medio",
+            "A 5–8 cm del extremo superior o inferior de la cuerda",
+            "Barata, reversible y sin residuos pegajosos",
+            "No uses cinta americana (deja cola difícil de limpiar)"
+          ],
+          [
+            "Velcro (cara suave / felpa)",
+            "Medio – Alto",
+            "Bajo la cuerda (entre cuerda y tapa) en la zona media-baja",
+            "Elimina el siseo en graves manteniendo el ataque agudo",
+            "Asegúrate de presionar bien el adhesivo para que no vibre"
+          ],
+          [
+            "Espuma de baja densidad",
+            "Alto (muy seco)",
+            "Cuña suave en la parte inferior donde nacen las cuerdas",
+            "Controla la resonancia del casco y la bordonera a la vez",
+            "Si es muy grande o densa restará volumen al grave"
+          ],
+          [
+            "Gel amortiguador (Moongel)",
+            "Regulable",
+            "Pegado en la cara interna de la tapa cerca de la esquina",
+            "Reutilizable y se mueve de sitio en segundos",
+            "Con el calor fuerte puede perder adherencia y caer"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-el-apagado-sin-matar-el-sonido",
+      "heading": "Dónde colocar el damping para conservar el chasquido agudo",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación del material amortiguador cambia por completo el resultado acústico. Si pegas cinta o espuma justo en la mitad superior de la tapa —donde golpeas con los dedos para sacar el agudo—, apagarás la madera y el cajón sonará acartonado y sin brillo. En cambio, las cuerdas vibran con mayor amplitud en su tramo central y transmiten el zumbido hacia la zona baja.",
+        "El punto óptimo en la mayoría de cajones flamencos de 4 cuerdas en V se encuentra en el tercio inferior de las cuerdas (a unos 10–15 centímetros por encima del suelo interior) o muy cerca del anclaje superior, a unos 5 centímetros del techo. Dejando libre la zona de impacto superior pero amortiguando el tramo inferior, consigues que el chasquido responda rápido al tocar suave y se apague al instante sin arrastrar una cola metálica detrás del grave."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Prueba rápida de estudio en 30 segundos",
+        "text": "Antes de pegar nada definitivo, introduce una toalla pequeña doblada o una camiseta de algodón apoyada suavemente en el fondo del cajón tocando la base de la tapa frontal. Si el grave se vuelve más redondo y definido, ya sabes que tu cajón necesita un punto de damping ligero en la zona inferior."
+      }
+    },
+    {
+      "id": "que-no-hacer-al-modificar-tu-cajon",
+      "heading": "Errores que debes evitar al apagar las cuerdas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es introducir una almohada grande o demasiada espuma dentro del casco. Aunque en casa pueda parecer que 'suena más limpio', en cuanto toques con otros instrumentos descubrirás que has matado la proyección acústica del cajón y que el agujero trasero ya no empuja aire hacia el micrófono.",
+        "Evita también el uso de cinta aislante negra o cinta americana directamente sobre maderas sin barnizar: con el paso de los meses, el pegamento se degrada, mancha la madera y puede desprender fibras de la fina chapa frontal al retirarla. Por último, no aflojes en exceso las cuerdas intentando quitar el ruido; una cuerda floja produce todavía más traqueteo que una cuerda tensa con un pequeño punto de felpa."
+      ],
+      "bullets": [
+        "Usa siempre materiales ligeros y pequeños (tiras de 3 a 5 cm) antes de añadir más peso.",
+        "Si tu cajón tiene sistema de cascabeles o bordonera tipo 2inOne, comprueba primero si el fabricante permite ajustarlo o retirarlo sin cinta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El damping con cinta o velcro funciona igual en cajones de bordonera de batería?",
+      "answer": "Sí, aunque el método cambia ligeramente. En bordoneras metálicas (como las de 20 o 40 espirales) conviene deslizar una tira fina de fieltro o velcro suave justo entre las espirales y la madera en la parte inferior del bordón, evitando aplastar toda la zona superior de golpeo."
+    },
+    {
+      "question": "¿Por qué mi cajón zumba cuando el bajista toca una nota concreta?",
+      "answer": "Se debe a la resonancia simpática: la frecuencia de esa nota del bajo coincide con la frecuencia de resonancia de tus cuerdas internas o de la caja de madera. Colocar una tira de cinta de pintor en dos alturas distintas de las cuerdas rompe esa vibración uniforme y suele eliminar el zumbido al instante."
+    },
+    {
+      "question": "¿Se pierde garantía o se daña la madera al usar velcro autoadhesivo?",
+      "answer": "No afecta a la estructura si lo pegas sobre la cuerda o en la zona interior con suavidad, pero si necesitas retirarlo en el futuro hazlo despacio en ángulo bajo para no levantar astillas de la capa interna de la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-mochilas-para-cajon",
+    "mejores-escobillas-rods-accesorios-cajon",
+    "meinl-mdlx-cjb-funda-deluxe-cajon",
+    "schlagwerk-ta12-mochila-cajon",
+    "mejores-bongos-calidad-precio"
+  ]
+}

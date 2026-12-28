@@ -1,0 +1,183 @@
+{
+  "id": 46,
+  "slug": "historia-cajon-afroperuano-patrimonio-cultural",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-peruanos-2en1",
+  "title": "Historia del Cajón Afroperuano: Origen y Patrimonio Cultural",
+  "metaDescription": "Guía práctica sobre historia del cajon peruano origen: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones de equipo.",
+  "primaryKeyword": "historia del cajon peruano origen",
+  "secondaryKeywords": [
+    "historia del cajon",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre historia del cajon peruano origen",
+  "amazonBrandsModels": [
+    "Gon Bops Alex Acuña Peruvian"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón peruano tradicional (sin bordonera)",
+    "woodOrMaterial": "Tornillo, cedro o mohena maciza en cuerpo y tapa de lupuna o cedro",
+    "snareSystem": "Sin cuerdas ni bordones metálicos (sonido 100 % madera)",
+    "dimensions": "48–50 × 30 × 33 cm aprox.",
+    "tuningTip": "El tono en un cajón peruano tradicional se controla aflojando o apretando ligeramente los tornillos de las esquinas superiores de la tapa para variar el «palmazo» agudo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cajón afroperuano nació en la costa del Perú durante el siglo XIX, creado por poblaciones afrodescendientes esclavizadas y libertas que, ante la prohibición colonial de usar tambores de cuero, transformaron cajas de madera de embalaje de frutas, bacalao y mercancías portuarias en un instrumento de percusión. En 2001 fue declarado Patrimonio Cultural de la Nación en Perú.",
+  "products": [
+    {
+      "name": "Gon Bops Alex Acuña Peruvian",
+      "badge": "Fidelidad absoluta al cajón peruano clásico",
+      "bestFor": "Intérpretes de música criolla, festejo, landó y coleccionistas del sonido puro",
+      "category": "Cajón peruano tradicional profesional",
+      "woodOrMaterial": "Madera de mohena peruana seleccionada",
+      "snareSystem": "Sin bordones ni cuerdas internas (diseño tradicional)",
+      "priceRange": "250 € – 320 €",
+      "keySpecs": [
+        "Fabricación artesanal en Perú con madera de mohena",
+        "Ausencia total de sistemas metálicos internos",
+        "Esquinas superiores atornilladas para regular el chasquido de madera",
+        "Incluye funda de transporte acolchada de serie"
+      ],
+      "pros": [
+        "Grave profundo, seco y orgánico imposible de replicar con bordoneras",
+        "Agudo amaderado con gran proyección acústica",
+        "Respaldo y diseño de Alex Acuña, leyenda viva de la percusión peruana"
+      ],
+      "cons": [
+        "No incluye cuerdas ni bordones si buscas sonido flamenco moderno",
+        "Precio elevado frente a cajones comerciales estándar"
+      ],
+      "analysis": "El Gon Bops Alex Acuña Peruvian representa la esencia más pura del instrumento originario de la costa peruana. Construido en madera de mohena y completamente libre de bordones metálicos, entrega un grave ancho y cálido que sostiene sin esfuerzo la cadencia del landó, la marinera o el festejo. Sus tornillos superiores permiten ajustar milimétricamente el «aire» de la tapa en las esquinas, logrando ese chasquido seco de madera contra madera que definió a los grandes cajoneros limeños del siglo XX.",
+      "queryES": "Gon Bops Alex Acuña Peruvian cajon",
+      "queryUS": "Gon Bops Alex Acuna Peruvian cajon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-siglo-xix-prohibicion",
+      "heading": "Siglo XIX en la costa peruana: de cajas de embalaje a instrumento musical",
+      "level": 2,
+      "paragraphs": [
+        "Para comprender el nacimiento del cajón hay que mirar a los puertos, haciendas y callejones de Lima, El Callao y Chincha durante la época virreinal y los primeros años de la República. Durante siglos, las autoridades coloniales y la Iglesia prohibieron repetidamente los tambores africanos de membrana (cuero), al considerar que servían para convocar rebeliones o mantener rituales ajenos al control oficial.",
+        "Ante esa restricción, la población afroperuana demostró una enorme creatividad: comenzó a percutir objetos cotidianos como calabazas (checos), quijadas de burro y, sobre todo, las robustas cajas de madera en las que llegaba el pescado salado, el té, las velas o la fruta desde los barcos. Al sentarse encima y golpear la cara frontal con las manos, descubrieron que aquella caja hueca ofrecía dos registros clarísimos: un bajo resonante en el centro y un agudo seco en los bordes."
+      ],
+      "bullets": [
+        "Primera referencia documentada: hacia mediados del siglo XIX ya aparecen crónicas limeñas describiendo el uso del cajón en jaranas populares y bailes de zamacueca.",
+        "Evolución constructiva: de cajas recicladas se pasó a construir cajones específicos con maderas nobles como cedro, tornillo, caoba y lupuna."
+      ]
+    },
+    {
+      "id": "el-cajon-en-la-musica-criolla-y-afroperuana",
+      "heading": "De los callejones limeños al vals criollo, el festejo y el landó",
+      "level": 2,
+      "paragraphs": [
+        "A lo largo del siglo XX, el cajón abandonó la marginalidad para convertirse en el corazón rítmico tanto de la música afroperuana (festejo, landó, zamacueca, alcatraz) como de la música criolla costeña (vals peruano, polca, marinera limeña). Su formato compacto y su capacidad para dialogar con la guitarra criolla sin tapar la voz de los cantantes lo hicieron insustituible en las peñas.",
+        "Maestros como Porfirio Vásquez, Caitro Soto, Eusebio «Pititi» Sirio, Julio «Chocolate» Algendones y Rafael Santa Cruz elevaron la técnica del cajón a categoría de arte mayor, desarrollando toques con palma, yemas, talón y antebrazo que hoy se estudian en conservatorios de todo el mundo."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Dato cultural clave",
+        "text": "El 2 de agosto de 2001, el Instituto Nacional de Cultura del Perú declaró oficialmente al Cajón Peruano como Patrimonio Cultural de la Nación, reconociendo su origen afroperuano y su valor histórico."
+      }
+    },
+    {
+      "id": "hitos-historicos-cajon-peruano",
+      "heading": "Cronología de hitos históricos del cajón afroperuano",
+      "level": 2,
+      "paragraphs": [
+        "El recorrido del cajón desde las haciendas costeñas hasta los escenarios internacionales abarca casi dos siglos de transformaciones:"
+      ],
+      "table": {
+        "caption": "Línea temporal de la evolución histórica y cultural del cajón peruano",
+        "headers": [
+          "Periodo / Año",
+          "Hito principal",
+          "Aportación musical o social"
+        ],
+        "rows": [
+          [
+            "Siglo XVIII – XIX",
+            "Prohibición de tambores de cuero",
+            "Uso de cajas de embalaje y mobiliario en reuniones afroperuanas"
+          ],
+          [
+            "Mediados s. XIX",
+            "Consolidación en la zamacueca",
+            "Primeras menciones escritas del «cajón» como instrumento de acompañamiento"
+          ],
+          [
+            "1950 – 1970",
+            "Renacimiento afroperuano",
+            "Nicomedes y Victoria Santa Cruz llevan el cajón y el landó al teatro"
+          ],
+          [
+            "1977",
+            "Encuentro en Lima con Paco de Lucía",
+            "Caitro Soto entrega su cajón a Rubem Dantas, iniciando la vía flamenca"
+          ],
+          [
+            "2001",
+            "Patrimonio Cultural de la Nación",
+            "Reconocimiento oficial del Estado peruano y proyección global"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sonido-tradicional-sin-bordones",
+      "heading": "Por qué el sonido tradicional prescinde de cuerdas metálicas",
+      "level": 2,
+      "paragraphs": [
+        "Quien escucha por primera vez un cajón peruano auténtico suele sorprenderse por la calidez y profundidad de su voz. Al no tener cuerdas ni bordoneras en el interior, toda la energía del golpe se transforma en resonancia pura de madera y aire.",
+        "El secreto del agudo en un cajón criollo reside en el «palmazo» o golpe en el borde superior: la tapa no está encolada por completo en las esquinas superiores, sino sujeta con tornillos regulables. Al golpear esa zona, la madera vibra y choca brevemente contra el marco del cuerpo, produciendo un chasquido natural llamado «galleta» o «tiro» de madera."
+      ]
+    },
+    {
+      "id": "legado-internacional-y-vigencia",
+      "heading": "El legado universal de un instrumento nacido de la resiliencia",
+      "level": 2,
+      "paragraphs": [
+        "Hoy el cajón se fabrica en Alemania, España, Estados Unidos, Japón y toda Latinoamérica, y se utiliza en pop, rock acústico, jazz, folk y flamenco. Sin embargo, conocer su raíz afroperuana permite entender por qué funciona tan bien: es un instrumento diseñado desde el ingenio para reemplazar a todo un set de percusión con una simple caja de madera.",
+        "Si te interesa tocar estilos peruanos auténticos como el festejo o el landó, conviene buscar un cajón peruano tradicional o un modelo 2 en 1 al que puedas retirar por completo la bordonera para recuperar esa voz amaderada original."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde y cuándo se originó el cajón?",
+      "answer": "El cajón se originó en la costa central y sur del Perú durante el siglo XIX, creado por afroperuanos que utilizaron cajas de madera de embalaje para sustituir a los tambores de cuero prohibidos durante la época colonial."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el cajón peruano y el flamenco?",
+      "answer": "El cajón peruano tradicional no lleva cuerdas ni bordones metálicos en su interior, ofreciendo un sonido puro de madera con graves muy profundos. El cajón flamenco incorpora cuerdas o bordoneras contra la tapa para producir un chasquido brillante."
+    },
+    {
+      "question": "¿Cuándo fue declarado Patrimonio Cultural del Perú?",
+      "answer": "Fue declarado Patrimonio Cultural de la Nación en Perú el 2 de agosto de 2001 mediante resolución del Instituto Nacional de Cultura, y en 2014 la OEA lo reconoció también como Instrumento del Perú para las Américas."
+    },
+    {
+      "question": "¿Qué maderas se usan tradicionalmente en un cajón peruano?",
+      "answer": "Los constructores peruanos emplean tradicionalmente maderas locales como mohena, cedro, tornillo o caoba para el cuerpo, combinadas con tapas delgadas de lupuna o cedro que aportan calidez en graves y definición en agudos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-peruanos-tradicionales",
+    "mejores-cajones-2-en-1-bordonera-extraible",
+    "schlagwerk-2inone-cp404",
+    "schlagwerk-2inone-cp408-dark-oak",
+    "mejores-bongos-calidad-precio"
+  ]
+}

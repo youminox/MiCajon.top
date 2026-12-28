@@ -1,0 +1,175 @@
+{
+  "id": 228,
+  "slug": "cuantos-decibelios-produce-cajon-practicar-piso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-electroacusticos-viaje",
+  "title": "Cuántos Decibelios Hace un Cajón y Cómo Practicar en un Piso",
+  "metaDescription": "Guía práctica sobre practicar cajon en apartamento sin molestar vecinos: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "practicar cajon en apartamento sin molestar vecinos",
+  "secondaryKeywords": [
+    "practicar cajon en",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre practicar cajon en apartamento sin molestar vecinos",
+  "amazonBrandsModels": [
+    "Meinl Travel TCAJ1BK"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Control acústico y reducción de decibelios en cajón flamenco/peruano",
+    "woodOrMaterial": "Abedul, MDF o goma/espuma acústica desacopladora para suelo",
+    "snareSystem": "Cuerdas o bordoneras internas (pueden apagarse temporalmente con paños)",
+    "dimensions": "Cajón estándar (~50 x 30 x 30 cm) vs Travel (~30 x 21 x 4,5 cm)",
+    "tuningTip": "Coloca siempre una alfombra gruesa o base de goma EVA bajo el cajón: el 60 % de la molestia a los vecinos de abajo llega por vibración estructural del suelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1433,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cajón acústico estándar tocado a intensidad media-alta genera entre 85 y 98 dB(A) a un metro, alcanzando picos de más de 100 dB en golpes secos de agudos y superando con creces los 30–35 dB permitidos en viviendas de noche. Para practicar en un piso sin molestar a los vecinos, combina tres medidas: desacopla el cajón del suelo con goma EVA gruesa, mete un cojín o manta dentro de la caja y practica con escobillas blandas o un cajón de viaje plano.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Meinl Travel TCAJ1BK",
+      "badge": "Alternativa Silenciosa de Piso",
+      "bestFor": "Estudiar coordinación, independencia y patrones de mano en un piso a cualquier hora sin volumen invasivo",
+      "woodOrMaterial": "Chasis compacto de madera de caucho (Rubberwood) en acabado negro",
+      "snareSystem": "Bordonera metálica interna fina con respuesta en volumen muy contenido",
+      "priceRange": "42 - 58 EUR",
+      "keySpecs": [
+        "Formato ultraplano tipo pad: aprox. 30 x 21 x 4,5 cm",
+        "Peso mínimo de unos 900 gramos, cabe en cualquier mochila",
+        "Bordonera interna integrada que reproduce el contraste grave/agudo a bajo volumen",
+        "Apto para tocar sobre las rodillas, en el sofá o sobre una mesa con alfombrilla",
+        "Superficie de madera sólida que conserva el tacto real de las manos"
+      ],
+      "pros": [
+        "Reduce drásticamente la proyección de graves al no tener una caja de resonancia grande",
+        "No transmite vibraciones de impacto directo al suelo del vecino de abajo"
+      ],
+      "cons": [
+        "No sustituye la ergonomía ni el grave físico de un cajón de 50 cm en directo",
+        "El volumen es demasiado bajo para competir con guitarras rasgueando fuerte"
+      ],
+      "analysis": "El Meinl Travel TCAJ1BK es una de las soluciones más prácticas para quienes viven en pisos con paredes finas. Al carecer de cámara acústica profunda, elimina casi por completo la onda grave de 70–100 Hz que atraviesa los tabiques y viaja por el forjado del edificio. Sin embargo, mantiene una superficie de madera real y una bordonera interna que responde con nitidez al toque de dedos y muñecas. Puedes estudiar rudimentos, subdivisión de semicorcheas, tanguillos o independencia sobre el sofá a las diez de la noche con un nivel de ruido similar al de una conversación tranquila.",
+      "queryES": "Meinl Travel Cajon Pad TCAJ1BK",
+      "queryUS": "Meinl Travel Cajon TCAJ1BK"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cuántos decibelios produce realmente un cajón flamenco o peruano",
+      "paragraphs": [
+        "Aunque desde la perspectiva del músico el cajón parezca un instrumento discreto comparado con una batería acústica, sus cifras medidas con sonómetro sorprenden. Un golpe de grave firme en el centro de un cajón de abedul alcanza fácilmente entre 85 y 92 dB(A) a un metro de distancia, mientras que un chasquido fuerte en la esquina superior (slap) genera picos transitorios de 96 a 102 dB.",
+        "El problema en un edificio de viviendas no es solo el volumen en el aire (ruido aéreo), sino la energía grave que baja por las patas del cajón directamente al suelo (ruido estructural o de impacto). Las frecuencias por debajo de 120 Hz tienen una longitud de onda larga y atraviesan con facilidad suelos de tarima flotante o placas de hormigón, escuchándose en el piso inferior como un golpeteo sordo continuo."
+      ],
+      "table": {
+        "caption": "Niveles sonoros aproximados del cajón frente a referencias cotidianas",
+        "headers": [
+          "Situación / Técnica",
+          "Nivel aprox. a 1 m",
+          "Riesgo de queja vecinal en piso"
+        ],
+        "rows": [
+          [
+            "Cajón estándar tocado fuerte (slap y grave)",
+            "92 – 102 dB(A)",
+            "Muy alto (a cualquier hora)"
+          ],
+          [
+            "Cajón estándar tocado suave con manos",
+            "78 – 84 dB(A)",
+            "Medio-alto (especialmente por el suelo)"
+          ],
+          [
+            "Cajón estándar con manta dentro + base EVA",
+            "68 – 74 dB(A)",
+            "Bajo en horario diurno"
+          ],
+          [
+            "Cajón con escobillas de nailon blandas",
+            "65 – 72 dB(A)",
+            "Bajo"
+          ],
+          [
+            "Cajón plano de viaje (tipo Travel Pad)",
+            "60 – 66 dB(A)",
+            "Muy bajo (similar a TV moderada)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Aislamiento del suelo: el paso que evita el 60 % de las quejas",
+      "paragraphs": [
+        "La mayoría de los problemas con el vecino de abajo no se resuelven cerrando la ventana, sino cortando el puente mecánico entre el cajón y el pavimento. Si apoyas las patas del cajón directamente sobre tarima o baldosa, todo el chasis actúa como un pistón que golpea el forjado.",
+        "Para desacoplar el instrumento de forma barata y eficaz, coloca en el suelo una plancha de goma EVA de alta densidad (como dos esterillas de gimnasio de 1,5 cm superpuestas o losetas de suelo de caucho reciclado de 2 cm) y, encima, una alfombra gruesa. Al sentarte tú también sobre la base amortiguada, el peso de tu cuerpo y el rebote del cajón quedan aislados del suelo rígido."
+      ],
+      "callout": {
+        "label": "Error típico con hueveras y espuma barata",
+        "text": "Pegar cartones de huevos o espuma piramidal fina en la pared no frena los graves del cajón. Esos materiales solo absorben reflexiones agudas dentro de tu habitación; para contener graves hace falta masa, desacoplamiento del suelo y amortiguación dentro de la propia caja."
+      }
+    },
+    {
+      "heading": "Cómo amortiguar el cajón por dentro sin perder la técnica",
+      "paragraphs": [
+        "Si necesitas practicar en tu cajón habitual para no perder la postura ni la distancia entre grave y agudo, puedes reducir entre 10 y 15 decibelios en dos minutos sin gastar un euro. Introduce por la boca trasera una manta doblada, una sudadera gruesa o un cojín blando hasta que toque suavemente la parte interior de la tapa frontal.",
+        "Al presionar ligeramente la tapa desde dentro, acortas el recorrido de vibración de la madera y apagas casi por completo el sustain grave y el zumbido de las cuerdas. Si quieres conservar el ataque de dedos pero matar la resonancia de la caja, apoya el cojín solo en la mitad inferior, dejando la zona superior de las cuerdas más libre pero controlada."
+      ],
+      "bullets": [
+        "Tapón de gomaespuma en la boca trasera: recorta un bloque de espuma densa a medida para cerrar el agujero posterior; elimina el efecto bass-reflex.",
+        "Paño sobre las cuerdas: pasa una tira de fieltro o un calcetín fino entre las cuerdas y la tapa si lo que molesta es el chasquido metálico.",
+        "Toca con la punta de los dedos y sin peso de brazo: estudiar a volumen piano mejora muchísimo tu control dinámico y limpieza en directo."
+      ]
+    },
+    {
+      "heading": "Escobillas de cajón y cajones planos para estudiar de noche",
+      "paragraphs": [
+        "Cuando cae la tarde o vives en un edificio muy silencioso, ni siquiera un cajón amortiguado por dentro es suficiente si quieres ensayar un par de horas seguidas. En ese horario, cambiar las manos desnudas por un par de escobillas específicas para cajón (de varillas flexibles de nailon o plástico suave, nunca metálicas para no rayar la tapa) baja el pico de ataque y suaviza el impacto en los agudos.",
+        "La otra alternativa infalible es separar la práctica técnica de la práctica de sonido. Con un cajón plano tipo pad como el Meinl Travel TCAJ1BK o un pad de goma sobre el regazo, puedes trabajar durante semanas la coordinación de manos, los acentos desplazados y los patrones de compás sin molestar absolutamente a nadie, reservando el cajón grande para los fines de semana al mediodía o el local de ensayo."
+      ]
+    },
+    {
+      "heading": "Horarios recomendados y buena convivencia vecinal",
+      "paragraphs": [
+        "En la mayoría de ordenanzas municipales en España y Latinoamérica, el horario diurno permite niveles más altos entre las 9:00 y las 21:00 horas, cayendo el límite nocturno a unos 30–35 dB dentro de la vivienda colindante. No obstante, la ley no garantiza una buena convivencia si tocas a las tres de la tarde mientras el vecino hace siesta o teletrabaja.",
+        "Acordar una franja fija de 30 a 45 minutos diarios con tus vecinos inmediatos —por ejemplo de 18:00 a 18:45— y avisarles de que has instalado una base de goma en el suelo suele eliminar el 90 % de los conflictos antes de que empiecen."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Sirve cubrir el cajón con una manta por fuera para no hacer ruido?",
+      "answer": "Poner una toalla o manta fina por encima de la tapa frontal suaviza bastante el chasquido de la mano, pero altera el tacto real de la madera y hace resbalar los dedos. Es mucho más efectivo meter el cojín por dentro de la caja y dejar la tapa libre para estudiar bien la técnica."
+    },
+    {
+      "question": "¿Un cajón electroacústico con auriculares suena más bajo que uno normal?",
+      "answer": "No. Un cajón electroacústico tradicional sigue teniendo una caja de madera resonante que suena igual de fuerte en la habitación aunque le conectes unos auriculares al módulo. La única excepción son los pads electrónicos silenciosos de goma (como un pad de batería electrónica) que no tienen caja de aire."
+    },
+    {
+      "question": "¿Cuántos centímetros de goma EVA necesito bajo el cajón?",
+      "answer": "Lo ideal es sumar entre 2 y 3 centímetros de material elástico denso (por ejemplo, dos losetas de caucho o goma EVA de gimnasio de 1,5 cm) más una alfombra gruesa encima. Menos de 1 cm apenas absorbe las vibraciones graves de impacto."
+    },
+    {
+      "question": "¿Las escobillas de batería metálicas estropean la tapa del cajón?",
+      "answer": "Sí. Las escobillas metálicas de jazz acaban marcando, arañando y levantando la chapa fina de 3 mm de la tapa frontal. Para estudiar o tocar cajón utiliza siempre escobillas específicas de nailon o plástico blando con anillos regulables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-electroacusticos-amplificados",
+    "mejores-cajones-viaje-compactos",
+    "roland-ec-10-el-cajon",
+    "roland-ec-10m-mic-processor",
+    "mejores-bongos-calidad-precio"
+  ]
+}

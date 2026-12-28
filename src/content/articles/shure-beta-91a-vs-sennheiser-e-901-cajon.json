@@ -1,0 +1,228 @@
+{
+  "id": 267,
+  "slug": "shure-beta-91a-vs-sennheiser-e-901-cajon",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "microfonos-sonorizacion",
+  "title": "Shure Beta 91A vs Sennheiser e 901 para Cajón",
+  "metaDescription": "Comparativa directa Shure Beta 91A vs Sennheiser e 901: diferencias de madera, respuesta acústica, precio y cuál conviene según tu estilo.",
+  "primaryKeyword": "shure beta 91a vs sennheiser e 901 cajon",
+  "secondaryKeywords": [
+    "shure beta 91a",
+    "sennheiser e 901",
+    "comparativa cara a cara",
+    "cual comprar"
+  ],
+  "searchIntentSummary": "Duelo directo cara a cara entre Shure Beta 91A y Sennheiser e 901",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Sennheiser e 901",
+    "Behringer BA 19A"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Micrófonos de superficie (boundary) de condensador semicardioide para interior de cajón",
+    "woodOrMaterial": "Carcasa metálica fundida de perfil ultrabajo con base antideslizante para apoyar dentro del cajón",
+    "snareSystem": "Requieren alimentación Phantom +48V · Conexión XLR directa sin cable propietario",
+    "dimensions": "Aprox. 13–14 cm de largo · Perfil bajo de 2 cm · Peso 470 – 550 g",
+    "tuningTip": "Apoya el micrófono sobre un trozo fino de gomaespuma o toalla doblada dentro del cajón, apuntando la cápsula hacia la tapa frontal a unos 15–20 cm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1761,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure Beta 91A gana en versatilidad tonal gracias a su interruptor de contorno de medios (flat vs scoop) y entrega un ataque más agresivo y definido en el chasquido del cajón. El Sennheiser e 901 ofrece un timbre ligeramente más orgánico, un grave muy firme y menor sensibilidad a acoples en escenarios con monitores potentes, siendo ideal si buscas un sonido natural listo sin tocar interruptores.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Shure Beta 91A vs Sennheiser e 901 y alternativa económica",
+    "headers": [
+      "Modelo",
+      "Tipo de cápsula",
+      "Interruptor EQ",
+      "Respuesta en frecuencia",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Shure Beta 91A",
+        "Condensador electret semicardioide",
+        "Sí (Flat / Mid-Scoop -7 dB @ 400 Hz)",
+        "20 Hz – 20 kHz",
+        "Directos versátiles, pop, fusión y estudio"
+      ],
+      [
+        "Sennheiser e 901",
+        "Condensador permanentemente polarizado semicardioide",
+        "No (curva optimizada fija)",
+        "20 Hz – 20 kHz",
+        "Sonido natural sin rodeos y giras exigentes"
+      ],
+      [
+        "Behringer BA 19A",
+        "Condensador semicardioide",
+        "Sí (conmutador de filtro presencia)",
+        "50 Hz – 18 kHz",
+        "Home studio y presupuestos ajustados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Más Versátil",
+      "bestFor": "Técnicos de sonido y cajoneros que tocan en formatos muy distintos (flamenco, pop, rock acústico)",
+      "woodOrMaterial": "Chasis metálico robusto de perfil bajo con rejilla de acero endurecido",
+      "snareSystem": "Condensador semicardioide · Preamplificador XLR integrado · Conmutador 2 posiciones",
+      "priceRange": "285 € – 340 €",
+      "keySpecs": [
+        "Conmutador integrado para respuesta plana o recorte de 7 dB en 400 Hz",
+        "Preamplificador interno (conecta directo por cable XLR estándar)",
+        "Máximo SPL de 155 dB sin saturación",
+        "Patrón semicardioide muy limpio frente a retornos de escenario",
+        "Peso de 470 g con base de goma antideslizante"
+      ],
+      "pros": [
+        "El selector de contorno elimina al instante el sonido acartonado dentro del cajón",
+        "Ataque rapidísimo y brillante en bordones y cuerdas de guitarra",
+        "Estándar mundial presente en prácticamente cualquier rider técnico"
+      ],
+      "cons": [
+        "Puede sonar ligeramente más brillante o incisivo si el cajón tiene bordones muy agresivos",
+        "Precio elevado si solo tocas en ensayos caseros"
+      ],
+      "analysis": "El Shure Beta 91A se ha ganado el trono en los riders profesionales de percusión por una razón práctica: su interruptor inferior de contorno. Cuando metes un micrófono dentro de un cajón cerrado, los medios-graves en torno a 300–450 Hz tienden a acumularse de forma inevitable. Con el Beta 91A basta deslizar el selector a la posición de recorte en 400 Hz para limpiar la bola de medios antes incluso de llegar a la mesa de mezclas. Su cápsula responde con una velocidad pasmosa a los transitorios, capturando tanto el golpe seco de las palmas como el subgrave profundo del fondo del cajón. Si cambias a menudo entre cajones de distinta madera, esta flexibilidad marca la diferencia.",
+      "queryES": "Shure Beta 91A microfono",
+      "queryUS": "Shure Beta 91A microphone"
+    },
+    {
+      "name": "Sennheiser e 901",
+      "badge": "Sonido Más Natural",
+      "bestFor": "Cajoneros flamencos puristas y técnicos que buscan cero complicaciones y máxima robustez",
+      "woodOrMaterial": "Cuerpo metálico negro de una pieza prácticamente indestructible",
+      "snareSystem": "Condensador semicardioide · Preamplificador integrado · Sin interruptores externos",
+      "priceRange": "275 € – 330 €",
+      "keySpecs": [
+        "Respuesta optimizada de serie para transitorios percusivos y graves",
+        "No requiere adaptadores externos: salida XLR directa de 3 pines",
+        "Soporta hasta 154 dB SPL con mínima distorsión",
+        "Peso de 550 g que evita que el micro se desplace dentro del cajón",
+        "Base amortiguadora de goma que aísla vibraciones del suelo"
+      ],
+      "pros": [
+        "Timbre de madera muy natural y equilibrado sin agudos exagerados",
+        "Excelente rechazo a acoples en escenarios con poco espacio",
+        "Construcción alemana más pesada y estable sobre la base interior del cajón"
+      ],
+      "cons": [
+        "No tiene selector físico de EQ si necesitas cambiar el carácter rápido",
+        "Un poco más difícil de encontrar en stock puntual que el Shure"
+      ],
+      "analysis": "El Sennheiser e 901 representa la filosofía opuesta al Beta 91A: en lugar de darte un interruptor para moldear el sonido, Sennheiser afinó la cápsula de fábrica para entregar una respuesta equilibrada, seca y enormemente musical desde el primer segundo. Al colocarlo dentro de un cajón flamenco de abedul o nogal, el e 901 respeta el carácter orgánico de la madera sin añadir ese brillo metálico que a veces aparece con otros condensadores. Además, sus 550 gramos de peso y su base de goma lo mantienen clavado en el fondo del cajón incluso si mueves o inclinas el instrumento durante el toque. Es el favorito de muchos técnicos de flamenco moderno porque empasta con guitarra y cante casi sin esfuerzo.",
+      "queryES": "Sennheiser e 901 microfono",
+      "queryUS": "Sennheiser e 901 microphone"
+    },
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Alternativa Económica",
+      "bestFor": "Ensayos, grabaciones caseras y músicos que buscan el concepto boundary por una fracción del precio",
+      "woodOrMaterial": "Carcasa metálica compacta con rejilla de acero perforado",
+      "snareSystem": "Condensador semicardioide · Conmutador de filtro de presencia · XLR directo",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Inspirado directamente en el diseño clásico de micrófono de superficie",
+        "Conmutador para realzar ataque en agudos",
+        "Preamplificador integrado compatible con Phantom +48V",
+        "Incluye estuche rígido de transporte",
+        "Salida XLR estándar"
+      ],
+      "pros": [
+        "Cuesta menos de una cuarta parte que el Shure o el Sennheiser",
+        "Permite sonorizar el cajón con un solo cable sin pies de micro molestos",
+        "Resultados sorprendentemente dignos en locales de ensayo y bares pequeños"
+      ],
+      "cons": [
+        "Mayor nivel de ruido propio y menor rango dinámico que Beta 91A y e 901",
+        "Menor resistencia frente a acoples cuando hay monitores a alto volumen"
+      ],
+      "analysis": "El Behringer BA 19A es la puerta de entrada más lógica si te atrae la comodidad de meter un micrófono plano dentro del cajón pero no puedes invertir cerca de 300 euros en un Shure o un Sennheiser. Aunque su cápsula no alcanza el detalle en subgraves ni el margen frente a la realimentación de los dos gigantes alemanes y estadounidenses, cumple con nota en grabaciones domésticas, bolos acústicos en salas pequeñas y ensayos con banda. Si estás empezando a sonorizar tu propio cajón con una pequeña mesa autoamplificada, es una compra muy sensata.",
+      "queryES": "Behringer BA 19A microfono",
+      "queryUS": "Behringer BA 19A microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un micrófono de superficie (boundary) es ideal para el cajón",
+      "paragraphs": [
+        "Sonorizar un cajón en directo con micrófonos convencionales en pie presenta dos problemas constantes: el músico suele mover e inclinar el cajón al tocar (alejándose del micro frontal o tapando el trasero) y los pies de micro ocupan un espacio valioso en escenarios pequeños. Los micrófonos de superficie como el Shure Beta 91A y el Sennheiser e 901 resuelven ambos inconvenientes de raíz.",
+        "Al apoyarse directamente sobre la base interior del cajón, capturan de forma simultánea la presión de graves de la caja de resonancia y el chasquido cercano de la tapa delantera, todo en un único canal de mesa y sin problemas de cancelación de fase entre dos cápsulas."
+      ],
+      "callout": {
+        "label": "Truco de colocación interior",
+        "text": "Nunca dejes la base metálica del micrófono tocando directamente la madera desnuda si tocas sobre tarimas vibrantes: pon debajo un paño fino o una lámina de gomaespuma de 1 cm para aislar golpes de tacón."
+      }
+    },
+    {
+      "heading": "Shure Beta 91A vs Sennheiser e 901: diferencias reales de timbre",
+      "paragraphs": [
+        "Aunque ambos comparten patrón polar semicardioide y un rango nominal de 20 Hz a 20 kHz, su personalidad sonora es distinta en cuanto subes el fader de la consola. El Shure Beta 91A tiene un carácter más moderno y enérgico: empuja con claridad el ataque de los dedos y las uñas, haciendo que el cajón destaque con facilidad en mezclas densas con bajo eléctrico, batería o teclados.",
+        "El Sennheiser e 901, en cambio, suena más lineal y cálido en la zona media-alta. Su grave es muy redondo y compacto, y los bordones suenan integrados con la madera en lugar de quedar por encima de ella. Si tocas flamenco acústico con guitarra española, voz y palmas, el timbre del e 901 suele requerir menos retoques de ecualización para sonar natural."
+      ],
+      "bullets": [
+        "El interruptor del Beta 91A recorta unos 7 dB en torno a 400 Hz, ideal para cajones muy resonantes o con pared gruesa.",
+        "El e 901 mantiene una curva fija muy musical, evitando errores si alguien toca sin querer el selector antes de salir a escena.",
+        "En pruebas de ganancia antes de acople (gain before feedback), el Sennheiser aguanta un punto más de monitoraje agresivo."
+      ]
+    },
+    {
+      "heading": "Facilidad de montaje, peso y compatibilidad con cajones",
+      "paragraphs": [
+        "Tanto el Beta 91A como el e 901 integran el preamplificador dentro del propio chasis, un detalle importantísimo frente a modelos antiguos (como el viejo Beta 91 original) que llevaban una cajita externa colgando del cable. Aquí conectas un cable XLR estándar directamente por la boca trasera del cajón y listo.",
+        "La única precaución mecánica es comprobar el tamaño de la boca trasera de tu cajón: los modelos de concierto estándar tienen un agujero de unos 12 cm de diámetro por donde ambos micros entran sin problema, pero algunos cajones compactos o infantiles tienen bocas más estrechas donde conviene medir antes."
+      ]
+    },
+    {
+      "heading": "Cómo combinarlos con un micrófono frontal en estudio",
+      "paragraphs": [
+        "Aunque cualquiera de estos dos boundary basta y sobra para el 90 % de los directos, en estudio profesional puedes dar un paso más combinando tu Beta 91A o e 901 interior con un micrófono de condensador de diafragma pequeño (o un dinámico como el SM57) a unos 30 cm frente a la tapa.",
+        "En esa configuración híbrida, el micro de superficie aporta el peso del grave y la pegada interna, mientras que el micro frontal añade aire, profundidad estéreo y el roce sutil de escobillas o manos. Recuerda siempre comprobar la fase entre ambos canales en tu DAW para que los graves se sumen en lugar de restarse."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Shure Beta 91A y Sennheiser e 901 para tu cajón",
+    "paragraphs": [
+      "La elección entre estos dos referentes de la microfonía para cajón es una apuesta segura en ambos casos, pero cada uno brilla en un contexto distinto. Quédate con el Shure Beta 91A si tocas en bandas de pop, fusión, rock acústico o compartes equipo con otros percusionistas que usan distintos cajones. Su selector de contorno de medios es un salvavidas cuando llegas a una sala complicada con poca prueba de sonido y necesitas limpiar el sonido acartonado en dos segundos.",
+      "Elige el Sennheiser e 901 si buscas la máxima fidelidad al sonido acústico tradicional de tu cajón flamenco o peruano, si tocas en escenarios con monitores de suelo muy cercanos o si prefieres un micrófono algo más pesado que no se mueva ni un milímetro dentro de la caja. Y si tu presupuesto está por debajo de los 100 euros para ensayos o bolos pequeños, el Behringer BA 19A te permitirá empezar con el mismo formato sin vaciar el bolsillo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shure Beta 91A o el Sennheiser e 901 necesitan alimentación Phantom?",
+      "answer": "Sí, ambos son micrófonos de condensador con preamplificador integrado y requieren alimentación Phantom (+48V) desde la mesa de mezclas o interfaz de audio para funcionar."
+    },
+    {
+      "question": "¿Caben por la boca trasera de cualquier cajón flamenco?",
+      "answer": "Caben sin problema en la gran mayoría de cajones estándar (bocas de 11,5 a 13 cm de diámetro). En cajones junior o de viaje con bocas pequeñas conviene medir el ancho antes de comprarlos."
+    },
+    {
+      "question": "¿Se estropea el cajón al dejar el micrófono apoyado dentro?",
+      "answer": "No, ambos llevan base de goma antideslizante que protege la madera. Aun así, es muy recomendable colocar debajo una pequeña lámina de espuma o un paño fino para evitar vibraciones mecánicas."
+    },
+    {
+      "question": "¿Necesito un segundo micrófono si compro uno de estos dos?",
+      "answer": "Para directo casi nunca hace falta: un solo boundary interior capta muy bien tanto el grave como el chasquido. Solo en grabaciones de estudio muy detallistas suele añadirse un micro frontal extra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

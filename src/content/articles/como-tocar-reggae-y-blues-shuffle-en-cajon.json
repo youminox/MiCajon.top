@@ -1,0 +1,175 @@
+{
+  "id": 196,
+  "slug": "como-tocar-reggae-y-blues-shuffle-en-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-electroacusticos-viaje",
+  "title": "Cómo Tocar Reggae, Ska Acústico y Blues Shuffle en Cajón",
+  "metaDescription": "Aprende cómo tocar reggae (one drop y steppers), ska acústico y blues shuffle en cajón paso a paso, con patrones, dinámica y tabla de referencia.",
+  "primaryKeyword": "como tocar reggae y shuffle blues en cajon",
+  "secondaryKeywords": [
+    "como tocar reggae",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como tocar reggae y shuffle blues en cajon",
+  "amazonBrandsModels": [
+    "Meinl Snarecraft SC100AB"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón flamenco o acústico con bordonera sensible",
+    "woodOrMaterial": "Tapa de abedul báltico (2,8 - 3 mm) para respuesta rápida en notas fantasma",
+    "snareSystem": "Bordones de caja o cuerdas en V con tensión media-baja para un aro nítido",
+    "dimensions": "Estándar 48 x 30 x 30 cm",
+    "tuningTip": "Para reggae one drop, afloja ligeramente el tornillo superior de la esquina si buscas un aro seco tipo rimshot y controla la bordonera para que no zumbe al dar el grave en el tiempo 3"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tocar reggae en cajón debes invertir el peso tradicional del pop: en el patrón One Drop el grave y el golpe seco tipo rimshot caen juntos en el tiempo 3 del compás de 4/4, dejando el tiempo 1 en silencio o con un roce muy suave de charles imaginario. Para el blues shuffle en cajón, subdivide cada pulso en tresillos (1-2-3) y acentúa la primera y tercera nota del tresillo con la mano dominante mientras marcas el backbeat en los tiempos 2 y 4.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Meinl Snarecraft SC100AB",
+      "badge": "Ideal para reggae y blues acústico",
+      "bestFor": "Cajoneros que alternan entre rimshots limpios de reggae y notas fantasma de shuffle",
+      "woodOrMaterial": "Cuerpo y tapa frontal de abedul báltico (Baltic Birch) con esquinas redondeadas",
+      "snareSystem": "Dos juegos internos de bordones de caja de acero fijos sobre la tapa",
+      "priceRange": "95 € - 125 €",
+      "keySpecs": [
+        "Construcción íntegra en abedul báltico de 7 capas en cuerpo y 3 mm en tapa",
+        "Bordonera dual de respuesta inmediata incluso a volumen bajo",
+        "Esquinas superiores redondeadas para mayor comodidad en sesiones largas",
+        "Puerto trasero optimizado para proyección grave controlada"
+      ],
+      "pros": [
+        "Separación muy limpia entre el grave del centro y el chasquido superior",
+        "Sensibilidad excelente para dibujar las notas fantasma del shuffle",
+        "Precio muy contenido para su estabilidad acústica"
+      ],
+      "cons": [
+        "Los bordones son fijos y no llevan palanca de desconexión rápida",
+        "Sonido algo brillante si buscas un grave muy oscuro tipo peruano"
+      ],
+      "analysis": "Tanto el reggae como el blues shuffle exigen un cajón donde la respuesta de la bordonera no tape el tono grave del cuerpo, pero tampoco desaparezca cuando acaricias la tapa con las yemas de los dedos. El Meinl Snarecraft SC100AB cumple con nota en ambos terrenos gracias a su tapa de abedul báltico con esquinas ligeramente separadas en el encolado superior. Al tocar un one drop, puedes dar un golpe seco de dedos cerca del borde superior simulando el rimshot de la tarola sin activar un zumbido excesivo; y en un shuffle lento de blues, las notas intermedias del tresillo suenan definidas y con textura de escobillas.",
+      "queryES": "Meinl Snarecraft SC100AB cajon",
+      "queryUS": "Meinl Percussion SC100AB Snarecraft Cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El secreto del Reggae One Drop en cajón: el silencio en el tiempo 1",
+      "paragraphs": [
+        "El error más habitual al pasar del rock o el pop al reggae en cajón es seguir marcando el bombo en el tiempo 1. En el estilo One Drop —popularizado por Carlton Barrett con Bob Marley—, el tiempo 1 queda completamente vacío de grave, creando esa sensación flotante e hipnótica que caracteriza al género. Todo el peso rítmico se desplaza al tiempo 3.",
+        "Para ejecutarlo en cajón, imagina un pulso lento de 4/4 (por ejemplo a 72–80 BPM). En los tiempos 1, 2, 3 y 4 puedes mantener un suave roce alternado con las yemas de los dedos en la parte alta para imitar el charles. Al llegar al tiempo 3, golpea simultáneamente el grave en el centro con la mano no dominante y un chasquido seco y corto en la esquina superior con la mano dominante (o bien alterna grave en el 3 y un contragolpe en el borde). Si buscas la variante Steppers (más bailable y moderna), añade un grave firme en los cuatro pulsos (1, 2, 3, 4) manteniendo el acento agudo en el 3."
+      ],
+      "bullets": [
+        "Tiempo 1: aire o toque fantasma casi inaudible en el borde superior (cero grave).",
+        "Tiempo 2: toque suave de subdivisión o silencio activo para sostener el pulso.",
+        "Tiempo 3: golpe conjunto de grave profundo + chasquido seco tipo rimshot.",
+        "Tiempo 4: resolución ligera con las yemas preparando el retorno al 1."
+      ]
+    },
+    {
+      "heading": "Cómo adaptar el Ska acústico y el Rocksteady sin correr el tempo",
+      "paragraphs": [
+        "El ska acústico comparte ADN jamaicano con el reggae, pero dobla la sensación de energía y exige un chasquido muy cortante en los contratiempos (el famoso «y» de cada pulso: 1-Y-2-Y-3-Y-4-Y) para acompañar el rasgueo seco de la guitarra. En el cajón, el truco para no cansarse ni perder precisión consiste en usar un movimiento de muñeca corto y rebotado, tocando el agudo apenas a dos centímetros del borde superior.",
+        "Para el ska clásico, coloca el grave en los tiempos 1 y 3 (o en los cuatro pulsos si el tema es rápido) y resuelve los contratiempos con la mano derecha en la esquina, manteniendo la muñeca relajada. En el rocksteady —más pausado y melódico—, reduce la densidad de golpes fantasma y deja que el grave respire un instante más presionando menos la tapa tras el impacto."
+      ],
+      "callout": {
+        "label": "Truco de articulación para imitar el rimshot jamaicano",
+        "text": "Si quieres un sonido de caja cruzada (cross-stick) auténtico para reggae, apoya la palma de tu mano izquierda suavemente sobre la esquina izquierda para apagar la resonancia y golpea la esquina derecha con los dedos juntos y rígidos. Conseguirás un clic leñoso sin exceso de bordonera."
+      }
+    },
+    {
+      "heading": "Blues Shuffle en cajón: dominar el tresillo con efecto escobillas",
+      "paragraphs": [
+        "A diferencia del reggae, que se mueve en subdivisión binaria o con ligero swing, el blues shuffle se construye íntegramente sobre tresillos de corchea (1-2-3, 1-2-3, 1-2-3, 1-2-3). Cada tiempo se divide en tres partes iguales, pero en lugar de tocar las tres notas al mismo volumen, se crea un balanceo cojo llamado «patrón de caballo» donde suenan la primera y la tercera nota del tresillo (UN-dos-TRES, UN-dos-TRES).",
+        "Para trasladarlo al cajón con sabor acústico, asigna el pulso continuo de tresillos a tu mano derecha en la zona superior de la bordonera: da la primera nota con un poco más de peso, deja pasar la segunda (o rózala como nota fantasma muy suave) y marca la tercera justo antes del siguiente pulso. Mientras tanto, la mano izquierda dibuja el grave en el tiempo 1 y un segundo grave opcional en la tercera nota del tresillo del tiempo 2, reforzando el backbeat con un acento claro en los tiempos 2 y 4."
+      ],
+      "table": {
+        "caption": "Mapa de patrones rítmicos de Reggae, Ska y Blues Shuffle en cajón",
+        "headers": [
+          "Estilo",
+          "Subdivisión",
+          "Dónde cae el Grave (Bombo)",
+          "Dónde cae el Agudo / Acento",
+          "Tempo típico"
+        ],
+        "rows": [
+          [
+            "Reggae One Drop",
+            "Semicorchea / Swing ligero",
+            "Tiempo 3",
+            "Tiempo 3 (simultáneo al grave)",
+            "68 - 84 BPM"
+          ],
+          [
+            "Reggae Steppers",
+            "Corchea / Semicorchea",
+            "Tiempos 1, 2, 3 y 4",
+            "Tiempo 3 (rimshot seco)",
+            "75 - 92 BPM"
+          ],
+          [
+            "Ska Acústico",
+            "Corchea binaria rápida",
+            "Tiempos 1 y 3 (o 1-2-3-4)",
+            "Contratiempos (1-Y, 2-Y, 3-Y, 4-Y)",
+            "120 - 155 BPM"
+          ],
+          [
+            "Blues Shuffle",
+            "Tresillo de corchea (1-2-3)",
+            "Tiempo 1 (y opcional 3ª del 2)",
+            "Tiempos 2 y 4 (backbeat fuerte)",
+            "80 - 115 BPM"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Control de dinámica y errores comunes al tocar estos estilos",
+      "paragraphs": [
+        "El fallo más frecuente en ambos géneros es tocar todas las notas al mismo volumen. Un shuffle donde las notas intermedias del tresillo suenan igual de fuertes que el acento en 2 y 4 pierde todo el groove y suena rígido como una marcha militar. Practica durante cinco minutos al día solo el tresillo con la mano derecha buscando una diferencia de volumen real de 3 a 1 entre el acento y la nota fantasma.",
+        "En el reggae, el peligro opuesto es la ansiedad rítmica: como hay tanto espacio vacío en el tiempo 1, muchos percusionistas tienden a adelantarse al tiempo 3. Usa un metrónomo configurado en negras y deja que haga clic también en el 1 y el 2 mientras tus manos permanecen quietas o apenas rozan la madera. Sentir el pulso internamente sin golpear el grave es la llave para clavar el estilo."
+      ],
+      "bullets": [
+        "Grábate 30 segundos con el móvil tocando con un tema real: comprobarás al instante si tu tiempo 3 en reggae llega puntual.",
+        "Usa un lateral de escobilla blanda (brush) en la mano dominante si tocas un shuffle en un formato acústico muy íntimo.",
+        "Evita inclinar el cajón demasiado hacia atrás en el reggae: si levantas las patas delanteras pierdes cuerpo grave en el tiempo 3."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede tocar reggae en un cajón peruano sin bordonera?",
+      "answer": "Sí, aunque el timbre cambia. En un cajón peruano el grave del tiempo 3 sonará muy profundo y cálido, y en lugar de un chasquido metálico de caja obtendrás un golpe seco de madera similar a un bloque o cencerro apagado."
+    },
+    {
+      "question": "¿Qué mano conviene usar para el tresillo del blues shuffle?",
+      "answer": "Lo más natural es llevar el patrón continuo de tresillo (o el salto 1-3 del shuffle) con tu mano dominante en la parte superior, y reservar la mano no dominante para los graves en el centro y los refuerzos de backbeat en 2 y 4."
+    },
+    {
+      "question": "¿Cómo evitar que la bordonera zumbe demasiado en el tiempo 3 del reggae?",
+      "answer": "Golpea el grave ligeramente por debajo del centro geométrico de la tapa con la palma relajada (sin dejar los dedos pegados) y evita apoyar la mano dominante sobre el área de los bordones hasta el instante exacto del chasquido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-electroacusticos-amplificados",
+    "mejores-cajones-viaje-compactos",
+    "roland-ec-10-el-cajon",
+    "roland-ec-10m-mic-processor",
+    "mejores-bongos-calidad-precio"
+  ]
+}

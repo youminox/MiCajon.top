@@ -1,0 +1,173 @@
+{
+  "id": 254,
+  "slug": "como-cambiar-cuerda-rota-cajon-flamenco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-flamencos",
+  "title": "Cómo Cambiar una Cuerda Rota Dentro de un Cajón Flamenco",
+  "metaDescription": "Guía práctica sobre como cambiar cuerda rota cajon flamenco: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "como cambiar cuerda rota cajon flamenco",
+  "secondaryKeywords": [
+    "como cambiar cuerda",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como cambiar cuerda rota cajon flamenco",
+  "amazonBrandsModels": [
+    "De Gregorio Chanela"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Sustitución de cuerda entorchada en sistema de V o paralelo dentro de cajón flamenco",
+    "woodOrMaterial": "Cuerda entorchada de guitarra acústica (bronce/fósforo bronce) o clásica (bordón 4ª/5ª/6ª)",
+    "snareSystem": "Anclaje en puente superior + clavija de guitarra o varilla tensora inferior",
+    "dimensions": "Calibres habituales .036\" – .052\" según el grosor y agresividad de chasquido buscada",
+    "tuningTip": "No cambies solo la cuerda rota si las demás tienen más de dos años; cambia el juego simétrico para igualar el timbre izquierda-derecha."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar una cuerda rota en un cajón flamenco sin desmontar la tapa delantera, destensa primero la clavija o rosca inferior a través de la boca trasera, retira los restos de la cuerda partida, pasa una cuerda entorchada de guitarra acústica o española nueva por el puente superior (haciendo un nudo seguro o usando su tope de bola), llévala hasta el tensor inferior dando 2 o 3 vueltas limpias alrededor del eje y afina progresivamente hasta igualar el chasquido del lado contrario.",
+  "products": [
+    {
+      "name": "De Gregorio Chanela",
+      "badge": "Referencia de Sistema de Cuerdas Desmontable",
+      "bestFor": "Percusionistas flamencos que quieren cambiar o ajustar cuerdas en segundos sin incómodas maniobras",
+      "woodOrMaterial": "Cuerpo de abedul báltico de 9 capas con tapa delantera fina de abedul de 2,5 mm",
+      "snareSystem": "Sistema de 4 cuerdas en 2 V sobre bastidor interno completamente extraíble (Quick-Release)",
+      "priceRange": "295 € – 350 €",
+      "keySpecs": [
+        "Bastidor de cuerdas extraíble por la boca trasera en menos de 10 segundos",
+        "Permite cambiar cuerdas rotas cómodamente sobre una mesa con total visibilidad",
+        "Afinación independiente mediante llaves Allen incluidas",
+        "Tapa de 2,5 mm de altísima sensibilidad para flamenco profesional"
+      ],
+      "pros": [
+        "Adiós a meter medio brazo a ciegas por la boca trasera para anudar cuerdas",
+        "Sensibilidad espectacular en notas fantasma y rasgueos",
+        "Construcción italiana/española de altísimo nivel acústico"
+      ],
+      "cons": [
+        "Precio de gama profesional por encima de los 300 euros",
+        "Tapa muy fina que exige transporte en funda acolchada rigurosa"
+      ],
+      "analysis": "El De Gregorio Chanela es el ejemplo de cómo la ingeniería moderna facilita la vida del percusionista cuando toca hacer mantenimiento. En un cajón flamenco tradicional con las clavijas pegadas al fondo interno, cambiar una cuerda rota obliga a trabajar casi a ciegas metiendo la mano y una linterna por el agujero trasero. En el Chanela, en cambio, todo el bastidor de madera que sujeta las cuatro cuerdas se desbloquea y sale íntegro por la boca trasera, permitiéndote sustituir una cuerda rota sobre una mesa en un par de minutos, limpiar las gomas apagadoras y volver a encajarlo con la misma tensión exacta.",
+      "queryES": "De Gregorio Chanela cajon flamenco",
+      "queryUS": "De Gregorio Chanela cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué tipo de cuerda comprar para reemplazar la rota",
+      "paragraphs": [
+        "No todas las cuerdas de guitarra sirven para un cajón flamenco. Si montas una cuerda lisa de acero sin entorchado (como las 1ª, 2ª o 3ª de guitarra acústica), apenas producirá el típico «seseo» arenoso del flamenco porque no tiene espiras que rocen contra la madera interna de la tapa.",
+        "Necesitas siempre cuerdas entorchadas (bordones): habitualmente se usan la 4ª, 5ª o 6ª cuerda de guitarra acústica (bronce o fósforo bronce, con bola en el extremo) o bordones de guitarra clásica/flamenca (núcleo de nailon entorchado en cobre plateado). La siguiente tabla resume cómo cambia el sonido según el calibre que elijas."
+      ],
+      "table": {
+        "caption": "Elección de cuerda de repuesto según el sonido buscado en el cajón",
+        "headers": [
+          "Tipo de cuerda",
+          "Calibre aproximado",
+          "Carácter sonoro",
+          "Dificultad de montaje",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "4ª de guitarra acústica (D)",
+            ".030\" – .032\"",
+            "Chasquido fino, muy brillante y rápido",
+            "Fácil (trae bola de tope)",
+            "Flamenco moderno y toques suaves"
+          ],
+          [
+            "5ª de guitarra acústica (A)",
+            ".042\" – .044\"",
+            "Equilibrio clásico entre cuerpo y arena",
+            "Fácil (trae bola de tope)",
+            "Uso todoterreno (opción más segura)"
+          ],
+          [
+            "6ª de guitarra acústica (E)",
+            ".052\" – .054\"",
+            "Sonido más grueso, oscuro y presente",
+            "Media (cuesta más doblar en clavija)",
+            "Cajones grandes o rumba potente"
+          ],
+          [
+            "5ª o 6ª de guitarra flamenca (nailon)",
+            "Tensión alta / media",
+            "Chasquido dulce, cálido y sin brillo metálico",
+            "Requiere nudo en puente superior",
+            "Cajones artesanales tradicionales"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso para cambiar la cuerda por la boca trasera sin desmontar la tapa",
+      "paragraphs": [
+        "En el 95% de los cajones flamencos del mercado la tapa frontal va encolada o sellada, de modo que toda la operación se realiza a través de la boca de resonancia trasera. Trabaja con buena luz (una linterna frontal o el móvil apoyado dentro apuntando hacia arriba) y coloca el cajón tumbado boca abajo sobre una manta para no rayar la tapa.",
+        "Sigue esta secuencia ordenada para evitar que la cuerda nueva quede floja o se suelte al primer golpe fuerte:"
+      ],
+      "bullets": [
+        "1. Retira los restos y afloja el tensor: localiza el extremo inferior de la cuerda rota y gira su clavija, palomilla o tornillo Allen en sentido contrario hasta liberar toda la tensión.",
+        "2. Fija el extremo superior: pasa la cuerda nueva por el orificio o escuadra del puente superior. Si es de acústica con bola, la bola hará tope; si es de nailon, haz un nudo doble de ocho para que no se cuele.",
+        "3. Pasa por debajo de la espuma/velcro apagador: asegúrate de que la cuerda quede apoyada contra la cara interna de la tapa delantera y por debajo de la cinta o fieltro que controla los armónicos.",
+        "4. Enrolla en el tensor inferior: introduce la punta en el agujero del eje de la clavija, deja unos 3 centímetros de margen y empieza a girar tensando de manera que las vueltas queden ordenadas sin pisarse entre sí.",
+        "5. Corta el sobrante: con unos alicates de corte fino, recorta la punta sobrante a 1 cm de la clavija para que no vibre contra la madera y produzca ruidos parásitos."
+      ]
+    },
+    {
+      "heading": "Cómo afinar la cuerda nueva para igualar el sonido con las demás",
+      "paragraphs": [
+        "Una cuerda nueva de guitarra siempre estira durante las primeras horas de uso. Si la afinas justo al límite y sales a tocar de inmediato, al cabo de diez minutos sonará más floja y empezará a cerdear en los graves.",
+        "Después de tensar la cuerda hasta que empiece a dar un chasquido limpio en la esquina superior correspondiente, tira suavemente de ella hacia el centro con dos dedos unas tres o cuatro veces (sin pasarte de fuerza) para asentar las vueltas en la clavija. Vuelve a darle un cuarto o medio giro al tensor y compara el sonido golpeando alternativamente la esquina izquierda y la derecha del cajón hasta que ambas respondan con el mismo brillo y sensibilidad."
+      ],
+      "callout": {
+        "label": "Error clásico tras cambiar una cuerda",
+        "text": "Si notas un zumbido continuo al tocar el grave aunque la cuerda nueva esté bien tensa, revisa si olvidaste volver a pegar el trozo de cinta de carrocero o velcro apagador que sujeta las cuerdas contra la tapa a media altura."
+      }
+    },
+    {
+      "heading": "Cuándo conviene cambiar todas las cuerdas a la vez",
+      "paragraphs": [
+        "Si tu cajón tiene ya más de dos o tres años de uso intenso, las cuerdas viejas habrán acumulado sudor, polvo y pequeños aplastamientos en el entorchado justo en la zona donde golpea la tapa. Si cambias solo una cuerda rota y dejas tres muy gastadas, notarás que una esquina suena brillante y viva mientras la otra suena apagada.",
+        "Aprovechar un juego completo de cuerdas de guitarra (que cuesta menos de 10 euros) para renovar los dos pares simétricos al mismo tiempo devuelve al instante la frescura original del instrumento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se rompen las cuerdas dentro de un cajón flamenco?",
+      "answer": "Casi siempre se parten por fatiga del metal justo en el doblez de la clavija inferior o en el borde del puente superior, especialmente si se dejan tensadas al máximo en ambientes muy secos o si reciben golpes fuertes cerca de la parte baja."
+    },
+    {
+      "question": "¿Puedo usar una cuerda de guitarra eléctrica para salir del paso?",
+      "answer": "Solo si es una cuerda entorchada (4ª, 5ª o 6ª) y únicamente como solución temporal. Las cuerdas de guitarra eléctrica suelen tener entorchado de níquel más fino y ofrecen menos «arena» y mordida que las de acústica de bronce."
+    },
+    {
+      "question": "¿Cómo sé qué lado de la V corresponde a cada clavija inferior?",
+      "answer": "Sigue el recorrido de la cuerda con el dedo o con la linterna desde arriba hacia abajo antes de soltarla. En sistemas en V, la cuerda izquierda suele bajar hasta una clavija central o izquierda inferior; basta tensar ligeramente para ver cuál se mueve."
+    },
+    {
+      "question": "¿Es necesario usar cinta adhesiva o velcro sobre las cuerdas nuevas?",
+      "answer": "Sí, la mayoría de cajones flamencos llevan una pequeña tira de cinta, gomaespuma o velcro a media altura que frena la vibración libre de la cuerda. Sin ella, las cuerdas seguirían vibrando tras cada golpe grave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-flamencos-calidad-precio",
+    "mejores-cajones-flamencos-principiantes",
+    "meinl-mcaj100bk-ma",
+    "meinl-hcaj1nt-headliner",
+    "mejores-bongos-calidad-precio"
+  ]
+}

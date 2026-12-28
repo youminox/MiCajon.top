@@ -1,0 +1,166 @@
+{
+  "id": 128,
+  "slug": "como-tocar-tanguillos-cadiz-y-colombianas-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-flamencos",
+  "title": "Cómo Tocar Tanguillos de Cádiz y Colombianas en Cajón",
+  "metaDescription": "Guía práctica sobre como tocar tanguillos de cadiz en cajon: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "como tocar tanguillos de cadiz en cajon",
+  "secondaryKeywords": [
+    "como tocar tanguillos",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como tocar tanguillos de cadiz en cajon",
+  "amazonBrandsModels": [
+    "J. Leiva Medina"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón flamenco de cuerdas afinables (ideal para palos airosos y de ida y vuelta)",
+    "woodOrMaterial": "Cuerpo de abedul o DM de alta densidad con tapa fina de abedul de 3 mm",
+    "snareSystem": "2 o 4 cuerdas en V tensables para articulación rápida en semicorcheas",
+    "dimensions": "48 x 30 x 32 cm (estándar flamenco)",
+    "tuningTip": "Para tanguillos, tensa las cuerdas un punto por encima de lo habitual en soleá: necesitas un chasquido corto y ágil que no emborrone la polirritmia 6/8 sobre 3/4."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los tanguillos de Cádiz combinan una superposición rítmica de 6/8 y 3/4 con aire juguetón y acentos marcados en los tiempos 1 y 4 del 6/8 o en el pulso ternario de la guitarra. Las colombianas, en cambio, avanzan sobre un compás binario de 4/4 (o 2/4) con cadencia habanera y grave sincopado. En ambos palos, la clave en el cajón flamenco es usar dedos relajados y un chasquido corto.",
+  "products": [
+    {
+      "name": "J. Leiva Medina",
+      "badge": "Recomendado para flamenco",
+      "bestFor": "Percusionistas que buscan un cajón flamenco de fabricación española con respuesta veloz en dedos",
+      "woodOrMaterial": "Cuerpo de tablero DM de alta densidad y tapa de abedul ruso de 3 mm",
+      "snareSystem": "Sistema DTS (Direct Tension System) con 2 cuerdas en V afinables sin herramientas",
+      "priceRange": "175 € - 210 €",
+      "keySpecs": [
+        "Tapa fina de 3 mm que responde al mínimo roce de las yemas",
+        "Afinación directa de cuerdas desde el exterior mediante ruedecillas",
+        "Grave seco y contenido que no tapa las falsetas de la guitarra",
+        "Fabricación española en Córdoba con diseño ergonómico"
+      ],
+      "pros": [
+        "Articulación sobresaliente en tresillos y semicorcheas rápidas de tanguillos",
+        "Cuerdas fácilmente regulables para pasar de tanguillos a colombianas",
+        "Excelente relación calidad-precio dentro de la luthería flamenca nacional"
+      ],
+      "cons": [
+        "El cuerpo de DM pesa algo más que un cajón de abedul macizo",
+        "Menor volumen de subgrave que un cajón de estudio alemán para pop"
+      ],
+      "analysis": "Para ejecutar con soltura la polirritmia de los tanguillos de Cádiz y el vaivén de las colombianas, necesitas una tapa que reaccione rápido sin exigir golpes pesados. El J. Leiva Medina destaca precisamente por su tapa de abedul de 3 mm acoplada al sistema DTS de dos cuerdas en V. Al poder regular la tensión de las cuerdas a mano, consigues un agudo seco y arenoso perfecto para dibujar los acentos cruzados del tanguillo sin perder limpieza, mientras el grave se mantiene recogido para dejar espacio a la guitarra flamenca.",
+      "queryES": "J Leiva Medina cajon flamenco",
+      "queryUS": "J Leiva Medina cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia rítmica entre tanguillos de Cádiz y colombianas",
+      "paragraphs": [
+        "Aunque ambos palos comparten un carácter alegre y festero dentro del flamenco, su estructura métrica funciona de forma opuesta. El tanguillo de Cádiz vive en una ambigüedad constante entre el compás de 6/8 (dos pulsos subdivididos en tres corcheas: 1-2-3, 4-5-6) y el de 3/4 (tres pulsos de negra: 1-2, 3-4, 5-6). Esa fricción es la que le da su famoso 'pellizco' gaditano.",
+        "La colombiana, perteneciente a los cantes de ida y vuelta, abandona esa dualidad ternaria para apoyarse en un compás binario de 4/4 con claro aroma latinoamericano. Aquí el pulso recuerda al tango flamenco o a la guajira binaria, pero con un fraseo más dulce y un desplazamiento característico del grave hacia el contratiempo."
+      ],
+      "table": {
+        "caption": "Comparativa técnica para tocar tanguillos de Cádiz y colombianas en cajón",
+        "headers": [
+          "Parámetro",
+          "Tanguillos de Cádiz",
+          "Colombianas"
+        ],
+        "rows": [
+          [
+            "Compás base",
+            "Polirritmia 6/8 sobre 3/4",
+            "Binario 4/4 (o 2/4)"
+          ],
+          [
+            "Acentos principales",
+            "1 y 4 (en 6/8) cruzados con 1, 3 y 5 (en 3/4)",
+            "Tiempos 1 y 3 con síncopa en el 'y' del 2"
+          ],
+          [
+            "Tempo habitual",
+            "95 - 125 BPM (negra con puntillo)",
+            "85 - 105 BPM (negra)"
+          ],
+          [
+            "Carácter del agudo",
+            "Seco, nervioso y muy articulado",
+            "Suave, cadencioso y melódico"
+          ],
+          [
+            "Uso del grave",
+            "Ligero, marcando el aire sin pesar",
+            "Redondo y sincopado (aire habanera)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo tocar tanguillos de Cádiz paso a paso en el cajón",
+      "paragraphs": [
+        "Para no perderte en la polirritmia del tanguillo, empieza marcando el pulso base en 6/8 contando en voz alta: '1 - 2 - 3 - 4 - 5 - 6'. Coloca el grave (G) en el 1, un toque suave fantasma de dedos (f) en el 2 y 3, un agudo acentuado (A) en el 4, y otros dos toques suaves en el 5 y 6. Ese patrón básico (G - f - f - A - f - f) crea la base de vaivén sobre la que respira el cante.",
+        "Una vez interiorizado el 6/8, introduce el cruce del 3/4 para darle el acento gaditano auténtico. En lugar de marcar solo el 1 y el 4, añade pequeños acentos en el 1, 3 y 5 con la mano dominante alternando grave y agudo: por ejemplo, Grave en 1, Agudo suave en 2, Agudo marcado en 3, Grave suave en 4, Agudo marcado en 5, toque fantasma en 6. Esa alternancia de pesos genera la sensación de marcha juguetona típica del carnaval y el tanguillo clásico."
+      ],
+      "bullets": [
+        "Mantén las muñecas sueltas: el tanguillo se toca con los dedos, no con todo el brazo.",
+        "Escucha siempre el rasgueo de la guitarra; cuando el guitarrista cierra la falseta en 3/4, apoya los tiempos 1, 3 y 5 para rematar juntos.",
+        "No abuses de los redobles densos durante la letra; deja aire para que se entienda el fraseo rápido del cantaor."
+      ]
+    },
+    {
+      "heading": "Patrón de colombianas: la síncopa de ida y vuelta",
+      "paragraphs": [
+        "En las colombianas, el cajón adopta un papel más melódico y envolvente. El secreto del patrón base está en imitar el dibujo del bajo latinoamericano dentro del 4/4: subdivide mentalmente el compás en ocho corcheas ('1 y 2 y 3 y 4 y') o dieciséis semicorcheas para situar con precisión el golpe grave intermedio.",
+        "Un patrón clásico muy efectivo consiste en tocar Grave en el tiempo 1, un Agudo suave en el 'y' del 1, Grave sincopado en el 'y' del 2 (justo antes del 3), Agudo marcado en el tiempo 3 y relleno suave de dedos en el 4. Ese grave anticipado en el 'y' del 2 es el motor que empuja la cadencia de la colombiana y la diferencia de un tango flamenco recto."
+      ],
+      "callout": {
+        "label": "Consejo de acompañante",
+        "text": "En las colombianas, prueba a golpear el grave ligeramente más abajo del centro y con la palma algo más abierta que en una seguiriya; ganarás un tono más dulce que empasta mejor con el cante."
+      }
+    },
+    {
+      "heading": "Errores habituales que arruinan el aire de ambos palos",
+      "paragraphs": [
+        "El error número uno al tocar tanguillos es aplanar la subdivisión convirtiéndola en un 4/4 cuadrado o tocar demasiado pesado el grave. Si el bombo suena lento y voluminoso, el tanguillo pierde su ligereza y parece una rumba pesada. Procura que el golpe grave salga de un rebote ágil de la palma, retirando la mano enseguida de la tapa.",
+        "En las colombianas, el fallo más frecuente es correr en los compases de transición o golpear el agudo del tiempo 3 con demasiada agresividad. Recuerda que es un palo amable y luminoso: controla la dinámica de los dedos en el borde superior y reserva los golpes fuertes únicamente para los remates de estribillo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre el tanguillo de Cádiz y los tangos flamencos?",
+      "answer": "Los tangos flamencos van en compás binario de 4/4 con un pulso firme y marcado en los tiempos 2, 3 y 4. Los tanguillos de Cádiz se mueven en una polirritmia de 6/8 y 3/4 mucho más ligera, juguetona y rápida."
+    },
+    {
+      "question": "¿Es mejor usar cajón de cuerdas o de bordón para tocar tanguillos?",
+      "answer": "Ambos funcionan, pero el cajón flamenco de cuerdas de guitarra afinables suele ofrecer un chasquido más corto, seco y articulado para las semicorcheas rápidas de dedos."
+    },
+    {
+      "question": "¿A qué velocidad conviene practicar las colombianas al principio?",
+      "answer": "Empieza con metrónomo a 75 BPM en 4/4 poniendo énfasis en clavar el grave sincopado del 'y' del 2. Cuando salga fluido y sin tensión en la muñeca, sube progresivamente hasta 90-100 BPM."
+    },
+    {
+      "question": "¿Se usan escobillas o rodillos en tanguillos y colombianas?",
+      "answer": "Tradicionalmente se toca a mano limpia para tener máximo control sobre los toques fantasma. No obstante, en formatos acústicos muy íntimos una escobilla blanda en la mano derecha ayuda a suavizar aún más las colombianas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-flamencos-calidad-precio",
+    "mejores-cajones-flamencos-principiantes",
+    "meinl-mcaj100bk-ma",
+    "meinl-hcaj1nt-headliner",
+    "mejores-bongos-calidad-precio"
+  ]
+}

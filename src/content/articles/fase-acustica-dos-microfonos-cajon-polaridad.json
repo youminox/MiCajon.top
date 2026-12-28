@@ -1,0 +1,206 @@
+{
+  "id": 108,
+  "slug": "fase-acustica-dos-microfonos-cajon-polaridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Fase Acústica con 2 Micrófonos en Cajón: Cuándo Invertir Polaridad",
+  "metaDescription": "Guía práctica sobre invertir fase dos microfonos cajon cancelacion: técnica explicada paso a paso, errores habituales, tabla de referencia y.",
+  "primaryKeyword": "invertir fase dos microfonos cajon cancelacion",
+  "secondaryKeywords": [
+    "invertir fase dos",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre invertir fase dos microfonos cajon cancelacion",
+  "amazonBrandsModels": [
+    "Shure Beta 91A",
+    "Shure SM57"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Sistema de doble microfonía (interno/trasero + frontal en tapa)",
+    "woodOrMaterial": "Caja acústica de madera con radiación en sentidos opuestos",
+    "snareSystem": "Control de polaridad (botón Ø / 180°) en previo o canal de mezcla",
+    "dimensions": "Distancia habitual entre cápsulas: 35 a 55 cm a través del cajón",
+    "tuningTip": "Escucha ambos micrófonos sumados al mismo volumen y pulsa el botón de cambio de polaridad (Ø) en uno de ellos; quédate con la posición que entregue el grave más lleno y firme"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1697,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes invertir la polaridad (botón Ø / 180°) en uno de los dos canales siempre que micrófonees un cajón por delante y por detrás simultáneamente, ya que ambas cápsulas apuntan en sentidos opuestos hacia una misma tapa que empuja aire hacia un lado y succiona hacia el otro. Si al sumar ambos micrófonos notas que el grave desaparece o suena hueco, pulsa inversión de polaridad en el micro frontal para recuperar el cuerpo al instante.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Shure Beta 91A",
+      "badge": "Micro Trasero / Interno Referencia",
+      "bestFor": "Capturar el grave profundo y la presión interna del cajón sin problemas de pies",
+      "woodOrMaterial": "Cuerpo metálico fundido con base de goma de perfil bajo",
+      "snareSystem": "Condensador semicardioide con interruptor de contorno de 400 Hz",
+      "priceRange": "240 € – 280 €",
+      "keySpecs": [
+        "Respuesta de 20 Hz a 20 kHz con enorme peso en el registro grave",
+        "Patrón semicardioide diseñado para apoyarse en el suelo interior del cajón",
+        "Conmutador de atenuación en 400 Hz para limpiar resonancias de caja",
+        "Manejo de hasta 155 dB SPL sin distorsión"
+      ],
+      "pros": [
+        "Al colocarse dentro mirando a la tapa o en la boca, reduce reflexiones caóticas",
+        "Se combina con enorme limpieza con un micro frontal aplicando inversión de polaridad",
+        "No requiere soporte ni pinza adicional en escenarios pequeños"
+      ],
+      "cons": [
+        "Precio profesional elevado frente a alternativas económicas como el Behringer BA 19A",
+        "Requiere alimentación Phantom +48V en el canal correspondiente"
+      ],
+      "analysis": "El Shure Beta 91A es el punto de partida estándar cuando se trabaja con doble microfonía en cajón. Al ir apoyado en el interior de la caja de resonancia, recoge la presión grave del aire desplazado por la tapa y el cuerpo del instrumento. Cuando se suma a un segundo micrófono situado delante de la tapa frontal, su señal suele quedar desplazada respecto a la del micro delantero; por eso, comprobar la polaridad entre el Beta 91A y el canal frontal es el paso clave que transforma un sonido hueco en un cajón potente y tridimensional.",
+      "queryES": "Shure Beta 91A",
+      "queryUS": "Shure Beta 91A"
+    },
+    {
+      "name": "Shure SM57",
+      "badge": "Micro Frontal Clásico",
+      "bestFor": "Recoger el chasquido de las cuerdas, los dedos y las escobillas en la tapa frontal",
+      "woodOrMaterial": "Carcasa metálica robusta con cápsula dinámica cardioide",
+      "snareSystem": "Bobina móvil sin necesidad de alimentación Phantom",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 40 Hz a 15 kHz con presencia natural en medios-agudos",
+        "Patrón cardioide que rechaza el ruido del resto del escenario",
+        "Muy tolerante a golpes cercanos de manos y escobillas",
+        "Ideal para colocar a 20-30 cm apuntando al tercio superior de la tapa"
+      ],
+      "pros": [
+        "Captura con nitidez el ataque de dedos y bordonera que falta en el micro trasero",
+        "Muy fácil de filtrar con paso alto para que no compita con el micro de graves",
+        "Indestructible y económico para completar una pareja estéreo o dual"
+      ],
+      "cons": [
+        "Por sí solo frente a la tapa carece del fondo grave natural del instrumento",
+        "Exige un pie de micrófono corto que no estorbe al percusionista"
+      ],
+      "analysis": "El Shure SM57 es la pareja histórica de los micrófonos internos o traseros de cajón. Su papel en una configuración de dos canales no es recoger el grave —para eso está el micro de la boca o el boundary interno—, sino aportar definición en las frecuencias entre 2 y 8 kHz donde viven las galletas, los dedos fantasma y las escobillas. Al invertir su polaridad respecto al micro trasero y aplicar un filtro paso alto sobre 150-200 Hz, logras lo mejor de ambos mundos sin cancelaciones.",
+      "queryES": "Shure SM57",
+      "queryUS": "Shure SM57"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se cancelan los graves al poner un micro delante y otro detrás",
+      "paragraphs": [
+        "Cuando golpeas el centro de la tapa del cajón, la madera se flexiona hacia el interior de la caja de resonancia. Ese mismo movimiento comprime el aire que hay dentro del cajón —empujando la membrana del micrófono trasero o interno hacia dentro— mientras que delante de la tapa crea una zona de baja presión que tira de la membrana del micrófono frontal en sentido contrario.",
+        "En términos eléctricos, ambos micrófonos están generando ondas espejo opuestas (desfase de 180 grados). Cuando subes los dos faders en la mesa de mezclas o en tu DAW, los picos positivos de un canal se suman con los valles negativos del otro. El resultado inmediato es una pérdida drástica de cuerpo grave, un sonido fino y nasal, y una sensación de que el cajón suena mucho más pequeño con dos micros que con uno solo."
+      ],
+      "bullets": [
+        "El fenómeno ocurre sobre todo por debajo de los 250 Hz, donde las longitudes de onda son grandes.",
+        "También influye la distancia física entre cápsulas: unos 30 a 50 cm equivalen a un retardo cercano a 1 o 1,5 milisegundos.",
+        "Incluso si pones un micro dentro de la boca mirando hacia la tapa, si está orientado al revés respecto al frontal, habrá inversión de polaridad."
+      ],
+      "callout": {
+        "label": "Regla de oro en la prueba de sonido",
+        "text": "Nunca ecualices un cajón con dos micrófonos antes de comprobar la polaridad. Si empiezas a subir graves en el canal trasero para compensar una cancelación de fase, solo estarás forzando la mezcla y creando una bola artificial en cuanto te muevas fuera de eje."
+      }
+    },
+    {
+      "heading": "Cuándo invertir la polaridad y cuándo NO hace falta",
+      "paragraphs": [
+        "No todas las configuraciones de dos micrófonos sufren el mismo tipo de desfase. Invertir la polaridad con el botón Ø (a menudo mal llamado botón de fase) es obligatorio cuando las dos cápsulas miran en direcciones opuestas respecto a la tapa frontal. Sin embargo, si ambos micrófonos están colocados en el mismo lado del instrumento —por ejemplo, dos micros frontales en estéreo o un micro en la tapa y otro ambiente a un metro por delante—, invertir la polaridad suele empeorar el sonido.",
+        "La tabla siguiente resume qué esperar según la colocación física de tus dos micrófonos:"
+      ],
+      "table": {
+        "caption": "Guía rápida de polaridad según la posición de los dos micrófonos en cajón",
+        "headers": [
+          "Configuración de micrófonos",
+          "Dirección de las cápsulas",
+          "¿Invertir polaridad (Ø)?",
+          "Motivo acústico"
+        ],
+        "rows": [
+          [
+            "1 en boca trasera + 1 frente a tapa",
+            "Opuestas (cara a cara)",
+            "Sí (casi siempre necesario)",
+            "La tapa comprime detrás mientras rarifica delante (180°)"
+          ],
+          [
+            "1 interno en suelo (mirando atrás) + 1 frontal",
+            "Opuestas",
+            "Sí (probar en directo)",
+            "Polaridades invertidas por orientación física opuesta"
+          ],
+          [
+            "1 interno (mirando a tapa) + 1 frontal",
+            "Misma dirección general",
+            "Comprobar a oído",
+            "Depende de la distancia exacta entre el micro interno y la tapa"
+          ],
+          [
+            "2 frontales en X/Y o par espaciado",
+            "Mismo lado frontal",
+            "No",
+            "Reciben la onda en el mismo sentido; invertir cancelaría graves"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Método paso a paso para alinear la fase en directo en 30 segundos",
+      "paragraphs": [
+        "No necesitas analizadores complejos para resolver la fase en una prueba de sonido de bolo o en tu estudio casero. Sigue este procedimiento rápido con el percusionista golpeando un patrón constante de bombo y caja:",
+        "Primero, ajusta la ganancia de entrada de ambos canales por separado para que suenen a un volumen parecido al escucharlos juntos. Segundo, sube ambos faders a la vez mientras escuchas atentamente el peso del grave en el pecho o en los auriculares. Tercero, pulsa el botón Ø (inversión de polaridad) en el canal del micrófono frontal y compara ambas posiciones durante cuatro compases."
+      ],
+      "bullets": [
+        "La posición correcta es SIEMPRE la que ofrece el grave más lleno, redondo y con mayor pegada.",
+        "Si al pulsar Ø el grave se vuelve hueco y nasal, vuelve a desactivar el botón.",
+        "Una vez elegida la polaridad correcta, aplica un filtro paso alto (HPF) entre 140 y 200 Hz en el micro frontal para que solo aporte agudos y ataque de dedos."
+      ]
+    },
+    {
+      "heading": "Alineación temporal en estudio (DAW) para una pegada quirúrgica",
+      "paragraphs": [
+        "En directo nos basta con el botón de polaridad de la mesa o con un filtro paso alto en el micro frontal, pero al grabar en estudio con un DAW (como Logic, Pro Tools, Cubase o Reaper) podemos ir un paso más allá. Como el sonido tarda aproximadamente 1 milisegundo en recorrer 34 centímetros, el micrófono trasero y el delantero no llegan exactamente en el mismo instante a la interfaz de audio.",
+        "Para lograr una coherencia perfecta, haz zoom al máximo sobre la forma de onda de un golpe grave fuerte en ambas pistas. Invierte la polaridad de la pista frontal si el primer ciclo de onda apunta hacia abajo mientras el trasero apunta hacia arriba, y después desplaza ligeramente hacia la izquierda (adelanta) la pista del micro más lejano hasta que los primeros picos de ambos canales coincidan en la misma línea vertical. El incremento de definición y pegada en graves es inmediato."
+      ]
+    },
+    {
+      "heading": "Errores habituales que arruinan una grabación a dos micros",
+      "paragraphs": [
+        "El fallo más común es colocar el micrófono frontal demasiado cerca de las piernas del percusionista o apuntando al suelo, recogiendo reflexiones tempranas que embarran la suma incluso tras invertir la polaridad. Sitúalo siempre a unos 20 o 30 cm de distancia de la tapa, apuntando ligeramente hacia arriba hacia el borde superior donde se golpean los agudos.",
+        "Otro error frecuente es intentar que ambos micrófonos cubran todo el rango de frecuencias. Si dejas pasar los 60 Hz por el micrófono frontal y también por el trasero sin filtrarlos, cualquier pequeño movimiento del músico hacia delante o hacia atrás cambiará la relación de fase en tiempo real. Deja los graves exclusivamente para el micro trasero o interno y limpia con un corte de graves el micro delantero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es lo mismo fase que polaridad en una mesa de mezclas?",
+      "answer": "Técnicamente no, aunque suelen llamarse igual. La polaridad (botón Ø) invierte los polos positivo y negativo de la señal (180° instantáneos en todas las frecuencias), mientras que la fase depende del tiempo de retardo entre dos ondas. En cajón, invertir la polaridad resuelve la mayoría de cancelaciones."
+    },
+    {
+      "question": "¿En cuál de los dos micrófonos debo pulsar el botón de inversión de polaridad?",
+      "answer": "Acústicamente el resultado de la suma es idéntico pulses el botón en el micro frontal o en el trasero. Por orden de trabajo, los técnicos suelen dejar el micro principal de graves sin invertir y pulsan el botón Ø en el micro secundario frontal."
+    },
+    {
+      "question": "¿Qué hago si mi mesa de mezclas económica no tiene botón de cambio de polaridad?",
+      "answer": "Tienes dos soluciones sencillas: aplicar un filtro paso alto agresivo (sobre 200-250 Hz) en el micro frontal para que no compita en graves con el trasero, o fabricar/comprar un pequeño adaptador XLR con los pines 2 y 3 cruzados."
+    },
+    {
+      "question": "¿Ocurre el mismo problema de fase si uso un piezo interno más un micrófono externo?",
+      "answer": "Sí, incluso de forma más acusada porque la señal eléctrica del piezoeléctrico viaja instantáneamente por el cable mientras que el sonido acústico tarda alrededor de 1 ms en llegar al micro externo. Conviene siempre probar el botón Ø y filtrar los graves del micro externo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}

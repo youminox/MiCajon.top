@@ -1,0 +1,149 @@
+{
+  "id": 112,
+  "slug": "como-tocar-sevillanas-en-cajon-flamenco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cajones-flamencos",
+  "title": "Cómo Tocar Sevillanas en Cajón Flamenco: Las 4 Coplas",
+  "metaDescription": "Guía práctica sobre como tocar sevillanas en cajon flamenco: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "como tocar sevillanas en cajon flamenco",
+  "secondaryKeywords": [
+    "como tocar sevillanas",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como tocar sevillanas en cajon flamenco",
+  "amazonBrandsModels": [
+    "J. Leiva New Zoco 2.0"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Cajón flamenco tradicional con cuerdas de guitarra internas",
+    "woodOrMaterial": "Cuerpo de abedul ruso o MDF de alta densidad con tapa frontal fina de 2,8–3,0 mm",
+    "snareSystem": "Cuerdas de guitarra en V o paralelo (4 a 6 cuerdas) con tensión regulable",
+    "dimensions": "48 × 30 × 30 cm aprox. (altura estándar flamenca)",
+    "tuningTip": "Tensa las cuerdas de forma media-alta para que los agudos de las sevillanas corten con claridad, pero sin ahogar el grave del tiempo 1."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tocar sevillanas en el cajón flamenco se trabaja sobre un compás ternario de 3/4 con acento en el primer tiempo (1-2-3), ejecutando un grave profundo en el 1 y dos agudos secos o rellenos con cuerdas en los tiempos 2 y 3. Cada una de las 4 coplas sigue una estructura fija: salida de guitarra, tres tercios cantados con sus respectivos paseíllos y un bien parado seco al final del último compás.",
+  "products": [
+    {
+      "name": "J. Leiva New Zoco 2.0",
+      "badge": "Referencia en cajón flamenco español",
+      "bestFor": "Percusionistas que buscan el chasquido metálico flamenco auténtico y sistema de afinación directa",
+      "category": "Cajón flamenco profesional/semi-profesional",
+      "woodOrMaterial": "Cuerpo de madera contrachapada de 10 mm con tapa de abedul ruso de 3 mm",
+      "snareSystem": "Sistema DTS (Direct Tension System) con 4 bordones paralelos regulables desde el exterior",
+      "priceRange": "185 € – 225 €",
+      "keySpecs": [
+        "Sistema de tensión directa exterior sin necesidad de herramientas",
+        "4 cuerdas paralelas que ofrecen un agudo arenoso y muy flamenco",
+        "Tapa de abedul de 3 mm con respuesta inmediata en golpes suaves",
+        "Fabricado en España (Córdoba) con control acústico artesanal"
+      ],
+      "pros": [
+        "Timbre flamenco genuino ideal para sevillanas, tangos, bulerías y alegrías",
+        "Ajuste rápido de tensión desde la parte trasera en segundos",
+        "Grave limpio y controlado que no tapa a la guitarra española"
+      ],
+      "cons": [
+        "No permite retirar las cuerdas por completo como un modelo 2-en-1",
+        "Precio superior al de los cajones básicos de iniciación"
+      ],
+      "analysis": "El J. Leiva New Zoco 2.0 destaca precisamente en palos ternarios como las sevillanas gracias a su equilibrio entre el grave cálido del primer tiempo y la arena metálica de sus cuatro bordones. Al tener el sistema DTS en el exterior, puedes regular al milímetro la sensibilidad de la tapa según acompañes una sevillana lenta de romería o una más alegre de feria. Su tapa de abedul de 3 mm responde con soltura a los redobles suaves en los paseíllos sin exigir fuerza excesiva en la muñeca.",
+      "queryES": "J. Leiva New Zoco 2.0 Cajon",
+      "queryUS": "J. Leiva New Zoco Cajon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El compás de 3/4 en las sevillanas: cómo sentir el pulso sin rigidez",
+      "paragraphs": [
+        "A diferencia de la bulería o la alegría (que se mueven en amalgamas de 12 tiempos), las sevillanas se construyen sobre un compás ternario clásico de 3/4: un tiempo fuerte seguido de dos tiempos débiles (1-2-3, 1-2-3). Sin embargo, tocarlas como un metrónomo plano arruina el aire andaluz. El secreto del compás en las sevillanas está en dar peso al tiempo 1 con un grave redondo y dejar que los tiempos 2 y 3 respiren con agudos ligeros en la parte alta de la tapa.",
+        "Cuando acompañas guitarra y cante, es habitual introducir una subdivisión en corcheas (1-y-2-y-3-y) usando golpes fantasma con las yemas de los dedos. Esos toques intermedios rellenan el espacio entre los acentos principales y crean el característico balanceo que guía los pasos del baile."
+      ],
+      "bullets": [
+        "Tiempo 1: grave firme y profundo en la zona media-alta del centro de la tapa.",
+        "Tiempo 2: agudo seco o golpe suave de muñeca sobre la zona de las cuerdas.",
+        "Tiempo 3: agudo ligeramente más marcado o relleno de corchea que prepara el siguiente 1.",
+        "Tempo habitual: entre 118 y 145 BPM en negra según el carácter de la sevillana."
+      ]
+    },
+    {
+      "heading": "Estructura de las 4 coplas: dónde entrar, cuándo rellenar y el bien parado",
+      "paragraphs": [
+        "Todas las sevillanas tradicionales respetan la misma arquitectura dividida en cuatro coplas independientes, separadas por breves pausas de uno o dos segundos entre copla y copla. Como cajonero, tu papel es acompañar la dinámica de la guitarra y marcar los cambios de tercio para que los bailaores tengan una referencia rítmica sólida.",
+        "Cada copla arranca con una introducción de guitarra llamada salida (normalmente de 4 a 8 compases). En la salida es recomendable entrar suave, marcando solo el grave del tiempo 1 o haciendo un leve redoble creciente en el último compás justo antes de que entre el cante."
+      ],
+      "table": {
+        "caption": "Mapa rítmico y dinámico de una copla de sevillanas en cajón flamenco",
+        "headers": ["Fase de la copla", "Duración aproximada", "Qué tocar en el cajón", "Intención dinámica"],
+        "rows": [
+          ["Salida de guitarra", "4 – 8 compases de 3/4", "Silencio inicial o graves suaves en tiempo 1", "Suave (30–40 %)"],
+          ["Primer tercio (cante)", "4 compases", "Patrón base 3/4 (Grave - Agudo - Agudo)", "Media (60 %)"],
+          ["Paseíllo / Estribillo", "4 compases", "Patrón con corcheas fantasma y brillo en cuerdas", "Abierta (75 %)"],
+          ["Segundo y tercer tercio", "4 + 4 compases", "Patrón base + pequeño redoble de enlace al final", "Creciente (80–85 %)"],
+          ["Bien parado (cierre)", "Último compás", "Golpe seco simultáneo en el tiempo 1 del último compás", "Corte en seco total"]
+        ]
+      }
+    },
+    {
+      "heading": "Patrón básico y variaciones para el estribillo",
+      "paragraphs": [
+        "Para el patrón básico en 3/4 con mano derecha dominante, toca: Tiempo 1 = Grave con mano derecha; Tiempo 2 = Agudo suave con mano izquierda en el borde; Tiempo 3 = Agudo seco con mano derecha. Una vez que este movimiento salga automático, añade la corchea del 'y' después del tiempo 2 con la mano derecha suave para dar empuje hacia el 3.",
+        "En los paseíllos entre tercios y en el tercer tercio final de cada copla puedes doblar el tiempo 1 en dos corcheas (grave + fantasma) o ejecutar un tresillo rápido de cierre antes del bien parado. Recuerda que el cajón acompaña al cante: nunca tapes la voz con redobles largos mientras el cantaor está en mitad de una letra."
+      ],
+      "callout": {
+        "label": "Clave del bien parado",
+        "text": "El cierre de cada copla ('bien parado') se produce siempre en el tiempo 1 del compás final tras la caída del cante. Si miras a la mano derecha del guitarrista cuando hace el rasgueo de cierre, clavarás el golpe seco exacto con el que se detienen los bailaores."
+      }
+    },
+    {
+      "heading": "Errores frecuentes al tocar sevillanas en cajón",
+      "paragraphs": [
+        "El error más repetido es entrar golpeando fuerte desde el primer segundo de la salida de guitarra, sin respetar el carácter progresivo de la copla. Dejar respirar a la guitarra en la introducción hace que la entrada del cajón junto al cante tenga mucha más fuerza emocional.",
+        "También es muy común acelerar el tempo sin darse cuenta durante el tercer tercio de la tercera y cuarta copla debido a la energía del estribillo. Mantén la atención en el pulgar del guitarrista o en las palmas sordas para no correr."
+      ],
+      "bullets": [
+        "Evita tocar el tiempo 2 y 3 demasiado abajo en la tapa: perderás el chasquido de las cuerdas.",
+        "No añadas un golpe extra después del bien parado; el silencio posterior es parte de la música.",
+        "Si tocas con palmeros, coordina tus agudos con el golpe abierto de las palmas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos compases dura una copla completa de sevillanas?",
+      "answer": "Salvo variaciones puntuales de autor, cada copla suele durar entre 20 y 24 compases de 3/4 contando la salida de guitarra, los tres tercios cantados con sus paseíllos y el remate final."
+    },
+    {
+      "question": "¿Es mejor usar un cajón de cuerdas o uno de bordonera para sevillanas?",
+      "answer": "El cajón flamenco con cuerdas de guitarra internas ofrece el chasquido arenoso y metálico más fiel al género. Un cajón de bordonera tipo caja funciona para practicar, pero suena más cercano al pop acústico."
+    },
+    {
+      "question": "¿Cómo se diferencia el cajón en las sevillanas lentas frente a las rápidas?",
+      "answer": "En sevillanas lentas (como muchas de corte rociero) se reducen los rellenos de corcheas y se prioriza un grave profundo y largo. En sevillanas rápidas o de feria se marcan más las corcheas fantasma en el borde superior."
+    },
+    {
+      "question": "¿Qué hago entre copla y copla mientras el guitarrista prepara la siguiente?",
+      "answer": "Guarda silencio absoluto junto con las palmas. Esos dos segundos de pausa permiten a los bailaores recolocarse y al cantaor tomar aire antes de la nueva salida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cajones-flamencos-calidad-precio",
+    "mejores-cajones-flamencos-principiantes",
+    "meinl-mcaj100bk-ma",
+    "meinl-hcaj1nt-headliner",
+    "mejores-bongos-calidad-precio"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": 220,
+  "slug": "como-grabar-videos-cajon-movil-redes-buen-grave",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-sonorizacion",
+  "title": "Cómo Grabar Vídeos Tocando Cajón con Buen Grave en el Móvil",
+  "metaDescription": "Guía práctica sobre como grabar cajon con celular buen sonido: técnica explicada paso a paso, errores habituales, tabla de referencia y recomendaciones.",
+  "primaryKeyword": "como grabar cajon con celular buen sonido",
+  "secondaryKeywords": [
+    "como grabar cajon",
+    "guia cajon",
+    "tecnica percusion",
+    "aprender ritmos"
+  ],
+  "searchIntentSummary": "Guía educativa y técnica sobre como grabar cajon con celular buen sonido",
+  "amazonBrandsModels": [
+    "Behringer BA 19A"
+  ],
+  "percussionSpecBadge": {
+    "instrumentType": "Grabación de cajón flamenco/peruano para smartphone y redes sociales",
+    "woodOrMaterial": "Abedul, cedro o mohena captados mediante micrófono MEMS o boundary externo",
+    "snareSystem": "Captación equilibrada entre ataque de bordón (2–6 kHz) y cuerpo grave (60–110 Hz)",
+    "dimensions": "Distancia recomendada del móvil: 90–140 cm en eje diagonal a 30–45 grados",
+    "tuningTip": "Desactiva la compresión automática de audio de la app de cámara o usa una app con ganancia manual para evitar que el grave ahogue los agudos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar vídeos tocando el cajón con buen grave en el móvil sin que el audio sature, coloca el teléfono entre 90 y 130 centímetros de distancia en ángulo diagonal de 35 grados respecto a la tapa frontal, nunca justo delante ni pegado a la boca trasera. Desactiva el control automático de ganancia (AGC) grabando en modo manual o con un micrófono externo de superficie como el Behringer BA 19A conectado a una interfaz portátil, y toca en una habitación con alfombra o cortinas para controlar los rebotes por debajo de 120 Hz.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Behringer BA 19A",
+      "badge": "Micro Interno Recomendado",
+      "bestFor": "Captar un grave profundo y definido desde dentro del cajón al grabar con interfaz móvil",
+      "woodOrMaterial": "Carcasa metálica fundida de perfil bajo con base de goma aislante",
+      "snareSystem": "Cápsula condensador semicardioide con selector de realce en agudos para bordonera",
+      "priceRange": "55 € - 75 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 50 Hz a 18 kHz optimizada para bajos de percusión",
+        "Interruptor de presencia integrado (+6 dB alrededor de 4–6 kHz)",
+        "Salida XLR estándar compatible con interfaces USB-C/Lightning (requiere Phantom 48 V)",
+        "Dimensiones compactas (119 x 97 x 19 mm) que caben por cualquier boca trasera"
+      ],
+      "pros": [
+        "Aísla el grave del cajón frente al ruido de la habitación al trabajar dentro de la caja",
+        "Resiste presiones sonoras muy altas sin distorsionar los golpes secos de palma",
+        "Cuesta menos de la mitad que micrófonos boundary profesionales equivalentes"
+      ],
+      "cons": [
+        "Necesita una interfaz de audio portátil con alimentación Phantom de 48 V para conectarse al móvil",
+        "Si se coloca demasiado cerca de la boca trasera puede exagerar la frecuencia de resonancia"
+      ],
+      "analysis": "Cuando das el salto desde el micrófono integrado del teléfono hacia una captura limpia para Instagram Reels, TikTok o YouTube Shorts, el Behringer BA 19A resuelve de raíz el problema habitual de los móviles: la falta de cuerpo por debajo de 100 Hz. Al apoyarlo sobre una toalla doblada dentro del cajón y conectarlo mediante una interfaz compacta USB-C al smartphone, obtienes un grave redondo y controlado sin captar el eco metálico de las paredes de casa. Su selector de presencia permite decidir si quieres un tono peruano más cálido o un chasquido flamenco más cortante en la mezcla final.",
+      "queryES": "Behringer BA 19A microfono cajon",
+      "queryUS": "Behringer BA 19A boundary microphone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el micrófono del móvil aplasta el grave del cajón",
+      "paragraphs": [
+        "Los teléfonos actuales montan cápsulas MEMS diminutas pensadas para priorizar la voz humana entre 300 Hz y 4 kHz. Cuando golpeas el centro de la tapa de un cajón, la onda fundamental cae entre 60 Hz y 95 Hz con un transitorio muy rápido de presión sonora. Si el móvil está demasiado cerca o la sala tiene paredes desnudas, el limitador interno del teléfono detecta ese pico y baja bruscamente el volumen general durante medio segundo, provocando un efecto de bombeo donde los agudos de las esquinas desaparecen.",
+        "Además, la app de cámara nativa suele aplicar filtros paso alto agresivos y cancelación de ruido pensados para videollamadas. Ese procesado recorta precisamente la calidez de los graves de la madera y convierte el chasquido de la bordonera en un sonido áspero y comprimido. Entender este comportamiento te permite compensarlo con colocación física y ajustes de entrada antes de gastar dinero en equipo."
+      ],
+      "bullets": [
+        "Evita colocar el móvil frente a la boca trasera: el chorro de aire de Helmholtz satura la cápsula MEMS al instante.",
+        "Graba en una estancia con sofá, cama, alfombra gruesa o cortinas para absorber reflexiones tempranas.",
+        "Mantén el cajón separado al menos 60 cm de la pared trasera para no inflar una bola de graves turbia entre 100 y 160 Hz."
+      ],
+      "callout": null
+    },
+    {
+      "heading": "Distancia, altura y ángulo exactos para grabar con el móvil a pelo",
+      "paragraphs": [
+        "Si vas a grabar únicamente con el micrófono del teléfono, la posición manda más que la gama del dispositivo. Coloca el trípode a la altura de tus rodillas o ligeramente por debajo de la mitad de la tapa frontal (entre 25 y 40 cm del suelo), desplazado unos 35 grados hacia un lateral y a una distancia de entre 90 y 130 cm. En ese punto diagonal, la cápsula recibe el golpe directo de la tapa junto con una parte equilibrada del aire que rodea el instrumento.",
+        "Apunta el micrófono inferior del teléfono (el que está junto al puerto de carga) hacia el cajón y nunca tapes la rejilla con la pinza del trípode. Si notas que el grave sigue sonando débil en un vídeo de redes sociales, acerca el móvil progresivamente de 10 en 10 cm hasta encontrar el límite justo antes de que el golpe grave haga parpadear o comprimir el resto del audio."
+      ],
+      "table": {
+        "caption": "Tabla de referencia rápida según distancia y objetivo de vídeo",
+        "headers": [
+          "Escenario",
+          "Distancia al cajón",
+          "Ángulo y altura",
+          "Resultado acústico esperado"
+        ],
+        "rows": [
+          [
+            "Solo con móvil en habitación pequeña",
+            "90 – 110 cm",
+            "35° lateral, altura 35 cm",
+            "Equilibrio claro entre grave y agudo sin saturación"
+          ],
+          [
+            "Móvil en sala amplia con buena acústica",
+            "120 – 150 cm",
+            "30° lateral, altura 45 cm",
+            "Mayor aire natural de la sala y golpe más redondo"
+          ],
+          [
+            "Dúo cajón y guitarra acústica",
+            "130 – 160 cm",
+            "Centrado entre ambos instrumentos",
+            "Mezcla natural si el cajón toca a dinámica media"
+          ],
+          [
+            "Micro externo dentro + móvil como cámara",
+            "Micro a 15 cm de tapa (interno)",
+            "Cámara a 140 cm para plano completo",
+            "Grave profundo de estudio con imagen limpia"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de técnico de directo",
+        "text": "En Android e iPhone, aplicaciones como Blackmagic Camera o Dolby On permiten desactivar la ganancia automática o aplicar un perfil musical sin filtro de voz. Con solo cambiar la app de grabación recuperarás entre 4 y 6 dB de cuerpo grave real."
+      }
+    },
+    {
+      "heading": "Cómo ajustar tu técnica de golpeo para la cámara del teléfono",
+      "paragraphs": [
+        "Tocar para un micrófono de teléfono exige calibrar ligeramente la dinámica respecto a un ensayo acústico. Muchos percusionistas golpean demasiado fuerte las esquinas superiores intentando que el agudo destaque, pero en digital el resultado es el contrario: el chasquido suena fino y fatigante mientras el grave queda atrás. Prueba a tocar con un 75 % de tu fuerza máxima en el chasquido y deja caer el peso natural de la mano plana en el centro para que el bajo respire con limpieza.",
+        "Si acompañas una base musical que suena por un altavoz Bluetooth en la misma habitación, coloca el altavoz por detrás del teléfono o ligeramente lateral, nunca apuntando directo al cajón, y regula su volumen hasta que en una prueba de diez segundos el cajón siga mandando sobre la pista."
+      ],
+      "bullets": [
+        "Haz siempre una prueba de 10 segundos con auriculares antes de grabar la toma definitiva.",
+        "Si usas anillo o reloj en la mano, quítatelos para evitar clics agudos que distraen en el micrófono del móvil.",
+        "En habitaciones muy resonantes, coloca un cojín fino en el suelo justo detrás de la boca trasera para domar la cola del grave."
+      ],
+      "callout": null
+    },
+    {
+      "heading": "Cómo dar el salto a audio de estudio con interfaz móvil",
+      "paragraphs": [
+        "Cuando publicas contenido con frecuencia, la diferencia entre sonar amateur y sonar profesional radica en separar la captura de vídeo de la captura de audio. Conectando una interfaz portátil USB-C compatible con teléfono (como modelos de dos canales con previo limpio y Phantom 48 V) y un micrófono de superficie en el interior del cajón, grabas directamente la pista de audio sincronizada dentro del archivo de vídeo.",
+        "Para ediciones rápidas en móvil, aplica únicamente un recorte suave por debajo de 45 Hz para limpiar vibraciones del suelo, una ligera atenuación de 2 dB en torno a 250 Hz si notas sonido acartonado y un limitador suave a -1 dBFS. Así tus vídeos mantendrán pegada en los altavoces pequeños de cualquier smartphone sin perder profundidad cuando alguien los escuche con auriculares."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Es mejor grabar el cajón con el micrófono frontal o trasero del móvil?",
+      "answer": "La mayoría de móviles capturan audio mono o estéreo usando principalmente el micrófono inferior (junto al conector de carga) cuando grabas con la cámara trasera. Coloca esa parte apuntando hacia el cajón en ángulo diagonal para obtener la respuesta más lineal posible."
+    },
+    {
+      "question": "¿Por qué suena el cajón como una caja de cartón en mis vídeos?",
+      "answer": "Ese sonido hueco suele venir de dos causas: grabar en una esquina de la habitación donde se acumulan frecuencias entre 150 y 250 Hz, o colocar el teléfono demasiado lejos en una sala sin alfombras ni cortinas. Acércate a unos 100 cm y añade textiles cerca."
+    },
+    {
+      "question": "¿Sirve un micrófono de solapa inalámbrico para grabar un cajón?",
+      "answer": "Los micros de solapa económicos suelen saturar con facilidad ante los picos de presión de la percusión. Si no tienes otra opción, colócalo sobre un soporte a 70–90 cm frente al cajón, nunca enganchado cerca de la boca trasera."
+    },
+    {
+      "question": "¿Qué formato de audio conviene elegir si edito el vídeo después?",
+      "answer": "Graba siempre a 48 kHz y 24 bits en formato PCM/WAV si tu aplicación lo permite, o en AAC a la tasa de bits más alta disponible (256–320 kbps), para que la compresión de las redes sociales no destruya el ataque de los bordones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-para-cajon",
+    "mejores-microfonos-congas-bongos-percusion",
+    "shure-beta-91a-cajon",
+    "microfonos-shure-percusion",
+    "mejores-bongos-calidad-precio"
+  ]
+}
