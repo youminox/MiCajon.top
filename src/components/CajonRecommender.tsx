@@ -1,8 +1,19 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import AmazonButton from "@/components/AmazonButton";
+import {
+  detectUserAmazonRegion,
+  REGION_EVENT,
+  type AmazonRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonFetchedAt,
+  resolveLiveProductFromBundle,
+  type AmazonBundleResult,
+} from "@/lib/amazon-creators-client";
 import {
   BUDGET_OPTIONS,
   getRecommendedInstruments,
@@ -25,6 +36,8 @@ export default function CajonRecommender({
   const [level, setLevel] = useState<ExperienceLevel>("principiante");
   const [sound, setSound] = useState<SoundProfile>("dual-2en1");
   const [budget, setBudget] = useState<BudgetTier>("90-160");
+  const [region, setRegion] = useState<AmazonRegion>("ES");
+  const [bundle, setBundle] = useState<AmazonBundleResult | null>(null);
 
   const pubSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
 
@@ -32,6 +45,40 @@ export default function CajonRecommender({
     () => getRecommendedInstruments({ style, level, sound, budget }),
     [style, level, sound, budget]
   );
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (e: Event) => {
+      const custom = e as CustomEvent<AmazonRegion>;
+      if (custom.detail === "ES" || custom.detail === "US") {
+        setRegion(custom.detail);
+      }
+    };
+    window.addEventListener(REGION_EVENT, onRegion);
+    return () => window.removeEventListener(REGION_EVENT, onRegion);
+  }, []);
+
+  const queriesKey = useMemo(
+    () => results.map((r) => r.item.queryES).join("||"),
+    [results]
+  );
+
+  useEffect(() => {
+    if (region !== "ES") {
+      setBundle(null);
+      return;
+    }
+    let active = true;
+    fetchAmazonBundle({
+      searchQueries: results.map((r) => r.item.queryES),
+      country: "ES",
+    }).then((res) => {
+      if (active) setBundle(res);
+    });
+    return () => {
+      active = false;
+    };
+  }, [region, queriesKey, results]);
 
   return (
     <section
@@ -172,13 +219,37 @@ export default function CajonRecommender({
           <div className="space-y-4 lg:col-span-7">
             {results.map(({ item }, idx) => {
               const hasLiveReview = pubSet.has(item.reviewSlug);
+              const { primary: liveItem } =
+                region === "ES"
+                  ? resolveLiveProductFromBundle(bundle, { queryES: item.queryES })
+                  : { primary: null };
+              const isLiveES = region === "ES" && Boolean(liveItem);
+              const showPrice =
+                isLiveES && Boolean(liveItem?.price_display) && !liveItem?.is_out_of_stock;
+              const imgUrl = isLiveES
+                ? liveItem?.image_medium_url || liveItem?.image_large_url || null
+                : null;
+              const fetchedLabel = showPrice
+                ? formatAmazonFetchedAt(liveItem?.fetched_at)
+                : null;
+
               return (
                 <article
                   key={item.id}
                   className="rounded-[1.75rem] border border-[#100d0c]/12 bg-white p-6 shadow-sm transition-all hover:border-[#c8101a]/45 hover:shadow-md"
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-3">
-                    <div>
+                  <div className="flex flex-col gap-4 sm:flex-row sm:items-start">
+                    {imgUrl && (
+                      <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-2xl border border-[#100d0c]/10 bg-white p-2">
+                        <img
+                          src={imgUrl}
+                          alt={item.name}
+                          loading="lazy"
+                          className="h-full w-full object-contain"
+                        />
+                      </div>
+                    )}
+                    <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#100d0c] font-mono text-xs font-bold text-[#ece0d8]">
                           #{idx + 1}
@@ -186,13 +257,33 @@ export default function CajonRecommender({
                         <span className="rounded-full bg-[#c8101a]/10 px-3 py-0.5 font-mono text-[11px] font-bold uppercase text-[#c8101a]">
                           {idx === 0 ? "Mejor Coincidencia" : item.categoryLabel}
                         </span>
-                        <span className="rounded-full bg-[#ece0d8] px-2.5 py-0.5 font-mono text-xs font-bold text-[#100d0c]">
-                          {item.priceHint}
-                        </span>
+                        {showPrice && liveItem?.in_stock && (
+                          <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 font-mono text-[11px] font-bold text-emerald-800">
+                            ✓ En stock
+                          </span>
+                        )}
                       </div>
                       <h3 className="mt-2 text-xl font-black tracking-tight text-[#100d0c] sm:text-2xl">
                         {item.name}
                       </h3>
+                      {showPrice && (
+                        <div className="mt-2 flex flex-wrap items-baseline gap-2">
+                          <span className="text-lg font-black text-[#100d0c]">
+                            {liveItem?.price_display}
+                          </span>
+                          {liveItem?.list_price_display &&
+                            liveItem.list_price_display !== liveItem.price_display && (
+                              <span className="font-mono text-xs text-[#100d0c]/45 line-through">
+                                {liveItem.list_price_display}
+                              </span>
+                            )}
+                          {liveItem?.savings_percentage && liveItem.savings_percentage > 0 && (
+                            <span className="rounded-full bg-emerald-600 px-2 py-0.5 font-mono text-[10px] font-bold text-white">
+                              -{liveItem.savings_percentage}%
+                            </span>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </div>
 
@@ -213,24 +304,35 @@ export default function CajonRecommender({
                   </p>
 
                   <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#100d0c]/10 pt-4">
-                    {hasLiveReview ? (
-                      <Link
-                        href={`/${item.reviewSlug}/`}
-                        className="text-sm font-black text-[#100d0c] underline decoration-[#c8101a] decoration-2 underline-offset-4 hover:text-[#c8101a]"
-                      >
-                        Leer análisis técnico completo →
-                      </Link>
-                    ) : (
-                      <Link
-                        href="/guias/"
-                        className="text-sm font-bold text-[#100d0c]/75 hover:text-[#c8101a]"
-                      >
-                        Ver comparativas del catálogo →
-                      </Link>
-                    )}
+                    <div>
+                      {hasLiveReview ? (
+                        <Link
+                          href={`/${item.reviewSlug}/`}
+                          className="text-sm font-black text-[#100d0c] underline decoration-[#c8101a] decoration-2 underline-offset-4 hover:text-[#c8101a]"
+                        >
+                          Leer análisis técnico completo →
+                        </Link>
+                      ) : (
+                        <Link
+                          href="/guias/"
+                          className="text-sm font-bold text-[#100d0c]/75 hover:text-[#c8101a]"
+                        >
+                          Ver comparativas del catálogo →
+                        </Link>
+                      )}
+                      {fetchedLabel && (
+                        <p className="mt-1 font-mono text-[10px] text-[#100d0c]/50">
+                          Amazon.es actualizado: {fetchedLabel}
+                        </p>
+                      )}
+                    </div>
                     <AmazonButton
                       queryES={item.queryES}
                       queryUS={item.queryUS}
+                      asinES={liveItem?.asin}
+                      liveUrl={liveItem?.detail_page_url}
+                      live={isLiveES}
+                      regionOverride={region}
                       label="Ver en Amazon"
                     />
                   </div>

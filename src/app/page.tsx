@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelCajonScrollFilm from "@/components/home/RavelCajonScrollFilm";
 import RavelCajonShowcaseSection from "@/components/home/RavelCajonShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import CajonRecommender from "@/components/CajonRecommender";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Cajon & Percussion Recommender */}
       <CajonRecommender publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon ES/US Flagship Percussion Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
